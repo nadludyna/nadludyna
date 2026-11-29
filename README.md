@@ -16,7 +16,7 @@ Currently learning the basics of CS and experimenting with Linux and automation,
 
 ### // Things I've built so far
 
-<img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/JAVASCRIPT-101510?style=flat-square" alt="JAVASCRIPT" /> <img src="https://img.shields.io/badge/POSTGRESQL-101510?style=flat-square" alt="POSTGRESQL" /><br>
+<img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/SVELTE-101510?style=flat-square" alt="SVELTE" /> <img src="https://img.shields.io/badge/TYPESCRIPT-101510?style=flat-square" alt="TYPESCRIPT" /> <img src="https://img.shields.io/badge/POSTGRESQL-101510?style=flat-square" alt="POSTGRESQL" /><br>
 <img src="https://github.com/nadludyna/typeTrain/raw/HEAD/web/public/favicon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**typeTrain**](https://github.com/nadludyna/typeTrain): a typing trainer that notices which letters slow you down and builds the next words around them, real words only. I type a lot, so it was the obvious thing to try to build for my engineering thesis at LUT.
 
 <img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/GITHUB_ACTIONS-101510?style=flat-square" alt="GITHUB ACTIONS" /><br>
