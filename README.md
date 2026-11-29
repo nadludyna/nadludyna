@@ -63,7 +63,7 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-Today Claude is my main coding agent and thinking partner. I also use Mistral Vibe, and [Kilo Code](https://kilocode.ai) with an [OpenRouter](https://openrouter.ai) connection in VS Code, to test Chinese and other models and get a second opinion on plans and code.
+Today my main duo is Claude, my coding agent and thinking partner, and Gemini in [Antigravity](https://antigravity.google). I also use [Kilo Code](https://kilocode.ai) with an [OpenRouter](https://openrouter.ai) connection in VS Code, to test Chinese and other models and get a second opinion on plans and code.
 
 Basically my work process goes like this:
 `raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
