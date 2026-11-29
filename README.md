@@ -17,7 +17,7 @@ Currently learning the basics of CS and experimenting with Linux and automation,
 ### // Things I've built so far
 
 <img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/JAVASCRIPT-101510?style=flat-square" alt="JAVASCRIPT" /> <img src="https://img.shields.io/badge/POSTGRESQL-101510?style=flat-square" alt="POSTGRESQL" /><br>
-<img src="https://github.com/nadludyna/typeTrainer/raw/HEAD/web/favicon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**typeTrainer**](https://github.com/nadludyna/typeTrainer): a typing trainer that notices which letters slow you down and builds the next words around them, real words only. I type a lot, so it was the obvious thing to try to build for my engineering thesis at LUT.
+<img src="https://github.com/nadludyna/typeTrain/raw/HEAD/web/public/favicon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**typeTrain**](https://github.com/nadludyna/typeTrain): a typing trainer that notices which letters slow you down and builds the next words around them, real words only. I type a lot, so it was the obvious thing to try to build for my engineering thesis at LUT.
 
 <img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/GITHUB_ACTIONS-101510?style=flat-square" alt="GITHUB ACTIONS" /><br>
 <img src="https://github.com/nadludyna/tyaga/raw/HEAD/winres/icon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**ТЯГА**](https://github.com/nadludyna/tyaga): paste a YouTube link, get a file. A small Go program with a browser UI on top of [yt-dlp](https://github.com/yt-dlp/yt-dlp), with builds currently only for Windows. It began as a batch script.
