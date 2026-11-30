@@ -2,7 +2,7 @@
 
 ### Hey there, Space Cowboy<img src="assets/icons/hey.svg" width="30" align="absmiddle" alt="" />
 
-Engineer-minded tinkerer: I try everything that interests me, primarily stuff that is related to automating tedious things, and sometimes I try to create small practical tools that I use myself and others can fork or use as it is.
+Engineer-minded tinkerer. I dig into whatever catches my interest, mostly automating tedious stuff, and sometimes build small practical tools I actually use myself. Fork them or use them as is.
 
 AI writes the code. I learn the fundamentals, experiment, and make sure it works.
 
