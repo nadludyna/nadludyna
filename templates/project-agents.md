@@ -31,6 +31,7 @@
 - Always approach requirements from the underlying problem (**why**) before committing to an implementation (**what**).
 - **Reproduce Before Fixing:** For UI or behavioral bugs, first build a deterministic reproduction (headless browser check, pixel/DOM assertion, or unit test) that fails on the bug, then apply the fix and re-run the exact same check to verify.
 - **No Comment Fig Leaves:** Do not write inline comments to excuse workarounds, explain obvious logic, or leave notes for future sessions. Refactor so the workaround is unnecessary, or encode the edge case in a descriptive test name.
+- **Merging is the maintainer's.** A PR is merged, or set to auto-merge, only when the maintainer says so for that PR. Green CI shows nothing broke, not that the right thing was done; decisions and rules still need a human.
 - **Ratcheting Rule:** Never introduce new lint, type, or architectural violations. A touched file leaves no worse than it came.
 
 ### Decisions (if the project records them)
