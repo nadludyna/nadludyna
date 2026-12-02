@@ -23,7 +23,7 @@ or preview picture.
 The maintainer creates the repo and says what it is for; the agent takes it from there.
 
 1. **Name**: lowercase, one word, no dashes (`typetrain`). A name in another shape is asked about once: renaming later breaks links.
-2. **About**: a line in `tools/repo-settings/repos.txt`, its header holds the rules: description under 60 characters with one hook, four to seven topics with the language first, home page boxes for only what exists. A new repo usually starts with `-` and gets `releases` or `deployments` with its first one.
+2. **About**: a line in `tools/repo-settings/repos.txt`, its header holds the rules: description under 50 characters with one hook, four to seven topics with the language first, home page boxes for only what exists. A new repo usually starts with `-` and gets `releases` or `deployments` with its first one.
 3. **Settings**: `tools/repo-settings/apply.sh --dry-run`, then for real. It runs from the maintainer's machine (this session's proxy refuses settings writes): hand over the command and the home page boxes it prints.
 4. **`.github/`** from `templates/github/`: the issue forms and pull request template always; `release.yml` once there are releases. The labels they use (`bug`, `enhancement`, `dependencies`) are GitHub's defaults.
 5. **README** from `templates/project-readme.md`, in English.
