@@ -1,0 +1,6 @@
+# Scripts and the files they read keep LF on every system: bash on Windows (Git Bash) breaks on CRLF.
+*.sh  text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.py  text eol=lf
+*.js  text eol=lf
