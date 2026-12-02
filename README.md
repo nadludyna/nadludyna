@@ -29,7 +29,7 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 <img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system now, [Omarchy](https://omarchy.org) (Arch + Hyprland). I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, mostly on [CachyOS](https://cachyos.org) with KDE Plasma. Omarchy is the setup that finally made it my daily driver.
 
-<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11. The one thing that kept me there was 125% scaling for my eyesight, which made everything blurry on Linux. Wiped it after moving to Omarchy and finally joined the light side, lol.
+<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11. Wiped it after moving to Omarchy and finally joined the light side, lol.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
