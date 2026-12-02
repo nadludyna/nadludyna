@@ -15,7 +15,7 @@ or preview picture.
 | `templates/release.yml` | a project's `.github/release.yml` once it has releases: sections for generated notes |
 | `templates/release-notes.md` | the shape of hand-written release notes, `.github/release-notes/vX.Y.Z.md` |
 | `tools/repo-settings/` | `repos.txt` holds every repo's description, topics and home page boxes; `apply.sh` sets them with merging, the `protect-main` ruleset, security and clutter. The Repo settings workflow runs it on every merge and weekly |
-| [nadludyna/.github](https://github.com/nadludyna/.github) | the issue forms and pull request template every repo gets by default, with nothing copied into it |
+| [nadludyna/.github](https://github.com/nadludyna/.github) | the issue forms and pull request template every repo gets by default, with nothing copied into it. A cloud session can't attach a repo whose name starts with a dot: edits there go through a local session or the maintainer |
 | `tools/social-preview/` | the 1280×640 preview pictures from one template; a project adds its entry to `PROJECTS` in `build.py` |
 | `assets/icons/` | the profile's SVG icons |
 
