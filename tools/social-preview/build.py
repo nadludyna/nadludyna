@@ -260,7 +260,7 @@ PROJECTS = {
     tag='until only <b>thought</b> remains',
     desc="Adaptive, on real words only. It notices which letters slow you down and builds the next words around them.",
     chips=chips([("Basics", None), ("Learn", None), ("Reinforce", None), ("Freetype", None), ("EN · PL · RU", None)]),
-    foot=foot("Go · Svelte · PostgreSQL", "nadludyna.github.io/typeTrain"),
+    foot=foot("Go · Svelte · PostgreSQL", "nadludyna.github.io/typetrain"),
     sky=TT_SKY, extra=TT_EXTRA, band=TT_BAND, band_style=TT_BAND_STYLE, mark=TT_MARK),
   "tyaga": dict(bg="#131313", tile="#161616", accent=O, accent_rgb="255,107,44",
     name_css="font-size:112px;font-weight:800;letter-spacing:.05em",
