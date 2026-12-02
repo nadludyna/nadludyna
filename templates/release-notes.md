@@ -2,8 +2,8 @@
   Hand-written release notes for a nadludyna project: .github/release-notes/vX.Y.Z.md, which the
   release workflow passes to `gh release create --notes-file`. Without the file, GitHub writes the
   notes from the merged pull requests (sections from .github/release.yml).
-  Written in the language of the project's people (Heurystyka's are Polish). Fill the CAPS, drop
-  what doesn't apply. The release title is "NAME vX.Y.Z".
+  In English, like everything on GitHub; a Polish or Russian name or quote can come in as an
+  insert. Fill the CAPS, drop what doesn't apply. The release title is "NAME vX.Y.Z".
 -->
 
 ONE OR TWO SENTENCES: what this release is, in the person's words. The first release says what the

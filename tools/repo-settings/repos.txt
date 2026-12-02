@@ -5,11 +5,11 @@
 #                releases (tags with builds), deployments (GitHub Pages), packages (ghcr.io), or -
 #                GitHub has no API for these boxes: apply.sh prints them, a person ticks them.
 #   topics       four to seven, comma-separated, the main language first
-#   description  one line, under 60 characters, what it does with one hook; no name, no full stop
+#   description  in English, under 50 characters: what it does, with one hook; no name, no full stop
 #
 # repo      | home page   | topics                                                          | description
-nadludyna   | -           | github-profile,profile-readme,repo-templates,social-preview     | Profile page and the shared kit every project starts from
+nadludyna   | -           | github-profile,profile-readme,repo-templates,social-preview     | Profile and the kit every project starts from
 top10gier   | deployments | html,css,javascript,tier-list,gaming,university-project         | Ten favorite games, sorted into tiers
-heurystyka  | releases    | go,serious-game,cognitive-biases,behavioral-economics           | A road game that quietly measures your cognitive biases
+heurystyka  | releases    | go,serious-game,cognitive-biases,behavioral-economics           | A road game that measures your biases
 tyaga       | releases    | go,yt-dlp,ffmpeg,youtube-downloader,portable                    | Paste a YouTube link, reel in a file
-typetrain   | deployments | go,svelte,webassembly,postgresql,touch-typing,adaptive-learning | Touch typing that drills your weak spots on real words
+typetrain   | deployments | go,svelte,webassembly,postgresql,touch-typing,adaptive-learning | Touch typing that hunts your weak spots
