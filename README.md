@@ -27,9 +27,9 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: I've tried a fair number of distros, was a Linux fanboy for a few years. After a while, I realized that I perceive Linux as a tool for self-hosting and experiments. Ended up on [CachyOS](https://cachyos.org) (Arch-based) with KDE Plasma. Still think it's the one distro that is truly what I wanted from Linux in the first place.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system now, [Omarchy](https://omarchy.org) (Arch + Hyprland). I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, mostly on [CachyOS](https://cachyos.org) with KDE Plasma. Omarchy is the setup that finally made it my daily driver.
 
-<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main system right now. Used 10 for a long time, but eventually switched to 11. Not 'cause I really wanted to, but 'cause I realized that it got better with time, so it's my primary OS right now. When I install it clean, I use [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io), tweak it with [WinUtil](https://github.com/ChrisTitusTech/winutil) and keep apps updated through [UniGetUI](https://devolutions.net/unigetui/), MS Store and Windows Update. For work and general-purpose use it's optimal, not the best, not the worst. I need 125% scaling because of my eyesight, and on Linux that makes everything blurry, even with antialiasing and all that crap. Hope this changes in the future, so I can finally join the light side, lol.
+<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: was my main system for years, 10 first, then 11, which honestly got better with time. For a clean install I use [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io), tweak it with [WinUtil](https://github.com/ChrisTitusTech/winutil) and keep apps updated through [UniGetUI](https://devolutions.net/unigetui/), MS Store and Windows Update. The thing that kept me there was 125% scaling for my eyesight, which made everything blurry on Linux. Now I've finally joined the light side, lol.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
@@ -54,14 +54,14 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 ### // Working with AI
 
 <p>
+  <a href="https://opencode.ai"><img src="https://img.shields.io/badge/OPENCODE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzlGRTg3MCIgZD0iTTIyIDI0SDJWMGgyMHpNMTcgNC44SDd2MTQuNGgxMHoiLz48L3N2Zz4%3D" alt="OpenCode" /></a>
   <a href="https://claude.ai"><img src="https://img.shields.io/badge/CLAUDE-101510?style=flat-square&logo=claude&logoColor=9FE870" alt="Claude" /></a>
   <a href="https://obsidian.md"><img src="https://img.shields.io/badge/OBSIDIAN-101510?style=flat-square&logo=obsidian&logoColor=9FE870" alt="Obsidian" /></a>
-  <a href="https://gemini.google.com"><img src="https://img.shields.io/badge/GEMINI-101510?style=flat-square&logo=googlegemini&logoColor=9FE870" alt="Gemini" /></a>
 </p>
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-Today my main duo is Claude, my coding agent and thinking partner, and Gemini in [Antigravity](https://antigravity.google). I also use [Kilo Code](https://kilocode.ai) with an [OpenRouter](https://openrouter.ai) connection in VS Code, to test Chinese and other models and get a second opinion on plans and code.
+My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for: everything I need in one place. [Claude Desktop](https://claude.ai/download) is still around as my thinking partner.
 
 Basically my work process goes like this:
 `raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
