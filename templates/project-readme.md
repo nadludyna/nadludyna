@@ -1,5 +1,5 @@
 <!--
-  The README layout for nadludyna's projects (typeTrain, ТЯГА and TOP 10 GIER follow it).
+  The README layout for nadludyna's projects (typetrain, tyaga, heurystyka and top10gier follow it).
   Copy it, fill the CAPS, drop what doesn't apply. Everything in English.
   Sections marked (optional) are left out when the project has nothing for them.
   Headings follow the profile README: "### // Name", sections split by ---.

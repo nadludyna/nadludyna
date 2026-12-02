@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # The GitHub settings every project shares, applied with one command. Running it again changes
 # nothing that is already right. `--dry-run` prints the calls instead of making them.
+# The repos, their descriptions, topics and home page boxes come from repos.txt.
 set -euo pipefail
 
 OWNER=nadludyna
-RULESET="$(dirname "$0")/protect-main.json"
-REPOS=(nadludyna typeTrain tyaga top10gier)
+HERE="$(dirname "$0")"
+RULESET="$HERE/protect-main.json"
 
 # One topic, one pull request, one commit on main, carrying the pull request's own title and text.
 REPO_SETTINGS=(
@@ -33,11 +34,25 @@ call() {
   fi
 }
 
-for repo in "${REPOS[@]}"; do
+trim() { local v="${1#"${1%%[![:space:]]*}"}"; echo "${v%"${v##*[![:space:]]}"}"; }
+
+while IFS='|' read -r -u 3 repo home topics description; do
+  repo=$(trim "$repo"); home=$(trim "$home"); topics=$(trim "$topics"); description=$(trim "$description")
+  [[ -z $repo || $repo == \#* ]] && continue
   echo "== $repo"
   r="repos/$OWNER/$repo"
 
-  call -X PATCH "$r" "${REPO_SETTINGS[@]}"
+  call -X PATCH "$r" "${REPO_SETTINGS[@]}" -f description="$description"
+  call -X PUT "$r/topics" --input <(jq -n --arg t "$topics" '{names: ($t | split(","))}')
+
+  # The home page boxes have no API: say what to tick, and where the file and the repo disagree.
+  echo "   home page: tick ${home/-/nothing} (Settings → About → Include in the home page)"
+  has_releases=$(gh api "$r/releases?per_page=1" --jq 'length > 0')
+  has_deployments=$(gh api "$r/deployments?per_page=1" --jq 'length > 0')
+  [[ $has_releases == true && $home != *releases* ]] && echo "   repos.txt: $repo has releases, add them to its home page"
+  [[ $has_releases == false && $home == *releases* ]] && echo "   repos.txt: $repo has no releases yet"
+  [[ $has_deployments == true && $home != *deployments* ]] && echo "   repos.txt: $repo has deployments, add them to its home page"
+  [[ $has_deployments == false && $home == *deployments* ]] && echo "   repos.txt: $repo has no deployments yet"
 
   # Dependabot's security fixes need its alerts on first.
   call -X PUT "$r/vulnerability-alerts"
@@ -60,5 +75,5 @@ for repo in "${REPOS[@]}"; do
     echo "   failed: the ruleset: $out" >&2
     failed=1
   fi
-done
+done 3< "$HERE/repos.txt"
 exit $failed
