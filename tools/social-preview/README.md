@@ -1,7 +1,7 @@
 # Social previews
 
 The pictures GitHub shows when a repo is linked (Settings → Social preview), for
-[typeTrain](https://github.com/nadludyna/typeTrain), [ТЯГА](https://github.com/nadludyna/tyaga)
+[typeTrain](https://github.com/nadludyna/typetrain), [ТЯГА](https://github.com/nadludyna/tyaga)
 and [TOP 10 GIER](https://github.com/nadludyna/top10gier). Each repo keeps its copy in
 `docs/social-preview.png`.
 

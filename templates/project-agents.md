@@ -1,5 +1,5 @@
 <!--
-  The AGENTS.md template for nadludyna's projects (typeTrain, ТЯГА and TOP 10 GIER follow it).
+  The AGENTS.md template for nadludyna's projects (typetrain, tyaga, heurystyka and top10gier follow it).
   It is filled by an agent, together with the maintainer, never alone.
 
   Step 0: ask first. Before writing anything, ask the maintainer these questions and wait for the answers.
