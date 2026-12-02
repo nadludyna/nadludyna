@@ -12,19 +12,6 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 ---
 
-### // Things I've built so far
-
-<img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/SVELTE-101510?style=flat-square" alt="SVELTE" /> <img src="https://img.shields.io/badge/TYPESCRIPT-101510?style=flat-square" alt="TYPESCRIPT" /> <img src="https://img.shields.io/badge/POSTGRESQL-101510?style=flat-square" alt="POSTGRESQL" /><br>
-<img src="https://github.com/nadludyna/typeTrain/raw/HEAD/web/public/favicon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**typeTrain**](https://github.com/nadludyna/typeTrain): a typing trainer that notices which letters slow you down and builds the next words around them, real words only. I type a lot, so it was the obvious thing to try to build for my engineering thesis at LUT.
-
-<img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/GITHUB_ACTIONS-101510?style=flat-square" alt="GITHUB ACTIONS" /><br>
-<img src="https://github.com/nadludyna/tyaga/raw/HEAD/winres/icon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**ТЯГА**](https://github.com/nadludyna/tyaga): paste a YouTube link, get a file. A small Go program with a browser UI on top of [yt-dlp](https://github.com/yt-dlp/yt-dlp), with Windows builds for now and a Linux build on the way. It began as a batch script.
-
-<img src="https://img.shields.io/badge/HTML-101510?style=flat-square" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-101510?style=flat-square" alt="CSS" /> <img src="https://img.shields.io/badge/VANILLA_JS-101510?style=flat-square" alt="VANILLA JS" /><br>
-<img src="https://github.com/nadludyna/top10gier/raw/HEAD/grafika/ikona/favicon-192.png" width="28" align="absmiddle" alt="" /> &nbsp;[**TOP 10 GIER**](https://github.com/nadludyna/top10gier): my ten favorite games, sorted into tiers, with reviews that are entirely IMHO. A one-page site for a university web course that I just saved as an artifact of its time.
-
----
-
 ### // Around the computer
 
 <img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system now, [Omarchy](https://omarchy.org) (Arch + Hyprland). I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, mostly on [CachyOS](https://cachyos.org) with KDE Plasma. Omarchy is the setup that finally made it my daily driver.
