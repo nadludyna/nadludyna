@@ -12,9 +12,10 @@ or preview picture.
 | `README.md` | the profile page; "### // Name" headings, sections split by `---`, badges flat-square on `#101510` |
 | `templates/project-readme.md` | the README layout for a project; copy it, fill the CAPS, drop what doesn't apply |
 | `templates/project-agents.md` | the AGENTS.md template; its Step 0 questions are asked first and answered by the maintainer |
-| `templates/github/` | the project's `.github/`: issue forms, the pull request template, `release.yml` for generated notes |
+| `templates/release.yml` | a project's `.github/release.yml` once it has releases: sections for generated notes |
 | `templates/release-notes.md` | the shape of hand-written release notes, `.github/release-notes/vX.Y.Z.md` |
-| `tools/repo-settings/` | `repos.txt` holds every repo's description, topics and home page boxes; `apply.sh` sets them with merging, the `protect-main` ruleset, security and clutter |
+| `tools/repo-settings/` | `repos.txt` holds every repo's description, topics and home page boxes; `apply.sh` sets them with merging, the `protect-main` ruleset, security and clutter. The Repo settings workflow runs it on every merge and weekly |
+| [nadludyna/.github](https://github.com/nadludyna/.github) | the issue forms and pull request template every repo gets by default, with nothing copied into it |
 | `tools/social-preview/` | the 1280×640 preview pictures from one template; a project adds its entry to `PROJECTS` in `build.py` |
 | `assets/icons/` | the profile's SVG icons |
 
@@ -24,8 +25,8 @@ The maintainer creates the repo and says what it is for; the agent takes it from
 
 1. **Name**: lowercase, one word, no dashes (`typetrain`). A name in another shape is asked about once: renaming later breaks links.
 2. **About**: a line in `tools/repo-settings/repos.txt`, its header holds the rules: description under 50 characters with one hook, four to seven topics with the language first, home page boxes for only what exists. A new repo usually starts with `-` and gets `releases` or `deployments` with its first one.
-3. **Settings**: `tools/repo-settings/apply.sh --dry-run`, then for real. It runs from the maintainer's machine (this session's proxy refuses settings writes): hand over the command and the home page boxes it prints.
-4. **`.github/`** from `templates/github/`: the issue forms and pull request template always; `release.yml` once there are releases. The labels they use (`bug`, `enhancement`, `dependencies`) are GitHub's defaults.
+3. **Settings**: merging that line applies it: the Repo settings workflow runs `apply.sh`. Its log says which home page boxes to tick; ticking them is the maintainer's click, there is no API.
+4. **`.github/`**: nothing to copy, the issue forms and pull request template come from [nadludyna/.github](https://github.com/nadludyna/.github) as long as the project has none of its own. `release.yml` from `templates/` once there are releases.
 5. **README** from `templates/project-readme.md`, in English.
 6. **AGENTS.md** from `templates/project-agents.md`: Step 0 questions first, the result shown before it is committed. `CLAUDE.md` is one line, `@AGENTS.md`.
 7. **Preview**: add it to `PROJECTS` in `tools/social-preview/build.py`, render, upload in Settings → Social preview, keep a copy in the project's `docs/social-preview.png`.

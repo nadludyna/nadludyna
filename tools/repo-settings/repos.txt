@@ -13,3 +13,4 @@ top10gier   | deployments | html,css,javascript,tier-list,gaming,university-proj
 heurystyka  | releases    | go,serious-game,cognitive-biases,behavioral-economics           | A road game that measures your biases
 tyaga       | releases    | go,yt-dlp,ffmpeg,youtube-downloader,portable                    | Paste a YouTube link, reel in a file
 typetrain   | deployments | go,svelte,webassembly,postgresql,touch-typing,adaptive-learning | Touch typing that hunts your weak spots
+.github     | -           | yaml,community-health-files,issue-templates,pull-request-template | Issue forms and PR template for every repo
