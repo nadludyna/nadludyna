@@ -70,13 +70,13 @@ I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI
 
 **My general take on AI:** powerful tool, terrible marketing. The ads either sell it as magic or as a replacement for your whole team, and most people still don’t really get what it is.
 
-**Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run.
-
 In the right hands and under strict human control, it can do impressive things. Without that, it can go very wrong — we can already see it affecting the economy, security, education, the job market and so on. The doom talk is mostly overblown, but the risk is very real: controlling something that might end up smarter than you is a genuinely hard problem, so yeah, regulation and proper safeguards are a must.
 
 It’s a bit like nuclear deterrence: better to have AI on your side when others have it too — if there’s a risk, it’s a risk for everyone at once.
 
 Personally, I like the whole AI thing, because I’m really into philosophy and consciousness topics, so it’s something that genuinely excites me. For now I’m experimenting and hoping the people in charge keep taking the risks seriously — and that there’s still a future ahead of us as a species, lol.
+
+**Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run.
 
 ---
 
