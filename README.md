@@ -18,7 +18,7 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 <img src="https://github.com/nadludyna/typeTrain/raw/HEAD/web/public/favicon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**typeTrain**](https://github.com/nadludyna/typeTrain): a typing trainer that notices which letters slow you down and builds the next words around them, real words only. I type a lot, so it was the obvious thing to try to build for my engineering thesis at LUT.
 
 <img src="https://img.shields.io/badge/GO-101510?style=flat-square" alt="GO" /> <img src="https://img.shields.io/badge/GITHUB_ACTIONS-101510?style=flat-square" alt="GITHUB ACTIONS" /><br>
-<img src="https://github.com/nadludyna/tyaga/raw/HEAD/winres/icon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**ТЯГА**](https://github.com/nadludyna/tyaga): paste a YouTube link, get a file. A small Go program with a browser UI on top of [yt-dlp](https://github.com/yt-dlp/yt-dlp), with builds currently only for Windows. It began as a batch script.
+<img src="https://github.com/nadludyna/tyaga/raw/HEAD/winres/icon.svg" width="28" align="absmiddle" alt="" /> &nbsp;[**ТЯГА**](https://github.com/nadludyna/tyaga): paste a YouTube link, get a file. A small Go program with a browser UI on top of [yt-dlp](https://github.com/yt-dlp/yt-dlp), with Windows builds for now and a Linux build on the way. It began as a batch script.
 
 <img src="https://img.shields.io/badge/HTML-101510?style=flat-square" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-101510?style=flat-square" alt="CSS" /> <img src="https://img.shields.io/badge/VANILLA_JS-101510?style=flat-square" alt="VANILLA JS" /><br>
 <img src="https://github.com/nadludyna/top10gier/raw/HEAD/grafika/ikona/favicon-192.png" width="28" align="absmiddle" alt="" /> &nbsp;[**TOP 10 GIER**](https://github.com/nadludyna/top10gier): my ten favorite games, sorted into tiers, with reviews that are entirely IMHO. A one-page site for a university web course that I just saved as an artifact of its time.
@@ -29,7 +29,7 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 <img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system now, [Omarchy](https://omarchy.org) (Arch + Hyprland). I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, mostly on [CachyOS](https://cachyos.org) with KDE Plasma. Omarchy is the setup that finally made it my daily driver.
 
-<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: was my main system for years, 10 first, then 11, which honestly got better with time. For a clean install I use [Rufus](https://rufus.ie) or [balenaEtcher](https://etcher.balena.io), tweak it with [WinUtil](https://github.com/ChrisTitusTech/winutil) and keep apps updated through [UniGetUI](https://devolutions.net/unigetui/), MS Store and Windows Update. The thing that kept me there was 125% scaling for my eyesight, which made everything blurry on Linux. Now I've finally joined the light side, lol.
+<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11. The one thing that kept me there was 125% scaling for my eyesight, which made everything blurry on Linux. Wiped it after moving to Omarchy and finally joined the light side, lol.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
@@ -61,20 +61,24 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for: everything I need in one place. [Claude Desktop](https://claude.ai/download) is still around as my thinking partner.
+My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for: everything I need in one place. Claude is still my thinking partner, through OpenCode or the one built into Omarchy.
 
 Basically my work process goes like this:
 `raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
 
+Notes live in [Obsidian](https://obsidian.md), and the `plan` → `build` part happens in OpenCode.
+
 I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and selected YT channels. Sometimes I just ask my preferred AI chatbot what is going on right now. Often it starts with that, lol.
 
-**My general take on AI:** powerful tool, terrible marketing. The ads either sell it as magic or as a replacement for your whole team, and most people still don’t really get what it is.
+**My general take on AI:** powerful tool, terrible marketing. The ads either sell it as magic or as a replacement for your whole team, and most people still don't really get what it is.
 
-In the right hands and under strict human control, it can do impressive things. Without that, it can go very wrong — we can already see it affecting the economy, security, education, the job market and so on. The doom talk is mostly overblown, but the risk is very real: controlling something that might end up smarter than you is a genuinely hard problem, so yeah, regulation and proper safeguards are a must.
+In the right hands and under strict human control, it can do impressive things. Without that, it can go very wrong: we can already see it affecting the economy, security, education, the job market and so on. The doom talk is mostly overblown, but the risk is very real: controlling something that might end up smarter than you is a genuinely hard problem, so yeah, regulation and proper safeguards are a must.
 
-It’s a bit like nuclear deterrence: better to have AI on your side when others have it too — if there’s a risk, it’s a risk for everyone at once.
+It's a bit like nuclear deterrence: better to have AI on your side when others have it too. If there's a risk, it's a risk for everyone at once.
 
-Personally, I like the whole AI thing, because I’m really into philosophy and consciousness topics, so it’s something that genuinely excites me. For now I’m experimenting and hoping the people in charge keep taking the risks seriously — and that there’s still a future ahead of us as a species, lol.
+Personally, I like the whole AI thing, because I'm really into philosophy and consciousness topics, so it's something that genuinely excites me. For now I'm experimenting and hoping the people in charge keep taking the risks seriously, and that there's still a future ahead of us as a species, lol.
+
+**Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run. Omarchy with OpenCode in the terminal already feels like an early draft of that.
 
 ---
 
