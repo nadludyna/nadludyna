@@ -33,6 +33,7 @@
 - **No Comment Fig Leaves:** Do not write inline comments to excuse workarounds, explain obvious logic, or leave notes for future sessions. Refactor so the workaround is unnecessary, or encode the edge case in a descriptive test name.
 - **Merging is the maintainer's.** A PR is merged, or set to auto-merge, only when the maintainer says so for that PR. Green CI shows nothing broke, not that the right thing was done; decisions and rules still need a human.
 - **Ratcheting Rule:** Never introduce new lint, type, or architectural violations. A touched file leaves no worse than it came.
+- **Shared kit.** The README layout, repo settings, topics, description and social preview follow the profile repo, [nadludyna/nadludyna](https://github.com/nadludyna/nadludyna); read its `AGENTS.md` before changing any of them.
 
 ### Decisions (if the project records them)
 - Read the relevant decisions before modifying established subsystems to understand why existing constraints exist (Chesterton's Fence).
