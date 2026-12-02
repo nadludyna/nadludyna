@@ -4,6 +4,7 @@
 set -euo pipefail
 
 OWNER=nadludyna
+RULESET="$(dirname "$0")/protect-main.json"
 REPOS=(nadludyna typeTrain tyaga top10gier)
 
 # One topic, one pull request, one commit on main, carrying the pull request's own title and text.
@@ -46,8 +47,9 @@ for repo in "${REPOS[@]}"; do
 
   # The ruleset on main allows only squash too, so the button and the rule agree.
   id=$(gh api "$r/rulesets" --jq '.[] | select(.name == "protect-main") | .id')
+  # A repo without one gets the ruleset every project starts with.
   if [[ -z $id ]]; then
-    echo "   no protect-main ruleset: skipped" >&2
+    call -X POST "$r/rulesets" --input "$RULESET"
     continue
   fi
   ruleset=$(gh api "$r/rulesets/$id" --jq '{name, target, enforcement, conditions, bypass_actors,
