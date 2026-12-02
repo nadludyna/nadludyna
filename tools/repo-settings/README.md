@@ -14,13 +14,15 @@ tools/repo-settings/apply.sh --dry-run   # only print what it would call
 ```
 
 A new project: add its name to `REPOS`, run it again. Running it twice changes nothing.
+`protect-main.json` can also be imported by hand: Settings → Rules → Rulesets → New ruleset →
+Import a ruleset.
 
 ## What it sets
 
 | | |
 |---|---|
 | Merging | squash only; the commit takes the pull request's title and text; branches deleted after it; the "Update branch" button on |
-| `protect-main` ruleset | allows squash only, like the button; its other rules are kept as they are |
+| `protect-main` ruleset | created from `protect-main.json` where a repo has none: `main` only through a pull request (no approvals needed), never deleted or force-pushed, no one bypasses it. Where it exists, only squash is allowed, like the button; its other rules are kept as they are |
 | Security | Dependabot alerts and security fixes; CodeQL's default setup |
 | Clutter | no wiki, no projects tab |
 

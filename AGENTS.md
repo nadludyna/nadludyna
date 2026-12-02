@@ -28,7 +28,7 @@ A project the maintainer only keeps as it is gets the first steps it needs and n
 
 ## Working in this repo
 
-- **Ask first.** Find out what is being changed and why, repeat it back in a sentence, wait for a yes.
+- **Ask about forks, not steps.** A clear task is done and shown, not announced. Ask only where there is a real choice (what to build, a name, a design direction) or before anything hard to undo (deleting, publishing, a release): once, with a recommendation.
 - The profile README is written in the maintainer's own voice. Change what was asked, keep the rest of the wording as it is.
 - A change to a template or a tool also changes what every project gets: say which projects it touches.
-- **Merging is the maintainer's.** Work goes through a pull request; it is merged only when the maintainer says so.
+- **The agent merges its own work.** Work goes through a pull request; once its checks are green and the diff, read again, does what was asked, the agent squash-merges it. Green CI shows nothing broke, not that the right thing was done: that re-read is the agent's job. Talk about the change in plain words, not by PR number.
