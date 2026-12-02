@@ -1,16 +1,29 @@
 """Social preview pictures (1280x640) for typeTrain, ТЯГА and TOP 10 GIER.
 
 One template for all three: the same grid, sizes and slots. Each project brings only its
-colour, its mark, its name font and its own ornament. Writes out/<name>.html; render.js
-turns those into out/<name>.png. See README.md.
+colour, its mark, its name font and its own ornament. Marks and ornaments drawn by a project
+itself are fetched from its repo, so the pictures always use the current ones. Writes
+out/<name>.html; render.js turns those into out/<name>.png. See README.md.
 """
+import base64
 import re
+import urllib.error
 import urllib.parse
+import urllib.request
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-ASSETS = HERE / "assets"
+SOURCE = "https://raw.githubusercontent.com/nadludyna/{repo}/HEAD/{path}"
 OUT = HERE / "out"
+
+def fetch(repo, path):
+    """A file from a project's repo, as it is on its default branch now."""
+    url = SOURCE.format(repo=repo, path=path)
+    try:
+        with urllib.request.urlopen(url, timeout=30) as r:
+            return r.read()
+    except urllib.error.URLError as e:
+        raise SystemExit(f"can't fetch {url}: {e}") from e
 
 def boost(s, k=1.6, cap=0.9):
     """Make an ornament easier to see: raise every stroke/fill opacity."""
@@ -195,13 +208,13 @@ TY_EXTRA = """<svg style="position:absolute;left:96px;top:30px;overflow:visible;
   <path d="M0 84h84M30 92h70" stroke-opacity=".38" stroke-width="1.6"/>
   <g fill="currentColor" stroke="none"><circle cx="92" cy="16" r="1.5" fill-opacity=".5"/><circle cx="120" cy="50" r="1.3" fill-opacity=".4"/></g></svg>"""
 
-icon = (ASSETS / "tyaga-icon.svg").read_text(encoding="utf-8")
+icon = fetch("tyaga", "winres/icon.svg").decode("utf-8")
 TY_MARK = re.sub(r"<!--.*?-->", "", icon, flags=re.S).replace('<svg ', '<svg width="240" height="240" ', 1)
 
 # ---------------------------------------------------------------- TOP 10 GIER
 # The site's own ornament: HP hearts, bats and the moon up top; on the ground line the
 # grass under glass, the skeleton with a gamepad, the GG grave and the mimic. The ground
-# pieces are taken as they are from the site (assets/top10gier-ornament.html).
+# pieces are taken as they are from the site's index.html.
 G = "#00ff88"
 HEART = "M1 0h2v1h1V0h2v1h1v2H6v1H5v1H4v1H3V5H2V4H1V3H0V1h1z"
 BAT = "M0 4c2-2 4-2 5 0 .5-1.5 1.5-2 2.5-2s2 .5 2.5 2c1-2 3-2 5 0-2 0-3 1-3.5 2.5C10.5 5.5 9.5 5 7.5 6.5 5.5 5 4.5 5.5 3.5 6.5 3 5 2 4 0 4z"
@@ -227,8 +240,7 @@ T10_EXTRA = """<svg style="position:absolute;left:96px;top:34px;overflow:visible
   <g fill="currentColor" stroke="none"><rect x="88" y="14" width="2.6" height="2.6" fill-opacity=".45"/><rect x="118" y="46" width="2.6" height="2.6" fill-opacity=".35"/></g>
   <path d="M74 36v7M70.5 39.5h7" stroke-opacity=".45" stroke-width="1.4"/></svg>"""
 
-o = (ASSETS / "top10gier-ornament.html").read_text(encoding="utf-8").split("<!--ITEMS-->")[1]
-items = re.findall(r'<svg class="orn-item.*?</svg>', o, re.S)
+items = re.findall(r'<svg class="orn-item.*?</svg>', fetch("top10gier", "index.html").decode("utf-8"), re.S)
 pos = {"orn-grass": "left:84px", "orn-skeleton": "left:520px", "orn-grave": "right:420px;transform:rotate(-5deg);transform-origin:50% 100%",
        "orn-mimic": "right:110px"}
 t10_items = []
@@ -238,7 +250,8 @@ for s in items:
     t10_items.append(s.replace("<svg class=", f'<svg style="position:absolute;bottom:21px;height:56px;width:auto;{pos[c]}" class=', 1))
 ground = boost("<svg xmlns='http://www.w3.org/2000/svg' width='132' height='44' viewBox='0 0 132 44'><g fill='none' stroke='#00ff88' stroke-linecap='square' stroke-linejoin='miter' stroke-width='1.5'><path d='M0 30h132' stroke-opacity='.32'/><path d='M20 30v3h14v3h24v-3h14v-3' stroke-opacity='.16'/><path d='M90 35h22M4 39h12M64 40h20M118 40h8' stroke-opacity='.08'/></g></svg>")
 T10_BAND_STYLE = f"background:{uri(ground)} left -20px bottom 0/198px 66px repeat-x"
-T10_MARK = '<img src="../assets/top10gier-ten.png" width="206" height="206" style="mix-blend-mode:screen">'
+ten = base64.b64encode(fetch("top10gier", "grafika/samodzielna_grafika/based_logo.png")).decode()
+T10_MARK = f'<img src="data:image/png;base64,{ten}" width="206" height="206" style="mix-blend-mode:screen">'
 
 PROJECTS = {
   "typetrain": dict(bg="#0e0e10", tile="#18181b", accent="#e9c85e", accent_rgb="233,200,94",
