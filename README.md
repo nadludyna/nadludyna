@@ -56,12 +56,11 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 <p>
   <a href="https://claude.ai"><img src="https://img.shields.io/badge/CLAUDE-101510?style=flat-square&logo=claude&logoColor=9FE870" alt="Claude" /></a>
   <a href="https://obsidian.md"><img src="https://img.shields.io/badge/OBSIDIAN-101510?style=flat-square&logo=obsidian&logoColor=9FE870" alt="Obsidian" /></a>
-  <a href="https://gemini.google.com"><img src="https://img.shields.io/badge/GEMINI-101510?style=flat-square&logo=googlegemini&logoColor=9FE870" alt="Gemini" /></a>
 </p>
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for. Claude stays my thinking partner, and Gemini in [Antigravity](https://antigravity.google) is still around. I also use [Kilo Code](https://kilocode.ai) with an [OpenRouter](https://openrouter.ai) connection in VS Code, to test Chinese and other models and get a second opinion on plans and code.
+My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for: everything I need in one place. [Claude Desktop](https://claude.ai/download) is still around as my thinking partner.
 
 Basically my work process goes like this:
 `raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
