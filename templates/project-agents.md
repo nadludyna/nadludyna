@@ -26,7 +26,7 @@
 ## Engineering Workflow & Agent Execution Protocol
 
 ### Base (always)
-- **Ask first.** Before any work, find out what is being done and why; repeat it back in a sentence and wait for a yes. Never act on a guess about the task.
+- **Ask about forks, not steps.** A clear task is done and shown, not announced. Ask only where there is a real choice (what to build, a name, a design direction) or before anything hard to undo (deleting, merging, publishing): once, with a recommendation. Never act on a guess about what the task is.
 - Never write production code while domain terminology, data models, or UX flows remain ambiguous. Resolve open questions upfront so implementation becomes deterministic execution rather than guesswork.
 - Always approach requirements from the underlying problem (**why**) before committing to an implementation (**what**).
 - **Reproduce Before Fixing:** For UI or behavioral bugs, first build a deterministic reproduction (headless browser check, pixel/DOM assertion, or unit test) that fails on the bug, then apply the fix and re-run the exact same check to verify.
