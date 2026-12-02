@@ -54,6 +54,7 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 ### // Working with AI
 
 <p>
+  <a href="https://opencode.ai"><img src="https://img.shields.io/badge/OPENCODE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzlGRTg3MCIgZD0iTTIyIDI0SDJWMGgyMHpNMTcgNC44SDd2MTQuNGgxMHoiLz48L3N2Zz4%3D" alt="OpenCode" /></a>
   <a href="https://claude.ai"><img src="https://img.shields.io/badge/CLAUDE-101510?style=flat-square&logo=claude&logoColor=9FE870" alt="Claude" /></a>
   <a href="https://obsidian.md"><img src="https://img.shields.io/badge/OBSIDIAN-101510?style=flat-square&logo=obsidian&logoColor=9FE870" alt="Obsidian" /></a>
 </p>
