@@ -1,7 +1,8 @@
 # The repos' settings follow tools/repo-settings/: applied on every change there, and once a week
-# to undo what was changed by hand. What the script can't fix (a repo missing from repos.txt, a
-# home page box, a failed call) goes into one issue, "Repo settings drift", closed again once
-# everything agrees. The token is the owner's: see tools/repo-settings/README.md.
+# to undo what was changed by hand. The same run compares each project's AGENTS.md with the rules
+# every project shares (shared-rules.sh). What the scripts can't fix (a repo missing from
+# repos.txt, a home page box, shared rules worded differently, a failed call) goes into one issue,
+# "Repo settings drift", closed again once everything agrees. The token is the owner's: see tools/repo-settings/README.md.
 name: Repo settings
 
 on:
@@ -9,6 +10,8 @@ on:
     branches: [main]
     paths:
       - 'tools/repo-settings/**'
+      - 'templates/project-agents.md'
+      - 'AGENTS.md'
       - '.github/workflows/repo-settings.yml'
   schedule:
     - cron: '17 4 * * 1'
@@ -38,6 +41,8 @@ jobs:
           set +e
           tools/repo-settings/apply.sh 2>&1 | tee out.txt
           status=${PIPESTATUS[0]}
+          tools/repo-settings/shared-rules.sh 2>&1 | tee -a out.txt
+          [ "${PIPESTATUS[0]}" -eq 0 ] || status=1
           grep -E '^   (drift|failed):' out.txt | sed 's/^   //' > drift.txt
           exit $status
 
@@ -52,7 +57,7 @@ jobs:
             --jq "[.[] | select(.title == env.TITLE and .pull_request == null)][0].number // empty")
           run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           if [ -s drift.txt ]; then
-            body=$(printf 'The last [settings run](%s) found what it could not set by itself:\n\n%s\n\nFix `tools/repo-settings/repos.txt` or the repo, then the next run closes this issue.\n' \
+            body=$(printf 'The last [settings run](%s) found what it could not set by itself:\n\n%s\n\nFix `tools/repo-settings/repos.txt`, the repo or its AGENTS.md, then the next run closes this issue.\n' \
               "$run" "$(sed 's/^/- /' drift.txt)")
             if [ -n "$issue" ]; then
               gh api -X PATCH "repos/$GITHUB_REPOSITORY/issues/$issue" -f body="$body" > /dev/null

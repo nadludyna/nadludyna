@@ -12,6 +12,12 @@ a failed call) goes into one issue, "Repo settings drift", which the next clean 
 
 A new project: add its line to `repos.txt` in a pull request. Merged, it is applied.
 
+The same run checks the rules every project shares word for word: `shared-rules.sh` compares the
+section "Shared with every nadludyna project" of each project's AGENTS.md, and the same rules in
+this repo's AGENTS.md, with `templates/project-agents.md`. It changes nothing: a project whose
+section differs, or has none, is listed in the drift issue (with the difference in the run's log),
+and the fix is a pull request in that project. A repo without an AGENTS.md is only noted.
+
 The workflow acts with the owner's token, the `REPO_SETTINGS_TOKEN` secret of this repo: a
 fine-grained token (Settings → Developer settings → Fine-grained tokens), owner `nadludyna`,
 **All repositories**, repository permissions **Administration: read and write**, **Contents:
@@ -23,6 +29,7 @@ By hand, with the [GitHub CLI](https://cli.github.com) signed in as the owner an
 ```sh
 tools/repo-settings/apply.sh             # every repo in repos.txt
 tools/repo-settings/apply.sh --dry-run   # only print what it would call
+tools/repo-settings/shared-rules.sh      # compare every project's shared rules with the template
 ```
 
 Running it twice changes nothing.
