@@ -14,9 +14,9 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system now, [Omarchy](https://omarchy.org) (Arch + Hyprland). I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, mostly on [CachyOS](https://cachyos.org) with KDE Plasma. Omarchy is the setup that finally made it my daily driver.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: where I'm heading back to as my main system, on [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments. [Omarchy](https://omarchy.org) got me thinking about the move again, but tiling window managers aren't for me, so CachyOS it is.
 
-<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11. Wiped it after moving to Omarchy and finally joined the light side, lol.
+<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11. Still on it while I back things up and close the loose ends before the move.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
@@ -48,7 +48,7 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for: everything I need in one place. Claude is still my thinking partner, through OpenCode or the one built into Omarchy.
+My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for: everything I need in one place. Claude is still my thinking partner.
 
 Basically my work process goes like this:
 `raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
@@ -65,7 +65,7 @@ It's a bit like nuclear deterrence: better to have AI on your side when others h
 
 Personally, I like the whole AI thing, because I'm really into philosophy and consciousness topics, so it's something that genuinely excites me. For now I'm experimenting and hoping the people in charge keep taking the risks seriously, and that there's still a future ahead of us as a species, lol.
 
-**Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run. Omarchy with OpenCode in the terminal already feels like an early draft of that.
+**Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run. Omarchy shipping with an AI agent built in already feels like an early draft of that.
 
 ---
 
