@@ -55,6 +55,9 @@ Word for word the rules in the profile's [AGENTS.md](https://github.com/nadludyn
 - When UI layout or interaction feel is uncertain, build isolated, throwaway prototypes (multiple distinct variants when helpful) to validate behavior before committing to a spec.
 - **Strict Separation:** Prototypes are visual/behavioral references only. Never copy-paste prototype code into production—re-implement from scratch adhering to all repository standards and verification gates.
 
+### Look (if there is a UI)
+- **Tidy up:** after any change to what a user sees, go through the shared checklist, [skills/tidy-up](https://github.com/nadludyna/nadludyna/blob/main/skills/tidy-up/SKILL.md) in the profile repo, on rendered screenshots. The project's own part (limits, how to render it, what was learned) is `.claude/skills/tidy-up/SKILL.md`, which reads the shared one first.
+
 ### Types (if TypeScript)
 - Never use `as` type assertions outside dedicated boundary validators or type-guard utilities.
 - Prefer `interface extends` over `&` type intersections for object shapes.

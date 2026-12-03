@@ -17,6 +17,7 @@ or preview picture.
 | `tools/repo-settings/` | `repos.txt` holds every repo's description, topics and home page boxes; `apply.sh` sets them with merging, the `protect-main` ruleset, security and clutter. The Repo settings workflow runs it on every merge and weekly |
 | [nadludyna/.github](https://github.com/nadludyna/.github) | the issue forms and pull request template every repo gets by default, with nothing copied into it. A cloud session can't attach a repo whose name starts with a dot: edits there go through a local session or the maintainer |
 | `tools/social-preview/` | the 1280×640 preview pictures from one template; a project adds its entry to `PROJECTS` in `build.py` |
+| `skills/` | shared agent skills. `tidy-up`: the checklist for putting a UI in order (size, placement, empty space, alignment, text, pictures) on rendered screenshots. A project with a UI keeps a short `.claude/skills/tidy-up/SKILL.md` that reads this one and adds its own limits, how to render it and what was learned there |
 | `assets/icons/` | the profile's SVG icons |
 
 ## A new project
