@@ -36,7 +36,8 @@ A project the maintainer only keeps as it is gets the first steps it needs and n
 ## Working in this repo
 
 - **English is the base** of everything on GitHub: READMEs, docs, AGENTS.md, descriptions, release notes, issues, pull requests, commits, comments in code. Polish and Russian come in as inserts: a name (ТЯГА), a motto, a quote, a term from the domain, the product's own interface.
-- **Ask about forks, not steps.** A clear task is done and shown, not announced. Ask only where there is a real choice (what to build, a name, a design direction) or before anything hard to undo (deleting, publishing, a release): once, with a recommendation.
+- **Ask about forks, not steps.** A clear task is done and shown, not announced. Ask only where there is a real choice (what to build, a design direction, a name for something new: a project, a feature, a mode) or before anything hard to undo (deleting, publishing, a release): once, with a recommendation. Rewording a label that is already there, so that it fits, is not a fork: do it and say so in the summary.
 - The profile README is written in the maintainer's own voice. Change what was asked, keep the rest of the wording as it is.
 - A change to a template or a tool also changes what every project gets: say which projects it touches.
+- **"Ask about forks" and "The agent merges its own work"** stand word for word in each project's AGENTS.md too, in a section "Shared with every nadludyna project" (from `templates/project-agents.md`): a cloud session sees only the project's repo, not this one. Change them here, in the template and in every project together.
 - **The agent merges its own work.** Work goes through a pull request; once its checks are green and the diff, read again, does what was asked, the agent squash-merges it. Green CI shows nothing broke, not that the right thing was done: that re-read is the agent's job. Talk about the change in plain words, not by PR number.
