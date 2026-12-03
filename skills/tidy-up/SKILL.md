@@ -17,9 +17,10 @@ and what was learned there. Read that first, then this.
 - Read the project's `AGENTS.md` and its decisions. A prettier change can still break what the
   project is for: in a game that measures something, ornament, words, colours and sounds must not
   lean toward an answer; in a tool, nothing may hide a state or a failure.
-- Keep the family look: ТЯГА ([nadludyna/tyaga](https://github.com/nadludyna/tyaga),
-  `docs/ui-principles.md`) is the reference for a window the page draws itself, the frame, the
-  line-art ornament and the tonal buttons; Onest is the font.
+- Keep the project's own look: its fonts, its themes, its words (typeTrain has Space Grotesk and
+  Geist Mono, TOP 10 GIER is dark only in Rajdhani). For a desktop app's own window, ТЯГА
+  ([nadludyna/tyaga](https://github.com/nadludyna/tyaga), `docs/ui-principles.md`) is the
+  reference: the frame the page draws, the line-art ornament, the tonal buttons, Onest.
 
 ## 2. Render every state
 
@@ -63,7 +64,7 @@ drawings scale together, and none gives away what it shouldn't.
 **Motion.** Small and with a reason (something moves because something happened), never under
 text being read, and off with `prefers-reduced-motion`.
 
-**Window.** A desktop app's own window (frameless, the page draws the frame and the buttons):
+**Window** (desktop apps only). A desktop app's own window (frameless, the page draws the frame and the buttons):
 drag by the header and the free areas, never by a control; pin, minimise and close where the
 system has none of its own; transparent corners checked with `omitBackground`.
 
