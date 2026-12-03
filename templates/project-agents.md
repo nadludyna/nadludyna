@@ -26,14 +26,19 @@
 ## Engineering Workflow & Agent Execution Protocol
 
 ### Base (always)
-- **Ask about forks, not steps.** A clear task is done and shown, not announced. Ask only where there is a real choice (what to build, a design direction, a name for something new: a project, a feature, a mode) or before anything hard to undo (deleting, publishing, a release): once, with a recommendation. Rewording a label that is already there, so that it fits, is not a fork: do it and say so in the summary. Never act on a guess about what the task is.
+- **Never act on a guess** about what the task is.
 - Never write production code while domain terminology, data models, or UX flows remain ambiguous. Resolve open questions upfront so implementation becomes deterministic execution rather than guesswork.
 - Always approach requirements from the underlying problem (**why**) before committing to an implementation (**what**).
 - **Reproduce Before Fixing:** For UI or behavioral bugs, first build a deterministic reproduction (headless browser check, pixel/DOM assertion, or unit test) that fails on the bug, then apply the fix and re-run the exact same check to verify.
 - **No Comment Fig Leaves:** Do not write inline comments to excuse workarounds, explain obvious logic, or leave notes for future sessions. Refactor so the workaround is unnecessary, or encode the edge case in a descriptive test name.
-- **The agent merges its own work.** Work goes through a pull request; once its checks are green and the diff, read again, does what was asked, the agent squash-merges it. Green CI shows nothing broke, not that the right thing was done: that re-read is the agent's job. Talk about the change in plain words, not by PR number.
 - **Ratcheting Rule:** Never introduce new lint, type, or architectural violations. A touched file leaves no worse than it came.
 - **Shared kit.** The README layout, repo settings, topics, description and social preview follow the profile repo, [nadludyna/nadludyna](https://github.com/nadludyna/nadludyna); read its `AGENTS.md` before changing any of them.
+
+### Shared with every nadludyna project (always, word for word)
+Word for word the rules in the profile's [AGENTS.md](https://github.com/nadludyna/nadludyna/blob/main/AGENTS.md) ("Working in this repo"): change them there and here together.
+
+- **Ask about forks, not steps.** A clear task is done and shown, not announced. Ask only where there is a real choice (what to build, a design direction, a name for something new: a project, a feature, a mode) or before anything hard to undo (deleting, publishing, a release): once, with a recommendation. Rewording a label that is already there, so that it fits, is not a fork: do it and say so in the summary.
+- **The agent merges its own work.** Work goes through a pull request; once its checks are green and the diff, read again, does what was asked, the agent squash-merges it. Green CI shows nothing broke, not that the right thing was done: that re-read is the agent's job. Talk about the change in plain words, not by PR number.
 
 ### Decisions (if the project records them)
 - Read the relevant decisions before modifying established subsystems to understand why existing constraints exist (Chesterton's Fence).
