@@ -179,8 +179,8 @@ _ground = ("<svg xmlns='http://www.w3.org/2000/svg' width='132' height='44' view
            "<path d='M2 40.5h13M20 40.5h24M50 40.5h8M64 40.5h19M90 40.5h30' stroke-opacity='.11'/></g></svg>")
 TT_BAND_STYLE = f"background:{uri(_ground)} left -20px bottom 0/198px 66px repeat-x"
 
-TT_MARK = """<svg width="240" height="240" viewBox="0 0 64 64"><rect x="9" y="12" width="46" height="44" rx="11" fill="#84702c"/>
-  <rect x="9" y="8" width="46" height="44" rx="11" fill="#e9c85e"/><rect x="21" y="38" width="22" height="5" rx="2.5" fill="#141414"/></svg>"""
+# typeTrain's own mark, the steam engine whose cab is a key, from its favicon: without the dark tile, which the template draws
+TT_MARK = re.sub(r'<rect width="64" height="64"[^>]*/>', "", fetch("typetrain", "web/public/favicon.svg").decode("utf-8")).replace("<svg ", '<svg width="240" height="240" ', 1)
 
 # ---------------------------------------------------------------- ТЯГА
 # ТЯГА's own sky and water, from its index.html (the header's sky, --water-dark),
@@ -257,9 +257,9 @@ PROJECTS = {
   "typetrain": dict(bg="#0e0e10", tile="#18181b", accent="#e9c85e", accent_rgb="233,200,94",
     name_css="font-family:SG;font-size:112px;font-weight:700;letter-spacing:-.035em",
     name='type<span style="color:var(--a)">Train</span>', pre="touch-typing trainer",
-    tag='until only <b>thought</b> remains',
+    tag='all <b>fingers</b> aboard!',
     desc="Adaptive, on real words only. It notices which letters slow you down and builds the next words around them.",
-    chips=chips([("Basics", None), ("Learn", None), ("Reinforce", None), ("Freetype", None), ("EN · PL · RU", None)]),
+    chips=chips([("Basics", None), ("Learn", None), ("Reinforce", None), ("EN · PL · RU", None)]),
     foot=foot("Go · Svelte · PostgreSQL", "nadludyna.github.io/typetrain"),
     sky=TT_SKY, extra=TT_EXTRA, band=TT_BAND, band_style=TT_BAND_STYLE, mark=TT_MARK),
   "tyaga": dict(bg="#131313", tile="#161616", accent=O, accent_rgb="255,107,44",
