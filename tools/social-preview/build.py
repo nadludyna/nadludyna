@@ -62,7 +62,9 @@ body{{width:1280px;height:640px;overflow:hidden;background:var(--bg);color:#f2f2
 .col{{position:absolute;left:392px;top:122px;right:60px}}
 .pre{{font-size:20px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--a)}}
 .name{{margin-top:10px;line-height:1;white-space:nowrap;{name_css}}}
+.nt{{display:inline-block}}
 .tag{{margin-top:20px;font-size:31px;font-weight:600;letter-spacing:-.005em}}
+.call{{display:flex;justify-content:space-between;margin:-4px 0 18px;font-family:GM;font-size:25px;font-weight:500;text-transform:uppercase;color:#d9d9de}}
 .tag b{{color:var(--a);font-weight:700}}
 .desc{{margin-top:10px;font-size:22px;line-height:1.4;color:#c4c4ca;max-width:790px}}
 .chips{{display:flex;gap:10px;margin-top:24px}}
@@ -80,8 +82,8 @@ body{{width:1280px;height:640px;overflow:hidden;background:var(--bg);color:#f2f2
 <div class="tile">{mark}</div>
 <div class="col">
   <div class="pre">{pre}</div>
-  <div class="name">{name}</div>
-  <div class="tag">{tag}</div>
+  <div class="{fit}"><div class="name">{name}</div>
+  <div class="tag">{tag}</div></div>
   <div class="desc">{desc}</div>
   <div class="chips">{chips}</div>
 </div>
@@ -95,6 +97,18 @@ def chips(items):
         out.append('<span class="c"%s><i></i>%s</span>' % (st, t))
     return "".join(out)
 
+def call(text):
+    """A motto as a platform call: capitals spread to the width of the name over it; *word* is the bright one."""
+    out, bright = [], False
+    for ch in text:
+        if ch == "*":
+            bright = not bright
+        elif ch == " ":
+            out.append("<span>&nbsp;</span>")
+        else:
+            out.append(f"<b>{ch}</b>" if bright else f"<span>{ch}</span>")
+    return '<div class="call">' + "".join(out) + "</div>"
+
 def foot(stack, *rest):
     return f"<b>{stack}</b>" + "".join(f"<s>·</s><span>{r}</span>" for r in rest)
 
@@ -104,7 +118,7 @@ def uri(svg):
 # ---------------------------------------------------------------- typeTrain
 # A little night scene in the manner of TOP 10 GIER's ornament: thin lines, a few jokes.
 # Sky: Backspace falling like a star, a flock of carets; the crescent moon in the corner.
-# Ground: the coffee, a snail with a Q keycap for a shell (the slow letter) crawling
+# Ground: the coffee, the train (the engine pulling the keycaps J and F) on its way
 # towards Scroll Lock under cobwebs (nobody ever pressed it) and a keycap gravestone
 # with F: press F to pay respects.
 TT_SKY = """<svg viewBox="0 0 460 76" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
@@ -132,16 +146,22 @@ def tt_item(view, body, style):
     return (f'<svg viewBox="{view}" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" '
             f'style="position:absolute;bottom:21px;height:56px;width:auto;overflow:visible;{style}">{body}</svg>')
 
-SNAIL = tt_item("0 0 46 30", """
-  <path d="M-8 29.4h9" stroke-opacity=".25" stroke-width="1.2" stroke-dasharray="2 3"/>
+# the train itself, in the ornament's thin lines: the engine with a key for its cab, pulling two keycaps
+TRAIN = tt_item("0 0 80 30", """
+  <path d="M-12 22h8M-9 26h6" stroke-opacity=".25" stroke-width="1.2"/>
   <g stroke-opacity=".68" stroke-width="1.5">
-    <path d="M2 29.2c6-1.2 25-1.2 31-1.4 2.6-.1 4.2-1.4 4.8-3.8l1.6-7.2" fill="currentColor" fill-opacity=".06"/>
-    <circle cx="40" cy="15" r="2.6"/><path d="M39 12.6l-1.6-5.2M41.4 12.6l1.6-5.2"/>
-    <rect x="7" y="7" width="24" height="20.5" rx="5.5" fill="currentColor" fill-opacity=".09"/>
-    <rect x="10" y="8.6" width="18" height="14" rx="3.6" stroke-opacity=".45"/></g>
-  <g fill="currentColor" stroke="none"><circle cx="37.3" cy="6.8" r="1.1" fill-opacity=".75"/><circle cx="43.2" cy="6.8" r="1.1" fill-opacity=".75"/></g>
-  <text x="15.6" y="19.6" font-family="GM" font-size="9.5" font-weight="500" fill="currentColor" fill-opacity=".85" stroke="none">Q</text>""",
-  "left:470px")
+    <rect x="2" y="11.5" width="18" height="13.5" rx="3.6" fill="currentColor" fill-opacity=".07"/>
+    <rect x="24" y="11.5" width="18" height="13.5" rx="3.6" fill="currentColor" fill-opacity=".07"/>
+    <path d="M20 21h4M42 21h4"/>
+    <rect x="46" y="6.5" width="14" height="18.5" rx="3.6" fill="currentColor" fill-opacity=".12"/>
+    <path d="M60 14.5h10.5a3.5 3.5 0 0 1 3.5 3.5v7H60" fill="currentColor" fill-opacity=".07"/>
+    <path d="M65 14.5V9.5h4.5v5M63.8 9.5h7M74 21.5l4 3.5h-4"/>
+    <circle cx="7" cy="27.3" r="2.2"/><circle cx="15" cy="27.3" r="2.2"/><circle cx="29" cy="27.3" r="2.2"/><circle cx="37" cy="27.3" r="2.2"/>
+    <circle cx="51" cy="27.3" r="2.2"/><circle cx="60" cy="27.3" r="2.2"/><circle cx="69" cy="27.3" r="2.2"/></g>
+  <path d="M50 19.5h6" stroke-opacity=".85" stroke-width="1.8"/>
+  <g stroke-opacity=".4" stroke-width="1.2"><circle cx="65" cy="4.6" r="2"/><circle cx="59.6" cy="2" r="1.3"/></g>
+  <g font-family="GM" font-size="8.5" font-weight="500" fill="currentColor" fill-opacity=".85" stroke="none"><text x="8.4" y="21.4">J</text><text x="30.4" y="21.4">F</text></g>""",
+  "left:440px")
 
 MUG = tt_item("0 0 30 30", """
   <path d="M10.5 9.5c-1.6-2 1.6-3.2 0-5.4M15 9.5c-1.6-2 1.6-3.2 0-5.4" stroke-opacity=".4" stroke-width="1.3"/>
@@ -173,7 +193,7 @@ GRAVE = tt_item("0 0 34 30", """
   <path d="M25 30c0-2 .6-3.4 1.8-4.4" stroke-opacity=".45" stroke-width="1.1"/><circle cx="27.4" cy="24.8" r="1.3" fill="currentColor" fill-opacity=".55" stroke="none"/>""",
   "right:104px;transform:rotate(4deg);transform-origin:50% 100%")
 
-TT_BAND = SNAIL + MUG + SCROLL + GRAVE
+TT_BAND = TRAIN + MUG + SCROLL + GRAVE
 _ground = ("<svg xmlns='http://www.w3.org/2000/svg' width='132' height='44' viewBox='0 0 132 44'><g fill='none' stroke='#e9c85e' stroke-linecap='round' stroke-width='1.5'>"
            "<path d='M0 30h132' stroke-opacity='.5'/><path d='M6 35.5h20M31 35.5h9M45 35.5h27M77 35.5h14M96 35.5h22' stroke-opacity='.22'/>"
            "<path d='M2 40.5h13M20 40.5h24M50 40.5h8M64 40.5h19M90 40.5h30' stroke-opacity='.11'/></g></svg>")
@@ -257,7 +277,7 @@ PROJECTS = {
   "typetrain": dict(bg="#0e0e10", tile="#18181b", accent="#e9c85e", accent_rgb="233,200,94",
     name_css="font-family:SG;font-size:112px;font-weight:700;letter-spacing:-.035em",
     name='type<span style="color:var(--a)">Train</span>', pre="touch-typing trainer",
-    tag='all <b>fingers</b> aboard!',
+    tag=call("all *fingers* aboard!"), fit="nt",
     desc="Adaptive, on real words only. It notices which letters slow you down and builds the next words around them.",
     chips=chips([("Basics", None), ("Learn", None), ("Reinforce", None), ("EN · PL · RU", None)]),
     foot=foot("Go · Svelte · PostgreSQL", "nadludyna.github.io/typetrain"),
@@ -282,5 +302,6 @@ PROJECTS = {
 
 OUT.mkdir(exist_ok=True)
 for n, p in PROJECTS.items():
-    (OUT / f"{n}.html").write_text(TPL.format(fonts=FONTS, **p), encoding="utf-8")
+    # fit="nt" makes the name and its tag one block as wide as the name, for a tag spread to that width (call)
+    (OUT / f"{n}.html").write_text(TPL.format(fonts=FONTS, **{"fit": "", **p}), encoding="utf-8")
     print("built", f"out/{n}.html")
