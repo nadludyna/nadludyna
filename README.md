@@ -325,11 +325,11 @@ Personally, the whole AI thing genuinely excites me: I'm really into philosophy 
 
 ### // Why nadludyna
 
-Nadludyna is the Ukrainian word for Nietzsche's Übermensch, in Latin letters.
+Nadludyna is the Ukrainian word for Nietzsche's Übermensch, in Latin letters. Big word for a nickname, I know.
 
-I've done things I'm not proud of. The past won't change, and dragging it along fixes nothing. Amor fati was the third option: take all of it as the road that got me here. I came to Nietzsche late, and it read like notes on something I'd already lived through.
+There's plenty in my past I'm not proud of. You can't undo it, and hauling it around like a bag of stones gets you nowhere. Amor fati was the way out: not forgetting, not excusing, just saying yes to all of it, because all of it is how I got here. I only found Nietzsche recently, and it felt strange, like reading notes about a road I'd already walked.
 
-It isn't about standing above other people. It's being able to step back and watch yourself like a third person: the animal is still there, you just see what it's doing. Nietzsche called man a rope stretched between the animal and the Übermensch. The name is about the rope, not the far end of it.
+It isn't about being better than anyone. The animal in me is still here and still wants what it wants, same as in everyone. What changed is that I can step back, watch it like a third person, and see what's really going on. Nietzsche called man a rope stretched between the animal and the Übermensch. I'm somewhere on that rope. The name is for walking it, not for having made it across.
 
 ---
 
