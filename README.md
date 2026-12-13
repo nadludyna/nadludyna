@@ -329,7 +329,7 @@ Nadludyna is the Ukrainian word for Nietzsche's Übermensch, in Latin letters. B
 
 There's plenty in my past I'm not proud of. You can't undo it, and hauling it around like a bag of stones gets you nowhere. Amor fati was the way out: not forgetting, not excusing, just saying yes to all of it, because all of it is how I got here. I only found Nietzsche recently, and it felt strange, like reading notes about a road I'd already walked.
 
-It isn't about being better than anyone. The animal in me is still here and still wants what it wants, same as in everyone. What changed is that I can step back, watch it like a third person, and see what's really going on. Nietzsche called man a rope stretched between the animal and the Übermensch. I'm somewhere on that rope. The name is for walking it, not for having made it across.
+It isn't about being better than anyone. Everything human, all too human is still in me, same as in everyone: the small motives behind the big words. What changed is that I can step back, watch it like a third person, and see what's really going on. Nietzsche called man a rope stretched between the animal and the Übermensch. I'm somewhere on that rope. The name is for walking it, not for having made it across.
 
 ---
 
