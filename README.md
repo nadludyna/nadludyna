@@ -346,5 +346,6 @@ To me it's not about being better than anyone. It's someone who has accepted the
   <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
 </p>
 
+<sub>SEE YOU SPACE COWBOY...</sub>
 
 </div>
