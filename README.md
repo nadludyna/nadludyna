@@ -338,8 +338,7 @@ To me it's not about being better than anyone. It's someone who has accepted the
 <p>
   <a href="https://t.me/ponyal_syt"><img src="assets/icons/c-telegram.svg" width="40" alt="Telegram" title="Telegram" /></a>&nbsp;
   <a href="https://signal.me/#eu/jYQ_tF8RVF1xH5HM1sRJypxOGtHM7Rxzm1rRiPzu9L9B-57MHMhCIpVary7ETOg7"><img src="assets/icons/c-signal.svg" width="40" alt="Signal" title="Signal" /></a>&nbsp;
-  <a href="https://m.me/oleklysiuk167"><img src="assets/icons/c-messenger.svg" width="40" alt="Messenger" title="Messenger" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/oleksandr-lysiuk-606a21410"><img src="assets/icons/c-linkedin.svg" width="40" alt="LinkedIn" title="LinkedIn" /></a>
+  <a href="https://m.me/oleklysiuk167"><img src="assets/icons/c-messenger.svg" width="40" alt="Messenger" title="Messenger" /></a>
 </p>
 
 <p>
