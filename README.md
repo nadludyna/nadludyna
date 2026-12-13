@@ -14,7 +14,15 @@ Went from AI hype to calm acceptance: it does most of the work, I steer and chec
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked: he put into words a lot of what I'd already been thinking, about tech and about life, family and what actually matters. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up. Basically a perfect environment for my AuDHD brain.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma.
+
+<details>
+<summary><b>How I got here</b> · Windows, DHH, KDE</summary>
+<br>
+
+I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked: he put into words a lot of what I'd already been thinking, about tech and about life, family and what actually matters. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up.
+
+</details>
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
