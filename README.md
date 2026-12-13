@@ -2,9 +2,9 @@
 
 ### Hey there, Space Cowboy<img src="assets/icons/hey.svg" width="30" align="absmiddle" alt="" />
 
-Engineer-minded tinkerer. I dig into whatever catches my interest, mostly automating tedious stuff, and sometimes build small practical tools I actually use myself. Fork them or use them as is.
+A tinkerer with an engineer's head. I dig into whatever catches my interest, mostly automating boring stuff, and now and then I build a small tool I end up using myself. Fork them or use them as they are.
 
-Went from AI hype to calm acceptance: it does most of the work, I steer and check.
+I went through the whole AI hype and calmed down. Now it does most of the work, and I steer and check.
 
 <img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNTdCNyIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNGRkQ3MDAiLz48L2c%2BPC9zdmc%2B" alt="Ukrainian: native" title="Ukrainian" /> <img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjMDAzOUE2Ii8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0Q1MkIxRSIvPjwvZz48L3N2Zz4%3D" alt="Russian: native" title="Russian" /> <img src="https://img.shields.io/badge/NATIVE--LEVEL-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAxMjE2OSIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMS42Ii8%2BPHBhdGggZD0iTTE1IDBWMjBNMCAxMEgzMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiLz48cGF0aCBkPSJNMTUgMFYyME0wIDEwSDMwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMy40Ii8%2BPC9nPjwvc3ZnPg%3D%3D" alt="English: native-level" title="English" /> <img src="https://img.shields.io/badge/FULL_UNDERSTANDING_%C2%B7_CONVERSATIONAL-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNEQzE0M0MiLz48L2c%2BPC9zdmc%2B" alt="Polish: fluent understanding · conversational" title="Polish" /> <img src="https://img.shields.io/badge/BASIC-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjMDAwIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjREQwMDAwIi8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0ZGQ0UwMCIvPjwvZz48L3N2Zz4%3D" alt="German: basic" title="German" />
 
@@ -14,63 +14,63 @@ Went from AI hype to calm acceptance: it does most of the work, I steer and chec
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: back as my main system, this time [CachyOS](https://cachyos.org) with KDE Plasma.
 
 <details>
 <summary><b>How I got here</b> · Windows, DHH, KDE</summary>
 <br>
 
-I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked: he put into words a lot of what I'd already been thinking, about tech and about life, family and what actually matters. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up.
+I went through a bunch of distros and spent a few years as a proper Linux fanboy. Later it cooled down to servers and experiments, and for games and modding I stayed on Windows 10 and then 11, because on Linux everything took too much fiddling. Then I came across DHH and his [Omarchy](https://omarchy.org), watched a pile of his interviews and talks, and got hooked. He said out loud a lot of what I'd already been thinking, about tech, and about life and family too. Tiling window managers never clicked for me, though, and I'd already had three good months with KDE on CachyOS, so I went back there for good. No more blurry scaling above 100%, no more sound problems, and FXSound works here too. Games run better than they did on Windows, the fans stay quiet, and the PC boots and shuts down in seconds. And when something bugs me, I just tell Claude and it gets sorted.
 
 </details>
 
-<img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: so far just one hands-on project, a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
+<img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: so far just one real project, a modded Minecraft server on [Fabric](https://fabricmc.net) with scripts that keep an eye on mod updates.
 
-<img src="assets/icons/tinker.svg" width="26" align="absmiddle" alt="" /> **Tinkering**: making custom scripts to automate or solve something, patching Android apps for myself and family with [Morphe](https://morphe.software), and getting old games that refuse to run on new PCs going again. Usually [PCGamingWiki](https://www.pcgamingwiki.com), Reddit or a quick question to AI has the fix.
+<img src="assets/icons/tinker.svg" width="26" align="absmiddle" alt="" /> **Tinkering**: scripts for whatever needs automating or fixing, Android apps patched with [Morphe](https://morphe.software) for me and my family, and reviving old games that refuse to start on a modern PC. The fix is usually on [PCGamingWiki](https://www.pcgamingwiki.com) or Reddit, or one question to an AI away.
 
-<img src="assets/icons/opensource.svg" width="26" align="absmiddle" alt="" /> **Open source**: I end up using a lot of it, mostly because it tends to be the best option there is. I'm fine paying for software or just supporting someone if I really need it or like it.
+<img src="assets/icons/opensource.svg" width="26" align="absmiddle" alt="" /> **Open source**: a lot of what I use, mostly because it's often simply the best thing out there. When something really helps me or I just like it, I'm happy to pay or chip in.
 
 ---
 
 ### // How I approach problems
 
-<img src="assets/icons/step1.svg" width="26" align="absmiddle" alt="1" /> **Define**: figure out what actually needs to be solved.<br>
-<img src="assets/icons/step2.svg" width="26" align="absmiddle" alt="2" /> **Search**: dig through what already exists.<br>
-<img src="assets/icons/step3.svg" width="26" align="absmiddle" alt="3" /> **Use or build**: if an existing solution does the job, use it. If nothing fits, make it myself.
+<img src="assets/icons/step1.svg" width="26" align="absmiddle" alt="1" /> **Define**: figure out what the problem really is.<br>
+<img src="assets/icons/step2.svg" width="26" align="absmiddle" alt="2" /> **Search**: see what's already out there.<br>
+<img src="assets/icons/step3.svg" width="26" align="absmiddle" alt="3" /> **Use or build**: if something already does the job, I use it. If nothing fits, I build my own.
 
-**How I learn:** I try to get the few core ideas everything else rests on first, and look up details when I need them. Once those are in place, the rest comes much faster, and I end up learning a lot along the way.
+**How I learn:** first I look for the handful of ideas everything else stands on, and the details I look up as I go. Once those are in place, the rest comes much faster, and a lot sticks along the way.
 
-I'd rather keep things simple and useful than impressive. I try to keep docs and code in good enough order. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks.
+I'd rather make something simple that works than something that impresses. Docs and code I keep tidy enough to come back to. Often it pays to wait until the picture is clear and then do one precise thing instead of ten random ones. And my favourite part is still the moment something I didn't get finally clicks.
 
-I don't buy the idea that work only counts if it's done by hand, through sweat and tears. Suffering for the sake of suffering never made sense to me; if you genuinely enjoy the grind, that's a different story.
+I don't buy the idea that work only counts if you sweated blood over it by hand. Suffering for its own sake never made sense to me. If you actually enjoy the grind, that's another story.
 
 ---
 
 ### // Working with AI
 
-I've been using LLMs since ChatGPT brought them into the mainstream, and figured out early that clear prompts and good context make all the difference.
+I've been using LLMs since ChatGPT made them a thing, and figured out early that most of the result comes from a clear prompt and good context.
 
-When AI coding took off, I just vibecoded: a proper AI delirium, lol. Now it does a lot of the work, and often does it really well. I trust it, but I still keep an eye on what it does and how.
+When AI coding took off I just vibecoded, a proper AI delirium, lol. Now it does a lot of the work, often really well. I trust it, but I watch what it does and how.
 
-My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
+My main tool is [Claude Code](https://claude.com/claude-code), right in the terminal. Gemini and ChatGPT I keep for chatting or to cross-check an answer.
 
 Ideas and notes go into [Obsidian](https://obsidian.md).
 
-I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and selected YT channels. Sometimes I just ask my preferred AI chatbot what's going on right now. Often that's how it starts, lol.
+New releases I follow on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and a few YouTube channels, or I just ask a chatbot what's new. Half my rabbit holes start that way, lol.
 
 <details>
 <summary><b>My take on AI</b> · hype, risks, where it's heading</summary>
 <br>
 
-Powerful tool, terrible marketing. The ads either sell it as magic or as a replacement for your whole team, and most people still don't really get what it is.
+A powerful tool with terrible marketing. The ads sell it either as magic or as a replacement for your whole team, so most people still don't really get what it is.
 
-In the right hands and under strict human control, it can do impressive things. Without that, it can go very wrong: we can already see it affecting the economy, security, education, the job market and so on. The doom talk is mostly overblown, but the risk is very real: controlling something that might end up smarter than you is a genuinely hard problem, so yeah, regulation and proper safeguards are a must.
+When people use it with their heads on and keep it on a short leash, it does impressive things. When they don't, it goes wrong, and you can already see it in the economy, in security, in schools and on the job market. Most of the doom talk is overblown, but the core risk is real. Keeping control of something that may end up smarter than you is a hard problem, so yeah, regulation and proper safeguards are a must.
 
-It's a bit like nuclear deterrence: better to have AI on your side when others have it too. If there's a risk, it's a risk for everyone at once.
+It's a bit like nuclear deterrence. If others have it, you'd better have it too, and if something goes wrong, it goes wrong for everyone at once.
 
-Personally, the whole AI thing genuinely excites me: I'm really into philosophy and consciousness topics. For now I'm experimenting and hoping the people in charge keep taking the risks seriously, and that there's still a future ahead of us as a species, lol.
+Personally, the whole thing excites me, mostly because I'm into philosophy and questions of consciousness, and AI pokes right at them. For now I'm experimenting and hoping the people in charge keep taking the risks seriously, and that we still have a future as a species, lol.
 
-**Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run. Omarchy shipping with an AI agent built in already feels like an early draft of that.
+**Where it's heading:** I think the future is an agentic OS, a system you talk to and hand tasks to, with apps as just the tools it reaches for. Omarchy coming with an AI agent built in already looks like an early draft of it.
 
 </details>
 
@@ -78,11 +78,11 @@ Personally, the whole AI thing genuinely excites me: I'm really into philosophy 
 
 ### // Beyond tech
 
-<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and odd indie games, plus a casual game to keep my hands busy while I listen to something.
+<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: atmospheric worlds, immersive sims, horror and weird indie stuff. And something casual to keep my hands busy while I listen to something.
 
-<img src="assets/icons/modding.svg" width="26" align="absmiddle" alt="" /> **Modding**: small self-made Minecraft modpacks in [Prism Launcher](https://prismlauncher.org), and Fallout New Vegas / TTW built with the [Viva New Vegas](https://vivanewvegas.moddinglinked.com/intro.html), [Mojave Express](https://mojaveexpressguide.com/docs/Introduction) and [Wasteland Survival Guide](https://wastelandsurvival.guide/docs/intro) guides.
+<img src="assets/icons/modding.svg" width="26" align="absmiddle" alt="" /> **Modding**: small Minecraft modpacks I put together in [Prism Launcher](https://prismlauncher.org), and Fallout New Vegas / TTW built with the [Viva New Vegas](https://vivanewvegas.moddinglinked.com/intro.html), [Mojave Express](https://mojaveexpressguide.com/docs/Introduction) and [Wasteland Survival Guide](https://wastelandsurvival.guide/docs/intro) guides.
 
-<img src="assets/icons/typing.svg" width="26" align="absmiddle" alt="" /> **Typing**: Monkeytype, mostly to switch my head off. I got into keyboards through [Dark Project](https://darkproject.eu/catalog?category=Keyboards), built a custom switch set from their parts, and ended up on magnetic MonsGeek boards. Right now it's a [FUN60 Ultra TMR](https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/) with Astrolink switches.
+<img src="assets/icons/typing.svg" width="26" align="absmiddle" alt="" /> **Typing**: Monkeytype, mostly to turn my brain off for a bit. I got into keyboards through [Dark Project](https://darkproject.eu/catalog?category=Keyboards), built a custom switch set from their parts, and ended up on magnetic MonsGeek boards. Right now it's a [FUN60 Ultra TMR](https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/) with Astrolink switches.
 
 <img src="assets/icons/music.svg" width="26" align="absmiddle" alt="" /> **Music**: what usually ends up in my headphones
 
@@ -327,9 +327,9 @@ Personally, the whole AI thing genuinely excites me: I'm really into philosophy 
 
 Nadludyna is the Ukrainian word for Nietzsche's Übermensch, in Latin letters. Big word for a nickname, I know.
 
-There's plenty in my past I'm not proud of. You can't undo it, and hauling it around like a bag of stones gets you nowhere. Amor fati was the way out: not forgetting, not excusing, just saying yes to all of it, because all of it is how I got here. I only found Nietzsche recently, and it felt strange, like reading notes about a road I'd already walked.
+There's plenty in my past I'm not proud of. You can't undo it, and hauling it around like a bag of stones gets you nowhere. Amor fati showed me another way, to say yes to all of it, since all of it is how I got here. I only found Nietzsche recently, and it was a strange feeling, like reading notes about a road I'd already walked.
 
-It isn't about being better than anyone. Everything human, all too human is still in me, same as in everyone: the small motives behind the big words. What changed is that I can step back, watch it like a third person, and see what's really going on. Nietzsche called man a rope stretched between the animal and the Übermensch. I'm somewhere on that rope. The name is for walking it, not for having made it across.
+I don't mean being better than anyone. Everything human, all too human is still in me, same as in everyone, with its small motives behind big words. I've just learned to step back, look at myself like a third person and see what's really going on. Nietzsche called man a rope stretched between the animal and the Übermensch. I'm somewhere on that rope, still walking.
 
 ---
 
