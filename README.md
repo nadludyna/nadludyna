@@ -40,11 +40,6 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 
 ### // Working with AI
 
-<p>
-  <a href="https://claude.ai"><img src="https://img.shields.io/badge/CLAUDE-101510?style=flat-square&logo=claude&logoColor=9FE870" alt="Claude" /></a>
-  <a href="https://obsidian.md"><img src="https://img.shields.io/badge/OBSIDIAN-101510?style=flat-square&logo=obsidian&logoColor=9FE870" alt="Obsidian" /></a>
-</p>
-
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
 My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. The thinking and deciding I do myself; Claude takes the parts I'd rather not do, like writing code and small fixes. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
@@ -53,7 +48,11 @@ Ideas and notes go into [Obsidian](https://obsidian.md).
 
 I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and selected YT channels. Sometimes I just ask my preferred AI chatbot what is going on right now. Often it starts with that, lol.
 
-**My general take on AI:** powerful tool, terrible marketing. The ads either sell it as magic or as a replacement for your whole team, and most people still don't really get what it is.
+<details>
+<summary><b>My take on AI</b> · hype, risks, where it's heading</summary>
+<br>
+
+Powerful tool, terrible marketing. The ads either sell it as magic or as a replacement for your whole team, and most people still don't really get what it is.
 
 In the right hands and under strict human control, it can do impressive things. Without that, it can go very wrong: we can already see it affecting the economy, security, education, the job market and so on. The doom talk is mostly overblown, but the risk is very real: controlling something that might end up smarter than you is a genuinely hard problem, so yeah, regulation and proper safeguards are a must.
 
@@ -62,6 +61,8 @@ It's a bit like nuclear deterrence: better to have AI on your side when others h
 Personally, I like the whole AI thing, because I'm really into philosophy and consciousness topics, so it's something that genuinely excites me. For now I'm experimenting and hoping the people in charge keep taking the risks seriously, and that there's still a future ahead of us as a species, lol.
 
 **Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run. Omarchy shipping with an AI agent built in already feels like an early draft of that.
+
+</details>
 
 ---
 
