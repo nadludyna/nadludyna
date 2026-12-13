@@ -41,7 +41,7 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 ### // Working with AI
 
 <p>
-  <a href="https://claude.ai"><img src="https://img.shields.io/badge/CLAUDE-101510?style=flat-square&logo=claude&logoColor=9FE870" alt="Claude" /></a>
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/CLAUDE-101510?style=flat-square&logo=claude&logoColor=9FE870" alt="Claude Code" /></a>
   <a href="https://obsidian.md"><img src="https://img.shields.io/badge/OBSIDIAN-101510?style=flat-square&logo=obsidian&logoColor=9FE870" alt="Obsidian" /></a>
 </p>
 
