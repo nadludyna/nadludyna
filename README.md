@@ -14,9 +14,9 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: where I'm heading back to as my main system, on [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments. [Omarchy](https://omarchy.org) got me thinking about the move again, but tiling window managers aren't for me, so CachyOS it is.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments. [Omarchy](https://omarchy.org) got me thinking about the move again, but tiling window managers aren't for me, so CachyOS it is.
 
-<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11. Still on it while I back things up and close the loose ends before the move.
+<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11, until I moved back to Linux.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
@@ -41,19 +41,15 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 ### // Working with AI
 
 <p>
-  <a href="https://opencode.ai"><img src="https://img.shields.io/badge/OPENCODE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzlGRTg3MCIgZD0iTTIyIDI0SDJWMGgyMHpNMTcgNC44SDd2MTQuNGgxMHoiLz48L3N2Zz4%3D" alt="OpenCode" /></a>
   <a href="https://claude.ai"><img src="https://img.shields.io/badge/CLAUDE-101510?style=flat-square&logo=claude&logoColor=9FE870" alt="Claude" /></a>
   <a href="https://obsidian.md"><img src="https://img.shields.io/badge/OBSIDIAN-101510?style=flat-square&logo=obsidian&logoColor=9FE870" alt="Obsidian" /></a>
 </p>
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-My main tool now is [OpenCode](https://opencode.ai), an open-source coding agent for the terminal that works with whatever model I plug in. Turned out to be literally what I was looking for: everything I need in one place. Claude is still my thinking partner.
+My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. The thinking and deciding I do myself; Claude takes the parts I'd rather not do, like writing code and small fixes. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
 
-Basically my work process goes like this:
-`raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
-
-Notes live in [Obsidian](https://obsidian.md), and the `plan` → `build` part happens in OpenCode.
+Ideas and notes go into [Obsidian](https://obsidian.md).
 
 I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and selected YT channels. Sometimes I just ask my preferred AI chatbot what is going on right now. Often it starts with that, lol.
 
