@@ -47,7 +47,7 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal, and Claude is still my thinking partner. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
+My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. The thinking and deciding I do myself; Claude takes the parts I'd rather not do, like writing code and small fixes. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
 
 Basically my work process goes like this:
 `raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
