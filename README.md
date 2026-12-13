@@ -24,9 +24,9 @@ I've tried a fair number of distros and was a Linux fanboy for a few years. Then
 
 </details>
 
-<img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
+<img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: so far just one hands-on project, a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
-<img src="assets/icons/tinker.svg" width="26" align="absmiddle" alt="" /> **Tinkering**: making custom scripts to automate or solve something, patching Android apps for myself and family with [Morphe](https://morphe.software) and old games that refuse to run on new PCs. Usually [PCGamingWiki](https://www.pcgamingwiki.com), Reddit or a quick question to AI has the fix.
+<img src="assets/icons/tinker.svg" width="26" align="absmiddle" alt="" /> **Tinkering**: making custom scripts to automate or solve something, patching Android apps for myself and family with [Morphe](https://morphe.software), and getting old games that refuse to run on new PCs going again. Usually [PCGamingWiki](https://www.pcgamingwiki.com), Reddit or a quick question to AI has the fix.
 
 <img src="assets/icons/opensource.svg" width="26" align="absmiddle" alt="" /> **Open source**: I end up using a lot of it, mostly because it tends to be the best option there is. I'm fine paying for software or just supporting someone if I really need it or like it.
 
@@ -35,12 +35,12 @@ I've tried a fair number of distros and was a Linux fanboy for a few years. Then
 ### // How I approach problems
 
 <img src="assets/icons/step1.svg" width="26" align="absmiddle" alt="1" /> **Define**: figure out what actually needs to be solved.<br>
-<img src="assets/icons/step2.svg" width="26" align="absmiddle" alt="2" /> **Search**: an extensive check of existing solutions.<br>
+<img src="assets/icons/step2.svg" width="26" align="absmiddle" alt="2" /> **Search**: dig through what already exists.<br>
 <img src="assets/icons/step3.svg" width="26" align="absmiddle" alt="3" /> **Use or build**: if an existing solution does the job, use it. If nothing fits, make it myself.
 
-**How I learn:** I try to get the basics of a thing first, the few ideas everything else rests on, and look up details when I need them. After that, I tend to go through anything much faster and end up learning a lot in the process.
+**How I learn:** I try to get the few core ideas everything else rests on first, and look up details when I need them. Once those are in place, the rest comes much faster, and I end up learning a lot along the way.
 
-I'd rather keep things simple and useful than impressive. I try to keep docs and code in order, in good enough condition. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks.
+I'd rather keep things simple and useful than impressive. I try to keep docs and code in good enough order. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks.
 
 I don't buy the idea that work only counts if it's done by hand, through sweat and tears. Suffering for the sake of suffering never made sense to me; if you genuinely enjoy the grind, that's a different story.
 
@@ -48,15 +48,15 @@ I don't buy the idea that work only counts if it's done by hand, through sweat a
 
 ### // Working with AI
 
-I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
+I've been using LLMs since ChatGPT brought them into the mainstream, and figured out early that clear prompts and good context make all the difference.
 
-When AI coding took off, I just vibecoded: a proper AI delirium, lol. Now it does a lot and does it well, I can trust it, but I still keep an eye on what it does and how.
+When AI coding took off, I just vibecoded: a proper AI delirium, lol. Now it does a lot of the work, and often does it really well. I trust it, but I still keep an eye on what it does and how.
 
 My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
 
 Ideas and notes go into [Obsidian](https://obsidian.md).
 
-I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and selected YT channels. Sometimes I just ask my preferred AI chatbot what is going on right now. Often it starts with that, lol.
+I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and selected YT channels. Sometimes I just ask my preferred AI chatbot what's going on right now. Often that's how it starts, lol.
 
 <details>
 <summary><b>My take on AI</b> · hype, risks, where it's heading</summary>
@@ -68,7 +68,7 @@ In the right hands and under strict human control, it can do impressive things. 
 
 It's a bit like nuclear deterrence: better to have AI on your side when others have it too. If there's a risk, it's a risk for everyone at once.
 
-Personally, I like the whole AI thing, because I'm really into philosophy and consciousness topics, so it's something that genuinely excites me. For now I'm experimenting and hoping the people in charge keep taking the risks seriously, and that there's still a future ahead of us as a species, lol.
+Personally, the whole AI thing genuinely excites me: I'm really into philosophy and consciousness topics. For now I'm experimenting and hoping the people in charge keep taking the risks seriously, and that there's still a future ahead of us as a species, lol.
 
 **Where it's heading:** agentic OS is the future. The OS becomes something you talk to and hand tasks to, not just a place where apps run. Omarchy shipping with an AI agent built in already feels like an early draft of that.
 
@@ -78,7 +78,7 @@ Personally, I like the whole AI thing, because I'm really into philosophy and co
 
 ### // Beyond tech
 
-<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and odd indie games, plus something casual to keep my hands busy while I listen to something.
+<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and odd indie games, plus a casual game to keep my hands busy while I listen to something.
 
 <img src="assets/icons/modding.svg" width="26" align="absmiddle" alt="" /> **Modding**: small self-made Minecraft modpacks in [Prism Launcher](https://prismlauncher.org), and Fallout New Vegas / TTW built with the [Viva New Vegas](https://vivanewvegas.moddinglinked.com/intro.html), [Mojave Express](https://mojaveexpressguide.com/docs/Introduction) and [Wasteland Survival Guide](https://wastelandsurvival.guide/docs/intro) guides.
 
