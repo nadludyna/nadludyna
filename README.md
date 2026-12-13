@@ -14,7 +14,7 @@ Went from AI hype to calm acceptance: it does most of the work, I steer and chec
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up. Basically a perfect environment for my AuDHD brain.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked: he put into words a lot of what I'd already been thinking, about tech and about life, family and what actually matters. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up. Basically a perfect environment for my AuDHD brain.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
@@ -32,7 +32,7 @@ Went from AI hype to calm acceptance: it does most of the work, I steer and chec
 
 **How I learn:** I try to get the basics of a thing first, the few ideas everything else rests on, and look up details when I need them. After that, I tend to go through anything much faster and end up learning a lot in the process.
 
-I'd rather keep things simple and useful than impressive. I try to keep docs and code in order, in good enough condition. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks.
+I'd rather keep things simple and useful than impressive. I try to keep docs and code in order, in good enough condition. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks. And I don't buy the idea that work only counts if it's done by hand, through sweat and tears. Suffering for the sake of suffering never made sense to me; if you genuinely enjoy the grind, that's a different story.
 
 ---
 
@@ -40,7 +40,7 @@ I'd rather keep things simple and useful than impressive. I try to keep docs and
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-When AI coding took off, I went all in on the hype and just vibecoded: a proper AI delirium, lol. These days I take it calmly, as the new reality. It does a lot and does it well, I can trust it, but I still keep an eye on what it does and how.
+When AI coding took off, I just vibecoded: a proper AI delirium, lol. Now it does a lot and does it well, I can trust it, but I still keep an eye on what it does and how.
 
 My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
 
