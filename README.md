@@ -337,12 +337,7 @@ To me it's not about being better than anyone. It's someone who has accepted the
 
 <p>
   <a href="https://t.me/ponyal_syt"><img src="assets/icons/c-telegram.svg" width="40" alt="Telegram" title="Telegram" /></a>&nbsp;
-  <a href="https://signal.me/#eu/jYQ_tF8RVF1xH5HM1sRJypxOGtHM7Rxzm1rRiPzu9L9B-57MHMhCIpVary7ETOg7"><img src="assets/icons/c-signal.svg" width="40" alt="Signal" title="Signal" /></a>&nbsp;
-  <a href="https://m.me/oleklysiuk167"><img src="assets/icons/c-messenger.svg" width="40" alt="Messenger" title="Messenger" /></a>
-</p>
-
-<p>
-  <a href="https://www.youtube.com/@nadludyna"><img src="assets/icons/c-youtube.svg" width="40" alt="YouTube" title="YouTube" /></a>&nbsp;
+  <a href="https://m.me/oleklysiuk167"><img src="assets/icons/c-messenger.svg" width="40" alt="Messenger" title="Messenger" /></a>&nbsp;
   <a href="https://steamcommunity.com/id/nadludyna/"><img src="assets/icons/c-steam.svg" width="40" alt="Steam" title="Steam" /></a>&nbsp;
   <a href="https://monkeytype.com/profile/nadludyna"><img src="assets/icons/c-monkeytype.svg" width="40" alt="Monkeytype" title="Monkeytype" /></a>&nbsp;
   <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>
