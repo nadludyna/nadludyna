@@ -4,7 +4,7 @@
 
 Engineer-minded tinkerer. I dig into whatever catches my interest, mostly automating tedious stuff, and sometimes build small practical tools I actually use myself. Fork them or use them as is.
 
-AI writes the code. I learn the fundamentals, experiment, and make sure it works.
+Went from AI hype to calm acceptance: it does most of the work, I steer and check.
 
 <img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNTdCNyIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNGRkQ3MDAiLz48L2c%2BPC9zdmc%2B" alt="Ukrainian: native" title="Ukrainian" /> <img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjMDAzOUE2Ii8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0Q1MkIxRSIvPjwvZz48L3N2Zz4%3D" alt="Russian: native" title="Russian" /> <img src="https://img.shields.io/badge/NATIVE--LEVEL-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAxMjE2OSIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMS42Ii8%2BPHBhdGggZD0iTTE1IDBWMjBNMCAxMEgzMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiLz48cGF0aCBkPSJNMTUgMFYyME0wIDEwSDMwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMy40Ii8%2BPC9nPjwvc3ZnPg%3D%3D" alt="English: native-level" title="English" /> <img src="https://img.shields.io/badge/FULL_UNDERSTANDING_%C2%B7_CONVERSATIONAL-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNEQzE0M0MiLz48L2c%2BPC9zdmc%2B" alt="Polish: fluent understanding · conversational" title="Polish" /> <img src="https://img.shields.io/badge/BASIC-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjMDAwIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjREQwMDAwIi8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0ZGQ0UwMCIvPjwvZz48L3N2Zz4%3D" alt="German: basic" title="German" />
 
@@ -14,7 +14,7 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up. Basically a perfect environment for my AuDHD brain.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked: he put into words a lot of what I'd already been thinking, about tech and about life, family and what actually matters. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up. Basically a perfect environment for my AuDHD brain.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
@@ -34,13 +34,17 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 I'd rather keep things simple and useful than impressive. I try to keep docs and code in order, in good enough condition. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks.
 
+I don't buy the idea that work only counts if it's done by hand, through sweat and tears. Suffering for the sake of suffering never made sense to me; if you genuinely enjoy the grind, that's a different story.
+
 ---
 
 ### // Working with AI
 
 I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out early that clear prompts and good context make all the difference.
 
-My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. The thinking and deciding I do myself; Claude takes the parts I'd rather not do, like writing code and small fixes. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
+When AI coding took off, I just vibecoded: a proper AI delirium, lol. Now it does a lot and does it well, I can trust it, but I still keep an eye on what it does and how.
+
+My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
 
 Ideas and notes go into [Obsidian](https://obsidian.md).
 
@@ -308,6 +312,14 @@ Personally, I like the whole AI thing, because I'm really into philosophy and co
 </details>
 
 
+
+---
+
+### // Why nadludyna
+
+It's the Ukrainian word for Nietzsche's Übermensch, in Latin letters. I've done plenty in my life I'm not proud of, and at some point I realized you can't change the past, and dragging it along as a burden isn't much of an option either. That's where Amor Fati and the Übermensch came in: I only found them recently, but I recognized myself in them right away.
+
+To me it's not about being better than anyone. It's someone who has accepted their animal nature but has something that lifts them above it: a vantage point, like a third person, from which you can look at yourself and see what's actually going on. The name just describes me best, because I lived it.
 
 ---
 
