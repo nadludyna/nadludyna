@@ -14,9 +14,7 @@ AI writes the code. I learn the fundamentals, experiment, and make sure it works
 
 ### // Around the computer
 
-<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments. [Omarchy](https://omarchy.org) got me thinking about the move again, but tiling window managers aren't for me, so CachyOS it is.
-
-<img src="assets/icons/windows.svg" width="26" align="absmiddle" alt="" /> **Windows**: my main OS for years, 10 first, then 11, until I moved back to Linux.
+<img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, now [CachyOS](https://cachyos.org) with KDE Plasma. I've tried a fair number of distros and was a Linux fanboy for a few years. Then for a long time I saw Linux only as a tool for self-hosting and experiments, and stayed on Windows 10 and 11 for games and modding, because Linux felt too fussy: too much debugging and tweaking. Then I ran into DHH and his [Omarchy](https://omarchy.org), watched a bunch of his interviews and talks, and got hooked. Tiling window managers aren't for me though, and I'd already had about three good months on KDE with CachyOS, so that's where I went. Blurry scaling above 100% and the sound issues are gone, FXSound works here too, games run better than on Windows, the PC doesn't blow its fans all the time and boots and shuts down in seconds. And I can just tell Claude what bugs me, and it gets fixed or set up. Basically a perfect environment for my AuDHD brain.
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: one practical experience so far: a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check for mod updates.
 
