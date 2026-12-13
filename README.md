@@ -32,7 +32,9 @@ Went from AI hype to calm acceptance: it does most of the work, I steer and chec
 
 **How I learn:** I try to get the basics of a thing first, the few ideas everything else rests on, and look up details when I need them. After that, I tend to go through anything much faster and end up learning a lot in the process.
 
-I'd rather keep things simple and useful than impressive. I try to keep docs and code in order, in good enough condition. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks. And I don't buy the idea that work only counts if it's done by hand, through sweat and tears. Suffering for the sake of suffering never made sense to me; if you genuinely enjoy the grind, that's a different story.
+I'd rather keep things simple and useful than impressive. I try to keep docs and code in order, in good enough condition. Often the best move is to wait until the picture is clear enough and then make one precise move. The part I enjoy most is the moment something I didn't understand finally clicks.
+
+I don't buy the idea that work only counts if it's done by hand, through sweat and tears. Suffering for the sake of suffering never made sense to me; if you genuinely enjoy the grind, that's a different story.
 
 ---
 
@@ -310,6 +312,14 @@ Personally, I like the whole AI thing, because I'm really into philosophy and co
 </details>
 
 
+
+---
+
+### // Why nadludyna
+
+It's the Ukrainian word for Nietzsche's Übermensch, in Latin letters. I've done plenty in my life I'm not proud of, and at some point I realized you can't change the past, and dragging it along as a burden isn't much of an option either. That's where Amor Fati and the Übermensch came in: I only found them recently, but I recognized myself in them right away.
+
+To me it's not about being better than anyone. It's someone who has accepted their animal nature but has something that lifts them above it: a vantage point, like a third person, from which you can look at yourself and see what's actually going on. The name just describes me best, because I lived it.
 
 ---
 
