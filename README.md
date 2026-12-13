@@ -343,6 +343,7 @@ To me it's not about being better than anyone. It's someone who has accepted the
   <a href="https://www.youtube.com/@nadludyna"><img src="assets/icons/c-youtube.svg" width="40" alt="YouTube" title="YouTube" /></a>&nbsp;
   <a href="https://steamcommunity.com/id/nadludyna/"><img src="assets/icons/c-steam.svg" width="40" alt="Steam" title="Steam" /></a>&nbsp;
   <a href="https://monkeytype.com/profile/nadludyna"><img src="assets/icons/c-monkeytype.svg" width="40" alt="Monkeytype" title="Monkeytype" /></a>&nbsp;
+  <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
 </p>
 
 
