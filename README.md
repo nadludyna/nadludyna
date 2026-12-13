@@ -49,10 +49,7 @@ I've used LLMs since AI truly went public with OpenAI's ChatGPT, and figured out
 
 My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. The thinking and deciding I do myself; Claude takes the parts I'd rather not do, like writing code and small fixes. Gemini and ChatGPT are the backup: to just chat or to cross-check an answer.
 
-Basically my work process goes like this:
-`raw thought` → `talk it through` → `let it brew` → `.md in the vault` → `notes pile up` → `check them out` → `plan` → `build`
-
-Notes live in [Obsidian](https://obsidian.md), and the `plan` → `build` part happens in Claude Code.
+Ideas and notes go into [Obsidian](https://obsidian.md); the building happens in Claude Code.
 
 I try to follow new releases on [Hugging Face](https://huggingface.co), [ArenaAI](https://arena.ai) and selected YT channels. Sometimes I just ask my preferred AI chatbot what is going on right now. Often it starts with that, lol.
 
