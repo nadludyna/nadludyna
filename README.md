@@ -338,11 +338,9 @@ And it's not about being better than anyone. All the human, all too human stuff 
 **Feel free to reach out, or just look around**
 
 <p>
-  <a href="https://t.me/ponyal_syt"><img src="assets/icons/c-telegram.svg" width="40" alt="Telegram" title="Telegram" /></a>&nbsp;
-  <a href="https://m.me/oleklysiuk167"><img src="assets/icons/c-messenger.svg" width="40" alt="Messenger" title="Messenger" /></a>&nbsp;
+  <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
   <a href="https://steamcommunity.com/id/nadludyna/"><img src="assets/icons/c-steam.svg" width="40" alt="Steam" title="Steam" /></a>&nbsp;
-  <a href="https://monkeytype.com/profile/nadludyna"><img src="assets/icons/c-monkeytype.svg" width="40" alt="Monkeytype" title="Monkeytype" /></a>&nbsp;
-  <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>
+  <a href="https://monkeytype.com/profile/nadludyna"><img src="assets/icons/c-monkeytype.svg" width="40" alt="Monkeytype" title="Monkeytype" /></a>
 </p>
 
 <sub>SEE YOU SPACE COWBOY...</sub>
