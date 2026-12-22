@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/header.svg" width="100%" alt="Scattered dashes. A small light crosses them, they fall into straight lines, and it is gone." />
+
 ### Hey there, Space Cowboy<img src="assets/icons/hey.svg" width="30" align="absmiddle" alt="" />
 
 Basically a tinkerer with an engineer's brain. If something catches my eye, I dig into it, and most of the time it ends up being about automating some boring stuff so I don't have to do it by hand. Sometimes a small tool comes out of it, one I actually use myself, so feel free to fork it or just take it as is.
