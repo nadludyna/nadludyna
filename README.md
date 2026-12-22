@@ -14,16 +14,6 @@ With AI I went the full circle, from the hype to just being chill about it. Now 
 
 ---
 
-### // Why nadludyna
-
-It's the Ukrainian word for Nietzsche's Übermensch, just in Latin letters. Yeah, big word for a nickname, I know.
-
-I've done plenty of stuff in my life I'm not proud of. At some point it hit me that you can't change the past, and dragging it around like a sack of bricks isn't an option either, you just get stuck. That's where Amor Fati came in, basically saying yes to all of it, because all of it is how I got here. I only found Nietzsche recently, but it was like, wait, this is about me, I've been living this.
-
-And it's not about being better than anyone. All the human, all too human stuff is still in me, same as in everyone, the small motives hiding behind big words. The difference is I've got this spot I can step back to, like a third person, and look at myself and see what's actually going on. I even made a game around that, [heurystyka](https://github.com/nadludyna/heurystyka), a road trip that measures your biases.
-
----
-
 ### // Around the computer
 
 <img src="assets/icons/linux.svg" width="26" align="absmiddle" alt="" /> **Linux**: my main system again, [CachyOS](https://cachyos.org) with KDE Plasma this time.
@@ -92,7 +82,7 @@ Personally, the whole AI thing really gets me going, because I'm deep into philo
 
 ### // Beyond tech
 
-<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and weird indie stuff, plus something casual to keep my hands busy while I listen to something. My ten favorites are [sorted into tiers](https://github.com/nadludyna/top10gier), entirely IMHO.
+<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and weird indie stuff, plus something casual to keep my hands busy while I listen to something. My ten favorites are [sorted into tiers](https://github.com/nadludyna/top10gier), entirely IMHO. I made one too, [heurystyka](https://github.com/nadludyna/heurystyka), a road game that measures your biases.
 
 <img src="assets/icons/modding.svg" width="26" align="absmiddle" alt="" /> **Modding**: small Minecraft modpacks I throw together in [Prism Launcher](https://prismlauncher.org), and Fallout New Vegas / TTW built with the [Viva New Vegas](https://vivanewvegas.moddinglinked.com/intro.html), [Mojave Express](https://mojaveexpressguide.com/docs/Introduction) and [Wasteland Survival Guide](https://wastelandsurvival.guide/docs/intro) guides.
 
