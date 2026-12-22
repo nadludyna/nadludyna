@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/header.svg" width="100%" alt="Scattered dashes. A small light crosses them, they fall into straight lines, and it is gone." />
+
 ### Hey there, Space Cowboy<img src="assets/icons/hey.svg" width="30" align="absmiddle" alt="" />
 
 Basically a tinkerer with an engineer's brain. If something catches my eye, I dig into it, and most of the time it ends up being about automating some boring stuff so I don't have to do it by hand. Sometimes a small tool comes out of it, one I actually use myself, so feel free to fork it or just take it as is.
@@ -26,7 +28,7 @@ So, I went through a ton of distros and was a Linux fanboy for a few years, the 
 
 <img src="assets/icons/selfhost.svg" width="26" align="absmiddle" alt="" /> **Self-hosting**: honestly just one real project so far, a modded Minecraft server on [Fabric](https://fabricmc.net), with scripts that check if the mods got updates.
 
-<img src="assets/icons/tinker.svg" width="26" align="absmiddle" alt="" /> **Tinkering**: scripts for whatever annoys me or begs to be automated, patching Android apps with [Morphe](https://morphe.software) for me and my family, and bringing old games back to life when they refuse to run on a new PC. Most of the time the fix is already sitting on [PCGamingWiki](https://www.pcgamingwiki.com) or Reddit, or I just ask an AI.
+<img src="assets/icons/tinker.svg" width="26" align="absmiddle" alt="" /> **Tinkering**: scripts for whatever annoys me or begs to be automated (one of them grew into [ТЯГА](https://github.com/nadludyna/tyaga): paste a YouTube link, get a file), patching Android apps with [Morphe](https://morphe.software) for me and my family, and bringing old games back to life when they refuse to run on a new PC. Most of the time the fix is already sitting on [PCGamingWiki](https://www.pcgamingwiki.com) or Reddit, or I just ask an AI.
 
 <img src="assets/icons/opensource.svg" width="26" align="absmiddle" alt="" /> **Open source**: I use a ton of it, mostly because it's just the best option, period. And if something really helps me out or I just like it, I'm fine paying for it or throwing the dev some support.
 
@@ -34,13 +36,15 @@ So, I went through a ton of distros and was a Linux fanboy for a few years, the 
 
 ### // How I approach problems
 
+> If the wall is crooked, painting it won't make it straight.
+
 <img src="assets/icons/step1.svg" width="26" align="absmiddle" alt="1" /> **Define**: figure out what the problem actually is, and what it's even for.<br>
 <img src="assets/icons/step2.svg" width="26" align="absmiddle" alt="2" /> **Search**: dig through what already exists, no point reinventing the wheel.<br>
 <img src="assets/icons/step3.svg" width="26" align="absmiddle" alt="3" /> **Use or build**: if something already does the job, I take it. If nothing fits, I build it myself.
 
 **How I learn:** I try to grab the core first, the few ideas everything else stands on, and look up the details when I actually need them. Once that core sits in my head, the rest snaps on top of it way faster, and I pick up a ton along the way.
 
-Simple and useful beats impressive for me. Docs and code I try to keep in decent order, not perfect, just so it's not a mess. A lot of the time the smartest move is to not move yet: wait till the picture gets clear, then do one precise thing. If the wall is crooked, painting it won't make it straight. And the best part, honestly, is that moment when something I didn't get finally clicks.
+Simple and useful beats impressive for me. Docs and code I try to keep in decent order, not perfect, just so it's not a mess. A lot of the time the smartest move is to not move yet: wait till the picture gets clear, then do one precise thing. And the best part, honestly, is that moment when something I didn't get finally clicks.
 
 And I don't buy that work only counts if you did it by hand, with sweat and tears. Suffering just for the sake of suffering never made sense to me. If you actually enjoy the grind, cool, that's a different story.
 
@@ -50,7 +54,7 @@ And I don't buy that work only counts if you did it by hand, with sweat and tear
 
 I've been using LLMs since ChatGPT dragged them into the mainstream, and pretty early figured out it's all about the prompt and the context: feed it mush, get mush back.
 
-When AI coding blew up, I just vibecoded, a full-on AI delirium, lol. Now it does a lot of the work, and often does it really well. I trust it, but I still keep an eye on what it's doing and how.
+When AI coding blew up, I just vibecoded, a full-on AI delirium, lol. These days I trust it, but I still keep an eye on what it's doing and how.
 
 My main tool now is [Claude Code](https://claude.com/claude-code), right in the terminal. Gemini and ChatGPT are backup, to just chat or double-check an answer.
 
@@ -78,13 +82,17 @@ Personally, the whole AI thing really gets me going, because I'm deep into philo
 
 ### // Beyond tech
 
-<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and weird indie stuff, plus something casual to keep my hands busy while I listen to something.
+<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and weird indie stuff, plus something casual to keep my hands busy while I listen to something. My ten favorites are [sorted into tiers](https://github.com/nadludyna/top10gier), entirely IMHO. I also made a game, [heurystyka](https://github.com/nadludyna/heurystyka), a road trip that measures your biases.
 
 <img src="assets/icons/modding.svg" width="26" align="absmiddle" alt="" /> **Modding**: small Minecraft modpacks I throw together in [Prism Launcher](https://prismlauncher.org), and Fallout New Vegas / TTW built with the [Viva New Vegas](https://vivanewvegas.moddinglinked.com/intro.html), [Mojave Express](https://mojaveexpressguide.com/docs/Introduction) and [Wasteland Survival Guide](https://wastelandsurvival.guide/docs/intro) guides.
 
-<img src="assets/icons/typing.svg" width="26" align="absmiddle" alt="" /> **Typing**: Monkeytype, mostly to switch my brain off. Got into keyboards through [Dark Project](https://darkproject.eu/catalog?category=Keyboards), built my own switch set from their parts, and ended up on magnetic MonsGeek boards. Right now it's a [FUN60 Ultra TMR](https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/) with Astrolink switches.
+<img src="assets/icons/typing.svg" width="26" align="absmiddle" alt="" /> **Typing**: Monkeytype, mostly to switch my brain off. I type so much that I built my own trainer, [typetrain](https://github.com/nadludyna/typetrain), it hunts your weak spots. Got into keyboards through [Dark Project](https://darkproject.eu/catalog?category=Keyboards), built my own switch set from their parts, and ended up on magnetic MonsGeek boards. Right now it's a [FUN60 Ultra TMR](https://www.monsgeek.com/product/monsgeek-fun60-ultra-tmr-magnetic-switch-keyboard/) with Astrolink switches.
 
 <img src="assets/icons/music.svg" width="26" align="absmiddle" alt="" /> **Music**: what usually ends up in my headphones
+
+<details>
+<summary><b>Ten shelves</b> · from The Caretaker to Михаил Круг</summary>
+<br>
 
 <details>
 <summary><img src="assets/icons/atmosphere.svg" width="26" align="absmiddle" alt="" /> <b>Atmosphere</b> · ambient · drone · dark ambient · hauntology · vaporwave · barber beats</summary>
@@ -319,17 +327,9 @@ Personally, the whole AI thing really gets me going, because I'm deep into philo
 <br><br>
 </details>
 
+</details>
 
 
----
-
-### // Why nadludyna
-
-It's the Ukrainian word for Nietzsche's Übermensch, just in Latin letters. Yeah, big word for a nickname, I know.
-
-I've done plenty of stuff in my life I'm not proud of. At some point it hit me that you can't change the past, and dragging it around like a sack of bricks isn't an option either, you just get stuck. That's where Amor Fati came in, basically saying yes to all of it, because all of it is how I got here. I only found Nietzsche recently, but it was like, wait, this is about me, I've been living this.
-
-And it's not about being better than anyone. All the human, all too human stuff is still in me, same as in everyone, the small motives hiding behind big words. The difference is I've got this spot I can step back to, like a third person, and look at myself and see what's actually going on. Nietzsche said man is a rope stretched between the animal and the Übermensch. So yeah, I'm somewhere on that rope. Still walking.
 
 ---
 
