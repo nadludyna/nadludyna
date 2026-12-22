@@ -82,7 +82,7 @@ Personally, the whole AI thing really gets me going, because I'm deep into philo
 
 ### // Beyond tech
 
-<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and weird indie stuff, plus something casual to keep my hands busy while I listen to something. My ten favorites are [sorted into tiers](https://github.com/nadludyna/top10gier), entirely IMHO. I made one too, [heurystyka](https://github.com/nadludyna/heurystyka), a road game that measures your biases.
+<img src="assets/icons/gaming.svg" width="26" align="absmiddle" alt="" /> **Gaming**: mostly atmospheric worlds, immersive sims, horror and weird indie stuff, plus something casual to keep my hands busy while I listen to something. My ten favorites are [sorted into tiers](https://github.com/nadludyna/top10gier), entirely IMHO. I also made a game, [heurystyka](https://github.com/nadludyna/heurystyka), a road trip that measures your biases.
 
 <img src="assets/icons/modding.svg" width="26" align="absmiddle" alt="" /> **Modding**: small Minecraft modpacks I throw together in [Prism Launcher](https://prismlauncher.org), and Fallout New Vegas / TTW built with the [Viva New Vegas](https://vivanewvegas.moddinglinked.com/intro.html), [Mojave Express](https://mojaveexpressguide.com/docs/Introduction) and [Wasteland Survival Guide](https://wastelandsurvival.guide/docs/intro) guides.
 
