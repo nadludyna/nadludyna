@@ -20,7 +20,7 @@ It's the Ukrainian word for Nietzsche's Übermensch, just in Latin letters. Yeah
 
 I've done plenty of stuff in my life I'm not proud of. At some point it hit me that you can't change the past, and dragging it around like a sack of bricks isn't an option either, you just get stuck. That's where Amor Fati came in, basically saying yes to all of it, because all of it is how I got here. I only found Nietzsche recently, but it was like, wait, this is about me, I've been living this.
 
-And it's not about being better than anyone. All the human, all too human stuff is still in me, same as in everyone, the small motives hiding behind big words. The difference is I've got this spot I can step back to, like a third person, and look at myself and see what's actually going on. I even made a game around that, [heurystyka](https://github.com/nadludyna/heurystyka), a road trip that measures your biases. Nietzsche said man is a rope stretched between the animal and the Übermensch. So yeah, I'm somewhere on that rope. Still walking.
+And it's not about being better than anyone. All the human, all too human stuff is still in me, same as in everyone, the small motives hiding behind big words. The difference is I've got this spot I can step back to, like a third person, and look at myself and see what's actually going on. I even made a game around that, [heurystyka](https://github.com/nadludyna/heurystyka), a road trip that measures your biases.
 
 ---
 
