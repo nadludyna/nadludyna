@@ -1,8 +1,8 @@
-"""Social preview pictures (1280x640) for ТЯГА and TOP 10 GIER. typeTrain's is drawn in typetrain.html.
+"""Social preview picture (1280x640) for TOP 10 GIER. typeTrain's and ТЯГА's are drawn in their own pages.
 
-One template for both: the same grid, sizes and slots. Each project brings only its
-colour, its mark, its name font and its own ornament. Marks and ornaments drawn by a project
-itself are fetched from its repo, so the pictures always use the current ones. Writes
+The template holds the grid, sizes and slots. A project brings only its colour, its mark, its
+name font and its own ornament. Marks and ornaments drawn by a project itself are fetched from
+its repo, so the picture always uses the current ones. Writes
 out/<name>.html; render.js turns those into out/<name>.png. See README.md.
 """
 import base64
@@ -99,35 +99,6 @@ def foot(stack, *rest):
 def uri(svg):
     return "url('data:image/svg+xml," + urllib.parse.quote(svg) + "')"
 
-# ---------------------------------------------------------------- ТЯГА
-# ТЯГА's own sky and water, from its index.html (the header's sky, --water-dark),
-# with the sun moved to the corner and two more clouds where it was.
-O = "#ff6b2c"
-TY_SKY = boost(f"""<svg viewBox="0 0 340 56"><g fill="none" stroke="{O}" stroke-linecap="round" stroke-linejoin="round"><path d="M14 44h56a10 10 0 0 0-4-19 14 14 0 0 0-26-5 11 11 0 0 0-20 6 9 9 0 0 0-6 18z" stroke-opacity=".34" stroke-width="1.5"/><path d="M178 22h36a7 7 0 0 0-3-13 9 9 0 0 0-17-3 7 7 0 0 0-13 4 6 6 0 0 0-3 12z" stroke-opacity=".28" stroke-width="1.4"/><path d="M80 52h18" stroke-opacity=".22" stroke-width="1.3"/><path transform="translate(240 4) scale(.8)" d="M14 44h56a10 10 0 0 0-4-19 14 14 0 0 0-26-5 11 11 0 0 0-20 6 9 9 0 0 0-6 18z" stroke-opacity=".34" stroke-width="1.8"/><path transform="translate(128 -2)" d="M178 22h36a7 7 0 0 0-3-13 9 9 0 0 0-17-3 7 7 0 0 0-13 4 6 6 0 0 0-3 12z" stroke-opacity=".28" stroke-width="1.4"/><path d="M262 48h24M270 52h12" stroke-opacity=".22" stroke-width="1.3"/><g stroke-opacity=".43" stroke-width="1.6" transform="translate(92 4)"><path d="M14 26c6-6 12-6 15 0c3-6 9-6 15 0"/><path d="M52 14c4-4 8-4 10 0c2-4 6-4 10 0"/><path d="M2 40c3-3 6-3 8 0c2-3 5-3 8 0"/></g></g><g fill="{O}" fill-opacity=".36"><circle cx="90" cy="10" r="1.3"/><circle cx="150" cy="4" r="1.1"/><circle cx="238" cy="14" r="1"/><circle cx="330" cy="6" r="1.1"/><circle cx="6" cy="12" r="1"/></g></svg>""")
-
-reeds = f"<svg xmlns='http://www.w3.org/2000/svg' width='54' height='44' viewBox='0 0 54 44'><g fill='none' stroke='{O}' stroke-linecap='round' stroke-linejoin='round'><g stroke-opacity='0.42' stroke-width='1.7'><path d='M8 42V19M15 42V10M22 42V21M31 42V13M39 42V25'/><rect x='12' y='1' width='6' height='12' rx='3' fill='{O}' fill-opacity='0.32'/><rect x='28' y='4' width='6' height='11' rx='3' fill='{O}' fill-opacity='0.32'/></g><path d='M15 42c-5-5-10-7-14-8M31 42c4-6 9-9 15-10' stroke-opacity='0.28' stroke-width='1.4'/></g></svg>"
-float_ = f"<svg xmlns='http://www.w3.org/2000/svg' width='34' height='44' viewBox='0 0 34 44'><g fill='none' stroke='{O}' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.6'><path d='M17 9V2' stroke-opacity='0.50'/><circle cx='17' cy='2' r='1.6' fill='{O}' fill-opacity='0.70' stroke='none'/><path d='M10 16a7 7 0 0 0 14 0z' stroke-opacity='0.45'/><path d='M10 16a7 7 0 0 1 14 0z' fill='{O}' fill-opacity='0.60' stroke-opacity='0.45'/><path d='M3 24c6 3 22 3 28 0' stroke-opacity='0.25'/></g></svg>"
-fish = f"<svg xmlns='http://www.w3.org/2000/svg' width='220' height='44' viewBox='0 0 220 44'><g fill='{O}'><path d='M24 30c7-7 18-7 25 0-7 7-18 7-25 0zm-9-6 9 6-9 6z' fill-opacity='0.26'/><path d='M160 35c5-5 13-5 18 0-5 5-13 5-18 0zm-7-4 7 4-7 4z' fill-opacity='0.22'/><path d='M104 40c3-3 8-3 11 0-3 3-8 3-11 0zm-4-2.5 4 2.5-4 2.5z' fill-opacity='0.16'/></g><g fill='none' stroke='{O}' stroke-linecap='round' stroke-linejoin='round' stroke-opacity='0.30' stroke-width='1.2'><circle cx='55' cy='25' r='2'/><circle cx='60' cy='21' r='1.5'/><circle cx='63' cy='18' r='1'/></g></svg>"
-waves = f"<svg xmlns='http://www.w3.org/2000/svg' width='132' height='44' viewBox='0 0 132 44'><g fill='none' stroke='{O}' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.6'><path d='M0 16c22-8 44-8 66 0s44 8 66 0' stroke-opacity='0.30'/><path d='M-33 27c22-6 44-6 66 0s44 6 66 0 44-6 66 0' stroke-opacity='0.17'/><path d='M0 37c22-4 44-4 66 0s44 4 66 0' stroke-opacity='0.09'/></g></svg>"
-k = 1.55; H = 44 * k
-reeds, float_, fish, waves = (boost(x) for x in (reeds, float_, fish, waves))
-TY_BAND_STYLE = "background:" + ",".join([
-    f"{uri(reeds)} left 96px bottom 0/{54*k}px {H}px no-repeat",
-    f"{uri(float_)} right 96px bottom 0/{34*k}px {H}px no-repeat",
-    f"{uri(fish)} center bottom 0/{220*k}px {H}px no-repeat",
-    f"{uri(fish)} left 300px bottom 0/{220*k*.8}px {H*.8}px no-repeat",
-    f"{uri(waves)} left -20px bottom 0/{132*k}px {H}px repeat-x"])
-
-# ТЯГА's sun, in the top left corner over the icon (where TOP 10 GIER has its moon), larger and brighter
-TY_EXTRA = """<svg style="position:absolute;left:96px;top:30px;overflow:visible;color:var(--a)" width="130" height="100" viewBox="0 0 130 100" fill="none" stroke="currentColor" stroke-linecap="round">
-  <circle cx="36" cy="38" r="17" fill="currentColor" fill-opacity=".24" stroke-opacity="1" stroke-width="2.6"/>
-  <path d="M36 13v-9M36 63v9M11 38H2M61 38h9M18.3 20.3l-6.4-6.4M53.7 20.3l6.4-6.4M18.3 55.7l-6.4 6.4M53.7 55.7l6.4 6.4" stroke-opacity=".95" stroke-width="2.6"/>
-  <path d="M0 84h84M30 92h70" stroke-opacity=".38" stroke-width="1.6"/>
-  <g fill="currentColor" stroke="none"><circle cx="92" cy="16" r="1.5" fill-opacity=".5"/><circle cx="120" cy="50" r="1.3" fill-opacity=".4"/></g></svg>"""
-
-icon = fetch("tyaga", "winres/icon.svg").decode("utf-8")
-TY_MARK = re.sub(r"<!--.*?-->", "", icon, flags=re.S).replace('<svg ', '<svg width="240" height="240" ', 1)
-
 # ---------------------------------------------------------------- TOP 10 GIER
 # The site's own ornament: HP hearts, bats and the moon up top; on the ground line the
 # grass under glass, the skeleton with a gamepad, the GG grave and the mimic. The ground
@@ -171,14 +142,6 @@ ten = base64.b64encode(fetch("top10gier", "grafika/samodzielna_grafika/based_log
 T10_MARK = f'<img src="data:image/png;base64,{ten}" width="206" height="206" style="mix-blend-mode:screen">'
 
 PROJECTS = {
-  "tyaga": dict(bg="#131313", tile="#161616", accent=O, accent_rgb="255,107,44",
-    name_css="font-size:112px;font-weight:800;letter-spacing:.05em",
-    name="ТЯГА", pre="Reel it in.",
-    tag='Paste a YouTube link, <b>get a file.</b>',
-    desc="One small portable program for Windows. Nothing to install, nothing left behind. The downloading is done by yt-dlp.",
-    chips=chips([("MP4, best quality", None), ("M4A / MP3 + real covers", None), ("playlists", None), ("no sponsors", None)]),
-    foot=foot("Go · Windows 10 · 11", "github.com/nadludyna/tyaga"),
-    sky=TY_SKY, extra=TY_EXTRA, band="", band_style=TY_BAND_STYLE, mark=TY_MARK),
   "top10gier": dict(bg="#0d0d0d", tile="#141414", accent=G, accent_rgb="0,255,136",
     name_css="font-family:Rajdhani;font-size:128px;font-weight:700;letter-spacing:.02em;margin-top:2px;margin-bottom:-8px;background:linear-gradient(90deg,#fff,#8a8a8a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent",
     name="TOP 10 GIER", pre="Hall of fame",
