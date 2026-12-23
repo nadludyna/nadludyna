@@ -1,0 +1,88 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>typeTrain's social preview: ten fingers, ten trains</title>
+<style>
+@font-face{font-family:"Geist Mono";src:url(fonts/GeistMono-Medium.woff2);font-weight:500}
+@font-face{font-family:"Space Grotesk";src:url(fonts/SpaceGrotesk.woff2);font-weight:300 700}
+html,body{margin:0;background:#0e0e10}
+svg{display:block}
+</style></head><body><svg id="s" width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+// Every finger is a train in its colour on the site, its cars are the keys it types, its windscreen is the nail.
+// The caret stands before the t of "train": the train with the T has its lights on, and they fall on that letter.
+const GLASS = "#141414", ACCENT = "#e9c85e", INK = "#141416", LIT = "#fff0bd", STEEL = "#4a4a55";
+const PALM = "#2a2a31", RAIL = "#565661", TIE = "#3b3b44", BEAM = "#5a4e2b", BEAM_TIE = "#483e22", BEAM_RAIL = "#7e6e3e", THUMB_STEEL = "#62626e";
+const FINGER = { pinky: ["#c084fc", "#7c4fae"], ring: ["#60a5fa", "#2f66ad"], middle: ["#4ade80", "#178a4a"], index: ["#fb923c", "#c25f12"], thumb: ["#44444f", "#1c1c21"] };
+const LEFT = [["pinky", "Q", "A", "Z"], ["ring", "W", "S", "X"], ["middle", "E", "D", "C"], ["index", "RT", "FG", "VB"]];
+const RIGHT = [["index", "YU", "HJ", "NM"], ["middle", "I", "K", ","], ["ring", "O", "L", "."], ["pinky", "P", ";", "/"]];
+const TIP = { pinky: 276, ring: 218, middle: 196, index: 222 }; // where each finger ends
+// a car, the gap between two fingers and between two hands
+const W = 92, H = 58, R = 13, LIP = 8, JOIN = 7, GAP = 14, APART = 256, PITCH = W + GAP;
+const HAND = 4 * W + 3 * GAP, X0 = (1280 - 2 * HAND - APART) / 2, X1 = X0 + HAND;
+const TOP_ROW = 392, FOOT = TOP_ROW + 2 * (H + JOIN); // where the rows of Q and of Z end
+let ids = 0;
+
+const box = (x, y, w, h, t, b) => `M${x + t} ${y}H${x + w - t}A${t} ${t} 0 0 1 ${x + w} ${y + t}V${y + h - b}A${b} ${b} 0 0 1 ${x + w - b} ${y + h}H${x + b}A${b} ${b} 0 0 1 ${x} ${y + h - b}V${y + t}A${t} ${t} 0 0 1 ${x + t} ${y}Z`;
+const path = (d, fill, more = "") => `<path d="${d}" fill="${fill}" ${more}/>`;
+function windscreen(x, y, lit, shine = lit ? 0.6 : 0.16, mirror = false) {
+  const id = "g" + ids++, g = box(x + 17, y + 17, W - 34, 38, (W - 34) / 2, 9), a = x + W / 2 - 6;
+  return path(g, lit ? LIT : GLASS) + `<clipPath id="${id}"><path d="${g}"/></clipPath>` + `<g clip-path="url(#${id})">` + path(`M${a + 8} ${y + 10}h11l-26 52h-11ZM${a + 25} ${y + 10}h5l-26 52h-5Z`, "#fff", `fill-opacity="${shine}" ${mirror ? `transform="translate(${2 * x + W} 0) scale(-1 1)"` : ""}`) + "</g>";
+}
+function car(x, y, h, [face, side], keys, front, lit) {
+  const t = front ? W / 2 : R, foot = y + h - LIP, half = W / 2;
+  let s = path(box(x, y, W, h, t, R), side) + path(box(x, y, W, h - LIP, t, R), face);
+  if (keys.length === 2) s += path(`M${x + half - 1} ${foot - H + LIP}h2V${foot}h-2Z`, side); // the index finger types two columns
+  if (lit) s += path(box(x + half + 6, foot - H + LIP + 5, half - 11, H - LIP - 10, 8, 8), ACCENT);
+  [...keys].forEach((ch, i) => {
+    s += `<text x="${x + 10 + i * half + (lit && i ? 3 : 0)}" y="${foot - 11}">${ch}</text>`;
+    if ("FJ".includes(ch)) s += path(box(x + 11 + i * half, foot - 7, 17, 3, 1.5, 1.5), side);
+  });
+  return s + (front ? windscreen(x, y, lit) : "");
+}
+// a track along a curve
+function track(p) {
+  const at = (t) => [0, 1].map((i) => { const u = 1 - t; return u * u * u * p[0][i] + 3 * u * u * t * p[1][i] + 3 * u * t * t * p[2][i] + t * t * t * p[3][i]; });
+  const N = 200, pts = []; let length = 0, last = at(0), next = 14, ties = "";
+  for (let k = 0; k <= N; k++) {
+    const q = at(k / N), a = at(Math.max(0, k / N - 0.002)), b = at(Math.min(1, k / N + 0.002)), d = Math.hypot(b[0] - a[0], b[1] - a[1]);
+    length += Math.hypot(q[0] - last[0], q[1] - last[1]); last = q;
+    const n = [-(b[1] - a[1]) / d, (b[0] - a[0]) / d]; pts.push([...q, ...n]);
+    if (length >= next) { next += 16; ties += `M${q[0] + n[0] * 17} ${q[1] + n[1] * 17}L${q[0] - n[0] * 17} ${q[1] - n[1] * 17}`; }
+  }
+  const rail = (o) => "M" + pts.map(([x, y, nx, ny]) => `${(x + nx * o).toFixed(1)} ${(y + ny * o).toFixed(1)}`).join("L");
+  return `<path d="${ties}" stroke="${TIE}" stroke-width="6" fill="none"/><path d="${rail(10)}${rail(-10)}" stroke="${RAIL}" stroke-width="3.5" fill="none"/>`;
+}
+// the palm is the depot: the trains leave it. Drawn as the left hand's, the right one is its mirror
+function palm(mirror) {
+  const web = FOOT - 34; // between two fingers
+  let d = `M${X0 + 5} ${web}`;
+  for (let i = 0; i < 3; i++) { const x = X0 + i * PITCH + W; d += `L${x} ${web}A${GAP / 2} ${GAP / 2} 0 0 0 ${x + GAP} ${web}`; }
+  d += `H${X1 - 5}C${X1 - 5} ${FOOT + 4} ${X1 + 4} ${FOOT + 16} ${X1 + 26} ${FOOT - 8}L${X1 - 20} 660H${X0 + 44}C${X0 + 14} 620 ${X0 + 5} 580 ${X0 + 5} ${FOOT}Z`;
+  let s = path(d, PALM);
+  for (let i = 0; i < 4; i++) { const x = X0 + i * PITCH + W / 2, to = X0 + HAND * 0.47 + (i - 1.5) * 52; s += track([[x, FOOT - 6], [x, FOOT + 60], [to, 592], [to, 668]]); }
+  // the thumb types the space, whose key is dark and has no letter
+  const x = X1 - 36, turn = `rotate(42 ${x} 640)`, front = 640 - 190, back = front + 106 + JOIN + 6;
+  const both = (y, h, t) => path(box(x - W / 2, y, W, h, t, R), FINGER.thumb[1], `transform="translate(0 ${LIP}) ${turn}"`) + path(box(x - W / 2, y, W, h, t, R), FINGER.thumb[0], `transform="${turn}"`);
+  s += path(`M${x - 15} ${back - 40}h30v60h-30Z`, THUMB_STEEL, `transform="${turn}"`) + both(front, 106, W / 2) + both(back, 140, R);
+  s += `<g transform="${turn}">${windscreen(x - W / 2, front, false, 0.08, mirror)}</g>`;
+  return `<g transform="${mirror ? "translate(1280 0) scale(-1 1)" : ""}">${s}</g>`;
+}
+const fingers = (hand, x0, lit) => hand.map(([finger, ...cars], i) => {
+  const x = x0 + i * PITCH, y = TIP[finger], c = FINGER[finger], now = finger === lit;
+  return path(`M${x + W / 2 - 15} ${TOP_ROW - 12}h30V${FOOT - 12}h-30Z`, STEEL) + car(x, y, TOP_ROW - y, c, cars[0], true, now) + [1, 2].map((k) => car(x, TOP_ROW + JOIN + (k - 1) * (H + JOIN), H, c, cars[k], false, false)).join("");
+}).join("");
+
+// the name: its t stands over the train that types it
+const axis = X0 + 3 * PITCH + W / 2, AIR = 8, CELL = (axis - X0 - 2 * AIR + 7) / 4.5, EM = CELL / 0.6, start = X0 - 6, LINE = 53 + EM * 0.7;
+const word = (t, x, fill) => `<text x="${x}" y="${LINE}" fill="${fill}">${t}</text>`;
+const beam = `M${axis - 15} ${TIP.index + 12}L${axis - 43} 0H${axis + 43}L${axis + 15} ${TIP.index + 12}Z`;
+let ahead = "";
+for (let y = TIP.index - 18; y > -8; y -= 16) ahead += path(`M${axis - 14} ${y}h28v6h-28Z`, BEAM_TIE);
+ahead += `<path d="M${axis - 8} 0V${TIP.index + 10}M${axis + 8} 0V${TIP.index + 10}" stroke="${BEAM_RAIL}" stroke-width="3.5"/>`;
+
+document.getElementById("s").innerHTML = `${path(beam, BEAM)}<clipPath id="beam"><path d="${beam}"/></clipPath><g clip-path="url(#beam)">${ahead}</g>
+${palm(false)}${palm(true)}
+<g font-family="Space Grotesk" font-weight="700" font-size="35" fill="${INK}">${fingers(LEFT, X0, "index")}${fingers(RIGHT, 1280 - X1)}</g>
+<clipPath id="tip"><circle cx="${axis}" cy="${TIP.index + W / 2}" r="${W / 2}"/></clipPath>${path(box(axis - 15, TIP.index - 2, 30, 13, 0, 6), LIT, 'clip-path="url(#tip)"')}
+<g font-family="Geist Mono" font-weight="500" font-size="${EM}">${word("type", start, "#f1f1f3")}${word("t", start + 4 * CELL + 2 * AIR, "#fff")}${word("rain", start + 5 * CELL + 2 * AIR, "#b9b9c0")}</g>
+${path(box(Math.round(start + 4 * CELL + AIR - 4.5), 49, 9, Math.round(EM * 0.95), 1, 1), ACCENT)}`;
+</script></body></html>
