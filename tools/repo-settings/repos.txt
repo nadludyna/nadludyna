@@ -12,5 +12,5 @@ nadludyna   | -           | github-profile,profile-readme,repo-templates,social-
 top10gier   | deployments | html,css,javascript,tier-list,gaming,university-project         | Ten favorite games, sorted into tiers
 heurystyka  | releases    | go,serious-game,cognitive-biases,behavioral-economics           | A road game that measures your biases
 tyaga       | releases    | go,yt-dlp,ffmpeg,youtube-downloader,portable                    | Paste a YouTube link, reel in a file
-typetrain   | deployments | go,svelte,webassembly,postgresql,touch-typing,adaptive-learning | Touch typing that hunts your weak spots
+typetrain   | deployments | go,svelte,webassembly,postgresql,touch-typing,adaptive-learning | Trains all ten fingers to type without looking
 .github     | -           | yaml,community-health-files,issue-templates,pull-request-template | Issue forms and PR template for every repo
