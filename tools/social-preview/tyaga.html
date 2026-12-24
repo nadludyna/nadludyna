@@ -86,13 +86,6 @@ const LIP_CREASES = { from: 0.2, to: 3.7, lines: [[0.42, 0.62], [0.02, 0.10], [-
 // Wrinkles cross the lip in the corner of the mouth: position and half-width.
 const LIP_WRINKLES = [[5.45, 0.05], [5.8, 0.055], [6.2, 0.055]];
 
-// The tongue lies on the floor of the mouth: its outline, clockwise from the throat.
-const TONGUE_POINTS = [
-  [560, 476], [612, 448], [672, 446], [724, 464], [752, 492], [738, 530], [680, 560], [600, 548],
-];
-const TONGUE = { height: 34, edge: 46, groove: [[570, 484], [640, 474], [712, 484]] };
-const THROAT = { centre: toPicture([612, 388]), radius: 150 }; // the darkest place in the mouth
-
 // Scales are rows of overlapping discs, in fish coordinates.
 const SCALES = { radius: 56, stepX: 46, stepY: 74, squash: 1.12, slope: 0.10, teeth: 34 };
 
@@ -548,38 +541,11 @@ function lipShadow(x, y) {
     + 1.1 * smoothstep(14, -24, sample(nearLipDistances, x + 16, y - 20));
 }
 
-const tongue = smoothCurve(TONGUE_POINTS.map(toPicture), true);
-const groove = smoothCurve(TONGUE.groove.map(toPicture), false);
-
-// The inside of the mouth: walls that come out of the dark near the lip, and the tongue. Both stay
-// darker than the lip, and the throat is black.
+// The empty mouth: everything inside the lip is black.
 function drawMouth() {
-  const box = boxAround(lip.points);
-  const onTongue = new Float32Array(WIDTH * HEIGHT), heights = new Float32Array(WIDTH * HEIGHT);
-  eachPixel(box, (x, y, i) => {
-    onTongue[i] = depthInside(tongue, x, y);
-    const { distance, position } = nearest(groove, x, y);
-    heights[i] = TONGUE.height * roundedEdge(onTongue[i], TONGUE.edge)
-      - 4 * bell(distance, 9) * smoothstep(2, 1.2, position); // the groove runs out before the tip
+  eachPixel(boxAround(lip.points), (x, y, i) => {
+    if (isInside(lip, x, y)) paint(i, NIGHT);
   });
-  eachPixel(box, (x, y, i) => {
-    if (!isInside(lip, x, y)) return;
-    paint(i, grain(wallTone(x, y, nearest(lip, x, y).distance, -onTongue[i]), SKIN_PALETTE));
-    if (onTongue[i] > -1) paint(i, grain(tongueTone(x, y, lightOnRelief(heights, x, y)), SKIN_PALETTE), clamp(onTongue[i] + 0.5));
-  });
-}
-
-// 0 in the throat, 1 where the light gets to.
-function outOfThroat(x, y) {
-  return smoothstep(0.25, 1.25, Math.hypot(x - THROAT.centre[0], y - THROAT.centre[1]) / THROAT.radius);
-}
-
-function wallTone(x, y, fromLip, fromTongue) {
-  return 0.85 * outOfThroat(x, y) * smoothstep(0, 16, fromLip) - 0.7 * fade(fromTongue, 12);
-}
-
-function tongueTone(x, y, light) {
-  return lookUp(SKIN_TONES, light) * mix(0.2, 0.78, outOfThroat(x, y)) - 0.8 * fade(nearest(lip, x, y).distance, 10);
 }
 
 function drawLip({ from, to, start, curve }) {
