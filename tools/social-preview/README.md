@@ -10,7 +10,7 @@ the keys that finger types on the site, in the finger's colour there. The caret 
 the "t" of "train", so the train with the T has its lights on. The colours and the keys are
 written in the page: change them there when the site's change.
 
-ТЯГА's is a drawing of its own too, `tyaga.html`: a fish hooked by the lip, with a play button
+ТЯГА's is a drawing of its own too, `tyaga.html`: an alfonsino hooked by the lip, with a play button
 for a pupil, drawn pixel by pixel on a canvas. Its colours, sizes and curves are constants at the
 top of the file, and nothing is fetched.
 
