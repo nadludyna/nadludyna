@@ -1,7 +1,8 @@
 <!doctype html>
-<!-- ТЯГА's social preview, 1280x640: a fish in profile, hooked by the lip, with a play button for a
-     pupil. Drawn pixel by pixel on a canvas. Open this file in a browser to see it; render.js
-     saves it as out/tyaga.png. -->
+<!-- ТЯГА's social preview, 1280x640: a splendid alfonsino (Beryx splendens), a red deep-sea fish with
+     huge eyes, hooked by the lip, with a play button for a pupil. Its lip is thicker than in life: a
+     thin one wouldn't show the pull. Drawn pixel by pixel on a canvas. Open this file in a browser to
+     see it; render.js saves it as out/tyaga.png. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -57,8 +58,8 @@ const FISH = { scale: 1.06, turn: -0.10, from: [668, 402], to: [590, 399] };
 
 // Control points of smooth curves, in fish coordinates: [x, y] or [x, y, radius].
 const BODY_POINTS = [ // the outline, clockwise from the forehead; most of it is outside the picture
-  [560, -140], [590, -40], [635, 40], [676, 110], [722, 176], [770, 240], [740, 400], [790, 560],
-  [720, 660], [600, 760], [-200, 760], [-300, 300], [-200, -300],
+  [560, -140], [590, -40], [635, 40], [676, 110], [709, 150], [757, 179], [792, 207], [740, 400],
+  [790, 560], [720, 660], [600, 760], [-200, 760], [-300, 300], [-200, -300],
 ];
 const COVER_POINTS = [ // the gill cover's edge, top to bottom; the cover is between it and the mouth
   [405, -60], [300, 40], [238, 180], [225, 330], [247, 470], [315, 580], [420, 700],
@@ -66,23 +67,34 @@ const COVER_POINTS = [ // the gill cover's edge, top to bottom; the cover is bet
 const RIDGE_POINTS = [ // the ridge on the gill cover, along its edge
   [268, 226, 0], [262, 300, 1], [276, 390, 1], [318, 470, 1], [392, 532, 1], [480, 580, 0.6], [560, 640, 0],
 ];
-const LIP_POINTS = [ // the lip, a closed tube: from the hook along the upper lip, the corner, the lower lip
-  [812, 236, 26], [800, 176, 25], [754, 180, 28], [696, 222, 40], [628, 268, 46], [562, 340, 40],
+const MAXILLA_POINTS = [ // the upper jaw's bone, behind the corner of the mouth; its front is under the lip
+  [640, 300], [560, 296], [492, 322], [438, 372], [404, 432], [412, 486], [462, 520], [520, 520], [600, 440],
+];
+const LIP_POINTS = [ // the lip, a closed tube: from the hook down the near side to the corner of the
+  // mouth, along the lower lip and up the far side; both sides run straight to the hook, pulled tight
+  [873, 159, 17], [845, 157, 20], [798, 186, 26], [712, 244, 40], [632, 298, 44], [564, 358, 38],
   [528, 434, 24], [552, 512, 32], [632, 563, 45], [732, 589, 51], [806, 570, 46], [832, 530, 36],
-  [814, 466, 24], [787, 396, 16], [792, 312, 18],
+  [814, 466, 24], [786, 396, 16], [797, 321, 16], [821, 259, 16], [842, 208, 16],
 ];
 
 // Places on the lip are given as positions: 0 is LIP_POINTS[0], 1.5 is halfway from [1] to [2].
-const FAR_LIP = { from: 11.6, to: 14.7 }; // the part on the other side of the mouth
-const LIP_SHADE = { from: 10.6, to: 15.6, blend: 1.6 }; // darker around the far part; 15.6 is 0.6 again
+const FAR_LIP = 11; // from here to the hook, the lip is on the other side of the mouth
+const LIP_SHADE = { from: 10.6, to: 16.4, blend: 1.6 }; // darker around the far part
 // Creases run along the upper lip from the hook. Each has its place across the lip at the start and
 // at the end: -1 is the edge at the mouth, 1 the outer edge.
-const LIP_CREASES = { from: 1, to: 4.2, lines: [[0.42, 0.62], [0.02, 0.10], [-0.38, -0.52]] };
+const LIP_CREASES = { from: 0.2, to: 3.7, lines: [[0.42, 0.62], [0.02, 0.10], [-0.38, -0.52]] };
 // Wrinkles cross the lip in the corner of the mouth: position and half-width.
 const LIP_WRINKLES = [[5.45, 0.05], [5.8, 0.055], [6.2, 0.055]];
 
+// The tongue lies on the floor of the mouth: its outline, clockwise from the throat.
+const TONGUE_POINTS = [
+  [560, 476], [612, 448], [672, 446], [724, 464], [752, 492], [738, 530], [680, 560], [600, 548],
+];
+const TONGUE = { height: 34, edge: 46, groove: [[570, 484], [640, 474], [712, 484]] };
+const THROAT = { centre: toPicture([612, 388]), radius: 150 }; // the darkest place in the mouth
+
 // Scales are rows of overlapping discs, in fish coordinates.
-const SCALES = { radius: 84, stepX: 72, stepY: 112, squash: 1.12, slope: 0.10 };
+const SCALES = { radius: 56, stepX: 46, stepY: 74, squash: 1.12, slope: 0.10, teeth: 34 };
 
 const CHEEK = { centre: toPicture([330, 440]), radius: 190 };
 const EYE = { centre: toPicture([409, 128]), radius: 137 * FISH.scale };
@@ -94,13 +106,14 @@ const GLINT = {
 };
 
 // The hook is drawn in its own coordinates too: 0, 0 is the centre of the bend, y points down, the
-// shank is on the right and the point on the left. toHook() turns it and puts it in the lip.
+// shank is on the right and the point on the left. toHook() puts it in the lip and turns it so that
+// the shank and the line lie along the pull, halfway between the directions of the lip's two sides.
 // wire and line are radii, half the thickness; blade is the outline of the tip with its barb.
 const HOOK = {
-  centre: toPicture([790, 190]), turn: 0.30,
-  bend: 45, wire: 9.5, shankTop: -88, pointTop: -60,
-  blade: [[-54.5, -54], [-54.5, -66], [-47, -98], [-36, -74], [-22, -40], [-35.5, -52]],
-  eyelet: { y: -102, radius: 15, wire: 6 },
+  centre: toPicture([842, 147]), turn: 0.52,
+  bend: 44, wire: 9.5, shankTop: -72, pointTop: -48,
+  blade: [[-53.5, -42], [-53.5, -54], [-46, -86], [-35, -62], [-21, -28], [-34.5, -40]],
+  eyelet: { y: -94, radius: 15, wire: 6 },
   line: 2.6,
 };
 
@@ -377,6 +390,7 @@ function drawNight() {
 const body = smoothCurve(BODY_POINTS.map(toPicture), true);
 const coverEdge = smoothCurve(COVER_POINTS.map(toPicture), false);
 const ridge = smoothCurve(RIDGE_POINTS.map(toPicture), false);
+const maxilla = smoothCurve(MAXILLA_POINTS.map(toPicture), true);
 
 // One pass over the body: the relief of the body and the gill cover first, then its light turned
 // into tones, with scales behind the gill cover's edge and smooth skin on the cover.
@@ -410,6 +424,7 @@ function bodyHeight(x, y, depth) {
   return 210 * roundedEdge(depth, 250)
     - 70 * clamp((y - 300) / 340) ** 2
     + 12 * bell(fromEye - 14, 12)
+    + 9 * bell(fromEye - 40, 7) * smoothstep(EYE.centre[0] - 40, EYE.centre[0] + 60, x) // a second rim: bone, not skin
     - 60 * smoothstep(70, -10, fromEye);
 }
 
@@ -422,7 +437,8 @@ function coverHeight(x, y, depth) {
   return 40 * cheek
     + 20 * roundedEdge(depth, 26)
     + 12 * smoothstep(-3, 10, outwards) * ridgeEnds
-    - 6 * bell(outwards, 9);
+    - 6 * bell(outwards, 9)
+    + 16 * roundedEdge(depthInside(maxilla, x, y), 16);
 }
 
 // The tone of the scales: each has a light edge, a dark root and the shadow of the scales over it.
@@ -430,11 +446,12 @@ function coverHeight(x, y, depth) {
 function scalesTone(x, y, skin, fromCover) {
   const fromOpening = fromCover - (3 + 24 * bell(y - 350, 180));
   if (fromOpening < 0) return 0;
-  const { depth, gap } = scaleAt(...toFish(x, y));
+  const { depth, gap, angle } = scaleAt(...toFish(x, y));
+  const tooth = 0.5 + 0.5 * Math.cos(angle * SCALES.teeth); // the edge is a comb of small teeth
   return skin + 0.25
-    + 0.9 * bell(depth - 8, 6)
-    - 0.8 * smoothstep(26, 95, depth)
-    - 1.5 * fade(gap, 9)
+    + (0.5 + 0.6 * tooth) * bell(depth - 6, 5)
+    - 0.8 * smoothstep(18, 64, depth)
+    - 1.5 * fade(gap, 6)
     - 2.4 * fade(fromOpening, 22) * (1 + 0.6 * smoothstep(30, 0, fromOpening));
 }
 
@@ -451,11 +468,14 @@ function scaleAt(x, y) {
     const middleRow = Math.round((slopedY - shift) / stepY);
     for (let row = middleRow - 1; row <= middleRow + 1; row++) {
       const distance = Math.hypot(x - column * stepX, (slopedY - row * stepY - shift) * squash);
-      if (distance < radius) return { depth: radius - distance, gap };
+      if (distance < radius) {
+        const angle = Math.atan2((slopedY - row * stepY - shift) * squash, x - column * stepX);
+        return { depth: radius - distance, gap, angle };
+      }
       gap = Math.min(gap, distance - radius);
     }
   }
-  return { depth: 0, gap }; // a hole between the discs; at the current sizes there are none
+  return { depth: 0, gap, angle: 0 }; // a hole between the discs; at the current sizes there are none
 }
 
 // ---------------------------------------------------------------- eye
@@ -508,49 +528,76 @@ function drawPlayTriangle(layer) {
 // ---------------------------------------------------------------- mouth and lip
 
 const lip = smoothCurve(LIP_POINTS.map(toPicture), true);
-const lipNearest = perPixel(new Array(WIDTH * HEIGHT), (x, y) => nearest(lip, x, y));
+// The near and the far side are separate tubes, because at the hook one lies over the other.
+const nearLip = lipPart(0, FAR_LIP);
+const farLip = lipPart(FAR_LIP, LIP_POINTS.length);
+const nearLipDistances = perPixel(new Float32Array(WIDTH * HEIGHT),
+  (x, y) => nearest(nearLip.curve, x, y).distance);
 
-function isFarLip(position) {
-  return position > FAR_LIP.from && position < FAR_LIP.to;
+// The lip between two positions. Its curve runs on a little past them, so that no joint shows where the
+// two sides meet; `start` is the position it begins at.
+function lipPart(from, to) {
+  const start = Math.max(0, from - 2), end = Math.min(LIP_POINTS.length, to + 2);
+  const points = [...lip.points, lip.points[0]].slice(start * STEPS, end * STEPS + 1);
+  return { from, to, start, curve: makeCurve(points, false) };
 }
 
 // The shadow of the near lip on the skin: dark right next to it, and cast down and to the left.
 function lipShadow(x, y) {
-  const distanceAt = (atX, atY) => {
-    const { distance, position } = sample(lipNearest, atX, atY);
-    return isFarLip(position) ? Infinity : distance;
-  };
-  return 1.7 * fade(distanceAt(x, y), 11) + 1.1 * smoothstep(14, -24, distanceAt(x + 16, y - 20));
+  return 1.7 * fade(sample(nearLipDistances, x, y), 11)
+    + 1.1 * smoothstep(14, -24, sample(nearLipDistances, x + 16, y - 20));
 }
 
-// The empty mouth: everything inside the lip is black.
+const tongue = smoothCurve(TONGUE_POINTS.map(toPicture), true);
+const groove = smoothCurve(TONGUE.groove.map(toPicture), false);
+
+// The inside of the mouth: walls that come out of the dark near the lip, and the tongue. Both stay
+// darker than the lip, and the throat is black.
 function drawMouth() {
-  eachPixel(boxAround(lip.points), (x, y, i) => {
-    if (isInside(lip, x, y)) paint(i, NIGHT);
+  const box = boxAround(lip.points);
+  const onTongue = new Float32Array(WIDTH * HEIGHT), heights = new Float32Array(WIDTH * HEIGHT);
+  eachPixel(box, (x, y, i) => {
+    onTongue[i] = depthInside(tongue, x, y);
+    const { distance, position } = nearest(groove, x, y);
+    heights[i] = TONGUE.height * roundedEdge(onTongue[i], TONGUE.edge)
+      - 4 * bell(distance, 9) * smoothstep(2, 1.2, position); // the groove runs out before the tip
+  });
+  eachPixel(box, (x, y, i) => {
+    if (!isInside(lip, x, y)) return;
+    paint(i, grain(wallTone(x, y, nearest(lip, x, y).distance, -onTongue[i]), SKIN_PALETTE));
+    if (onTongue[i] > -1) paint(i, grain(tongueTone(x, y, lightOnRelief(heights, x, y)), SKIN_PALETTE), clamp(onTongue[i] + 0.5));
   });
 }
 
-// The far or the near part of the lip. They are drawn separately because the hook's point goes
-// between them.
-function drawLip(far) {
-  eachPixel(boxAround(lip.points), (x, y, i) => {
-    const { distance, position } = lipNearest[i];
-    if (distance > 1 || isFarLip(position) !== far) return;
-    paint(i, grain(lipTone(x, y, lipNearest[i], far), GLOSSY_PALETTE), clamp(0.5 - distance));
+// 0 in the throat, 1 where the light gets to.
+function outOfThroat(x, y) {
+  return smoothstep(0.25, 1.25, Math.hypot(x - THROAT.centre[0], y - THROAT.centre[1]) / THROAT.radius);
+}
+
+function wallTone(x, y, fromLip, fromTongue) {
+  return 0.85 * outOfThroat(x, y) * smoothstep(0, 16, fromLip) - 0.7 * fade(fromTongue, 12);
+}
+
+function tongueTone(x, y, light) {
+  return lookUp(SKIN_TONES, light) * mix(0.2, 0.78, outOfThroat(x, y)) - 0.8 * fade(nearest(lip, x, y).distance, 10);
+}
+
+function drawLip({ from, to, start, curve }) {
+  eachPixel(boxAround(curve.points), (x, y, i) => {
+    const place = nearest(curve, x, y);
+    place.position += start;
+    if (place.distance > 1 || place.position < from || place.position > to) return;
+    paint(i, grain(lipTone(x, y, place), GLOSSY_PALETTE), clamp(0.5 - place.distance));
   });
 }
 
-function lipTone(x, y, { dx, dy, radius, position }, far) {
+function lipTone(x, y, { dx, dy, radius, position }) {
   const nx = dx / radius, ny = dy / radius;
   const [alongX, alongY] = directionAt(lip, position);
   const across = alongX * ny - alongY * nx; // -1 is the edge at the mouth, 1 the outer edge
   let tone = lookUp(LIP_TONES, lightOnRound(nx, ny));
 
-  // the flesh swells around the hook, and the shank casts a shadow on it
-  const fromHook = Math.hypot(x - HOOK.centre[0], y - HOOK.centre[1]);
-  tone += 0.45 * bell(fromHook - 34, 26);
-  if (far && fromHook < 110) tone -= 2 * fade(nearest(shank, x + 2, y - 5).distance, 7);
-  if (!far && fromHook < 90) tone -= 2.6 * fade(nearest(shank, x + 3, y - 1).distance, 6);
+  if (Math.hypot(x - HOOK.centre[0], y - HOOK.centre[1]) < 110) tone -= wireShadow(x, y, position);
 
   if (position > LIP_CREASES.from && position < LIP_CREASES.to) {
     const along = (position - LIP_CREASES.from) / (LIP_CREASES.to - LIP_CREASES.from);
@@ -563,23 +610,31 @@ function lipTone(x, y, { dx, dy, radius, position }, far) {
     tone -= 1.1 * bell(position - centre - 0.12 * across, width) * smoothstep(-0.1, 0.75, -across);
   }
 
-  const wrapped = position < LIP_SHADE.to - LIP_POINTS.length ? position + LIP_POINTS.length : position;
-  tone -= 1.7 * smoothstep(0, LIP_SHADE.blend, Math.min(wrapped - LIP_SHADE.from, LIP_SHADE.to - wrapped));
+  tone -= 1.7 * smoothstep(0, LIP_SHADE.blend, Math.min(position - LIP_SHADE.from, LIP_SHADE.to - position));
   tone -= 0.7 * smoothstep(7, 10, position) * smoothstep(400, 640, y); // the lower lip's underside
   return tone;
 }
 
+// The shadow of the hook's wire on the lip: wide on the far side, which is some way behind it, thin on
+// the near side, which touches it.
+function wireShadow(x, y, position) {
+  if (position > FAR_LIP) return 2 * fade(nearest(hookWire, x + 2, y - 5).distance, 7);
+  const place = nearest(hookWire, x, y);
+  return 1.5 * fade(place.distance, 3) * wireInFront(place.position);
+}
+
 // ---------------------------------------------------------------- hook and line
 
-// The bend is half a circle. Its right part belongs to the shank, in front of the lip; its left
-// part to the point, behind the lip. Both include the step where they meet, so no gap shows.
-const BEND_STEPS = 20, BEND_SPLIT = 11;
-const bend = Array.from({ length: BEND_STEPS + 1 }, (_, k) => {
-  const angle = k / BEND_STEPS * Math.PI;
-  return [HOOK.bend * Math.cos(angle), HOOK.bend * Math.sin(angle), HOOK.wire];
-});
-const shank = makeCurve([[HOOK.bend, HOOK.shankTop, HOOK.wire], ...bend.slice(0, BEND_SPLIT + 1)].map(toHook), false);
-const point = makeCurve([...bend.slice(BEND_SPLIT), [-HOOK.bend, HOOK.pointTop, HOOK.wire]].map(toHook), false);
+// From the eyelet down the shank, around the bend, which is half a circle, and up to the blade.
+const BEND_STEPS = 20;
+const hookWire = makeCurve([
+  [HOOK.bend, HOOK.shankTop, HOOK.wire],
+  ...Array.from({ length: BEND_STEPS + 1 }, (_, k) => {
+    const angle = k / BEND_STEPS * Math.PI;
+    return [HOOK.bend * Math.cos(angle), HOOK.bend * Math.sin(angle), HOOK.wire];
+  }),
+  [-HOOK.bend, HOOK.pointTop, HOOK.wire],
+].map(toHook), false);
 const blade = makeCurve(HOOK.blade.map(toHook), true);
 
 const EYELET_STEPS = 18;
@@ -595,26 +650,29 @@ const line = makeCurve([
   [HOOK.bend, lineBottom, HOOK.line], [HOOK.bend, lineBottom - 200, HOOK.line],
 ].map(toHook), false);
 
-// The part of the hook behind the near lip: the point and its blade with the barb.
-function drawHookPoint() {
-  drawWire(point);
+// The near lip sits in the bend: up to this position (the end of the wire's 7th segment) the wire is in
+// front of it, from there on behind it.
+const LIP_ON_WIRE = 7 / STEPS;
+
+// 1 where the wire is in front of the near lip, 0 where it is behind it, blended around LIP_ON_WIRE.
+function wireInFront(position) {
+  return smoothstep(LIP_ON_WIRE + 0.15, LIP_ON_WIRE - 0.15, position);
+}
+
+function drawHook() {
+  for (const part of [line, eyelet, hookWire]) drawWire(part);
   eachPixel(boxAround(blade.points), (x, y, i) => {
     paint(i, BONE, clamp(depthInside(blade, x, y) + 0.5));
   });
 }
 
-// The part in front of it, with the line.
-function drawHookShank() {
-  drawWire(line);
-  drawWire(eyelet);
-  drawWire(shank);
-}
-
-function drawWire(wire) {
+// Draws a wire up to a position, with the near lip's shadow where it goes behind the lip.
+function drawWire(wire, end = Infinity) {
   eachPixel(boxAround(wire.points), (x, y, i) => {
-    const { distance, dx, dy, radius } = nearest(wire, x, y);
-    if (distance > 1) return;
-    const tone = 1 + 3 * smoothstep(-0.42, 0.5, lightOnRound(dx / radius, dy / radius));
+    const { distance, dx, dy, radius, position } = nearest(wire, x, y);
+    if (distance > 1 || position > end) return;
+    const tone = 1 + 3 * smoothstep(-0.42, 0.5, lightOnRound(dx / radius, dy / radius))
+      - 2.2 * fade(sample(nearLipDistances, x, y), 2.5) * (1 - wireInFront(position));
     paint(i, grain(tone, GLOSSY_PALETTE), clamp(0.5 - distance));
   });
 }
@@ -636,10 +694,10 @@ function draw() {
   drawBody();
   drawEye();
   drawMouth();
-  drawLip(true);
-  drawHookPoint();
-  drawLip(false);
-  drawHookShank();
+  drawLip(farLip);
+  drawHook();
+  drawLip(nearLip);
+  drawWire(hookWire, LIP_ON_WIRE); // again: here it is in front of the lip
   drawWord();
   showPicture();
 }
