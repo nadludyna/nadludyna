@@ -112,8 +112,6 @@ Ten shelves, from The Caretaker to Михаил Круг. The Caretaker fan proj
 
 </details>
 
----
-
 **Languages** · Ukrainian and Russian (native) · English (native-level) · Polish (conversational) · German (basic)
 
 <p align="center">
