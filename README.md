@@ -5,36 +5,32 @@
 ### // Things I’ve built
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · [Try it in your browser](https://nadludyna.github.io/typetrain/)<br>
-If going from **A** to **S** slows you down, the trainer slips words like *last* and *fast* into your practice.
+Touch typing trainer that drills your weak spots.
 
 <img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · [Windows & Linux downloads](https://github.com/nadludyna/tyaga/releases/latest)<br>
-This started as a script. Now it can split a full album on YouTube into tracks, complete with tags and cover art.
+Downloads video and music from YouTube, with tags and cover art.
 
 <img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · [Download](https://github.com/nadludyna/heurystyka/releases/latest) · In&nbsp;Polish<br>
-You’re a merchant on the road to a fair. Ten riddles test whether you’ll double-check your first answer.
+A 15-minute game that tests whether you check your first answer.
 
 <img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · [Reviews](https://nadludyna.github.io/top10gier/) · In&nbsp;Polish<br>
-My ten favorite games, ranked in three tiers. Click a cover for my review. Good luck catching the cat.
+My ten favorite games in three tiers, with reviews.
 
 ### // How I work
 
-> If the wall is crooked, painting it won’t make it straight.
+Define the problem, look for an existing solution, build my own only if nothing fits.
 
-I like figuring out which bit of a problem actually matters. Then I look for someone who’s already solved it. Half the fun of getting an old game to run is finding some ancient forum post by a guy who had my exact problem.
-
-AI writes a lot of my code. I give it context, try the result myself and keep poking at the bits that feel off. I’ve never understood why doing something the hard way should earn you extra points. Unless you enjoy it, in which case, fair enough.
+AI writes most of my code. I set the direction and check the result.
 
 ### // Around the keyboard
 
-<img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **Linux.** I used to be a distro hopper. The annoying kind. I went back to Windows for games and mods, then Omarchy got me curious about Linux again. I still prefer KDE to tiling window managers.
+<img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **Linux** · KDE Plasma
 
-<img src="assets/icons/modding.svg" width="24" align="absmiddle" alt=""> **Modding.** I put together Minecraft modpacks and run a Fabric server. A script checks for mod updates for me. With *Fallout: New Vegas*, putting the mod list together is practically a game in itself.
+<img src="assets/icons/modding.svg" width="24" align="absmiddle" alt=""> **Modding** · Minecraft modpacks, a Fabric server, Fallout: New Vegas
 
-<img src="assets/icons/typing.svg" width="24" align="absmiddle" alt=""> **Keyboards.** I got into them through Dark Project, mixed and matched switch parts and eventually landed on a magnetic MonsGeek FUN60 Ultra TMR with Astrolink switches.
+<img src="assets/icons/typing.svg" width="24" align="absmiddle" alt=""> **Keyboard** · MonsGeek FUN60 Ultra TMR, Astrolink switches
 
 ### // What’s in my headphones
-
-Ten shelves, from The Caretaker to Михаил Круг. The Caretaker fan projects get a shelf of their own. And yes, the build mode music from *The Sims* made the cut.
 
 <details>
 <summary><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> <b>Atmosphere</b> · The Caretaker, Boards of Canada, C418</summary>
