@@ -33,6 +33,10 @@ AI writes most of my code. I set the direction and check the result.
 ### // What’s in my headphones
 
 <details>
+<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Music</b> · ambient, electronic, rock, classical, pop, game soundtracks</summary>
+<br>
+
+<details>
 <summary><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> <b>Atmosphere</b> · The Caretaker, Boards of Canada, C418</summary>
 
 <p><b>Ambient &amp; drone</b> · <a href="https://music.youtube.com/search?q=Eternal+Depths">Eternal Depths</a> · <a href="https://music.youtube.com/search?q=Warmth">Warmth</a> · <a href="https://music.youtube.com/search?q=Alphaxone">Alphaxone</a> · <a href="https://music.youtube.com/search?q=Atrium+Carceri">Atrium Carceri</a> · <a href="https://music.youtube.com/search?q=The+Caretaker">The Caretaker</a> · <a href="https://music.youtube.com/search?q=William+Basinski+The+Disintegration+Loops">William Basinski — The Disintegration Loops</a><br>
@@ -108,7 +112,11 @@ AI writes most of my code. I set the direction and check the result.
 
 </details>
 
-**Languages** · Ukrainian and Russian (native) · English (native-level) · Polish (conversational) · German (basic)
+</details>
+
+### // Languages
+
+Ukrainian and Russian (native) · English (native-level) · Polish (conversational) · German (basic)
 
 <p align="center">
   <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
