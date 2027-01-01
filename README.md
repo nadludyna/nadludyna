@@ -1,8 +1,8 @@
 <img src="assets/header.svg" width="100%" alt="A point of light sweeps across scattered dashes and lines them up.">
 
-<h2 align="center">Hey there, Space Cowboy <img src="assets/icons/hey.svg" width="30" align="absmiddle" alt=""></h2>
+<h3 align="center">Hey there, Space Cowboy <img src="assets/icons/hey.svg" width="30" align="absmiddle" alt=""></h3>
 
-## // Things I’ve built
+### // Things I’ve built
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · [Try it in your browser](https://nadludyna.github.io/typetrain/)<br>
 If going from **A** to **S** slows you down, the trainer slips words like *last* and *fast* into your practice.
@@ -16,7 +16,7 @@ You’re a merchant on the road to a fair. Ten riddles test whether you’ll dou
 <img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · [Reviews](https://nadludyna.github.io/top10gier/) · In&nbsp;Polish<br>
 My ten favorite games, ranked in three tiers. Click a cover for my review. Good luck catching the cat.
 
-## // How I work
+### // How I work
 
 > If the wall is crooked, painting it won’t make it straight.
 
@@ -24,7 +24,7 @@ I like figuring out which bit of a problem actually matters. Then I look for som
 
 AI writes a lot of my code. I give it context, try the result myself and keep poking at the bits that feel off. I’ve never understood why doing something the hard way should earn you extra points. Unless you enjoy it, in which case, fair enough.
 
-## // Around the keyboard
+### // Around the keyboard
 
 <img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **Linux.** I used to be a distro hopper. The annoying kind. I went back to Windows for games and mods, then Omarchy got me curious about Linux again. I still prefer KDE to tiling window managers.
 
@@ -32,7 +32,7 @@ AI writes a lot of my code. I give it context, try the result myself and keep po
 
 <img src="assets/icons/typing.svg" width="24" align="absmiddle" alt=""> **Keyboards.** I got into them through Dark Project, mixed and matched switch parts and eventually landed on a magnetic MonsGeek FUN60 Ultra TMR with Astrolink switches.
 
-## // What’s in my headphones
+### // What’s in my headphones
 
 Ten shelves, from The Caretaker to Михаил Круг. The Caretaker fan projects get a shelf of their own. And yes, the build mode music from *The Sims* made the cut.
 
@@ -111,8 +111,6 @@ Ten shelves, from The Caretaker to Михаил Круг. The Caretaker fan proj
 <b>On the road</b> · <a href="https://music.youtube.com/playlist?list=OLAK5uy_mr278vVdfMs0V6rtNg7iwYfkQ4dTzc4bU">Easy Delivery Co.</a> · <a href="https://music.youtube.com/search?q=My+Summer+Car+techno">My Summer Car techno</a> · <a href="https://music.youtube.com/search?q=GTA+radio">GTA radio</a></p>
 
 </details>
-
----
 
 **Languages** · Ukrainian and Russian (native) · English (native-level) · Polish (conversational) · German (basic)
 
