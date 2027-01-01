@@ -2,7 +2,7 @@
 
 <h3 align="center">Hey there, Space Cowboy <img src="assets/icons/hey.svg" width="30" align="absmiddle" alt=""></h3>
 
-### // Things I’ve built
+### // Projects
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · [Try it in your browser](https://nadludyna.github.io/typetrain/)<br>
 Touch typing trainer that drills your weak spots.
