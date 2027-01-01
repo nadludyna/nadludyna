@@ -2,10 +2,6 @@
 
 <h2 align="center">Hey there, Space Cowboy <img src="assets/icons/hey.svg" width="30" align="absmiddle" alt=""></h2>
 
-I’m Oleksandr. I go on Monkeytype to switch my brain off. Somewhere between “one more run” and “why do I always slow down on the same two letters?” I ended up building a typing trainer.
-
-That’s how a lot of my projects start. Something bugs me, I go looking for a fix, and every now and then I come back with a tool of my own. If you find a use for one, help yourself.
-
 ## // Things I’ve built
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · [Try it in your browser](https://nadludyna.github.io/typetrain/)<br>
