@@ -8,7 +8,7 @@
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Type without looking
 
-<img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · Video and music out of YouTube
+<img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · YouTube video and music
 
 <img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · Measures your biases
 
@@ -16,7 +16,7 @@
 
 ### // AI
 
-<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs the whole setup
+<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs the setup
 
 <img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> GPT · Codex · Antigravity
 
