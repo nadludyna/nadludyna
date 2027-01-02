@@ -5,16 +5,16 @@
 ### // Projects
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · [Try it in your browser](https://nadludyna.github.io/typetrain/)<br>
-Touch typing trainer that drills your weak spots.
+Trains all ten fingers to type without looking
 
 <img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · [Windows & Linux downloads](https://github.com/nadludyna/tyaga/releases/latest)<br>
-Downloads video and music from YouTube, with tags and cover art.
+Yanks video and music out of YouTube by the lip
 
 <img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · [Download](https://github.com/nadludyna/heurystyka/releases/latest) · In&nbsp;Polish<br>
-A 15-minute game that tests whether you check your first answer.
+A road game that measures your biases
 
 <img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · [Reviews](https://nadludyna.github.io/top10gier/) · In&nbsp;Polish<br>
-Ten favorite games in three tiers, with reviews.
+Ten favorite games, sorted into tiers
 
 ### // Approach
 
