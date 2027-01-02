@@ -60,12 +60,11 @@
 
 <details>
 <summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Artists</b></summary>
-<br>
 <blockquote>
 
 <details>
 <summary><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> Atmosphere</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=Alphaxone">Alphaxone</a><br>
 <a href="https://music.youtube.com/search?q=Atrium+Carceri">Atrium Carceri</a><br>
 <a href="https://music.youtube.com/playlist?list=OLAK5uy_mutZ0A5Ekpmw-PcwIwOKs0kldJ6Y2myVw">Boards of Canada</a><br>
@@ -79,24 +78,24 @@
 <a href="https://music.youtube.com/search?q=Warmth">Warmth</a><br>
 <a href="https://music.youtube.com/search?q=William+Basinski+The+Disintegration+Loops">William Basinski — The Disintegration Loops</a><br>
 <a href="https://music.youtube.com/search?q=Windows96">Windows96</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/ghost.svg" width="24" align="absmiddle" alt=""> The Caretaker fan projects</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=Light+and+Darkness+Context+Switch">Light and Darkness</a><br>
 <a href="https://music.youtube.com/search?q=Milwaukee+Protocol+Caretaker">Milwaukee Protocol</a><br>
 <a href="https://music.youtube.com/search?q=The+Caretakers+Nowhere+at+the+Millennium+of+Space+Redux">Nowhere at the Millennium of Space: Redux</a><br>
 <a href="https://music.youtube.com/search?q=Tome+of+Patina+and+Self-recursion">Tome of Patina and Self-recursion</a><br>
 <a href="https://music.youtube.com/search?q=The+Patients+vCJD">vCJD</a><br>
 <a href="https://music.youtube.com/search?q=We+Are+Eternal">We Are Eternal</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/classical.svg" width="24" align="absmiddle" alt=""> Classical</summary>
-<blockquote>
+<p>
 <a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Bach">Bach</a><br>
 <a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Chopin">Chopin</a><br>
 <a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Liszt">Liszt</a><br>
@@ -105,22 +104,22 @@
 <a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Tchaikovsky">Tchaikovsky</a><br>
 <a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Wagner">Wagner</a><br>
 <a href="https://www.youtube.com/@EssentialClassics">more on Essential Classics</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/oldies.svg" width="24" align="absmiddle" alt=""> Golden oldies</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=Elvis+Presley">Elvis Presley</a><br>
 <a href="https://music.youtube.com/search?q=Frank+Sinatra">Frank Sinatra</a><br>
 <a href="https://music.youtube.com/channel/UC_X19d3yM9Nq1_4QSFP3EVQ">Jerry Burnham</a> &amp; <a href="https://music.youtube.com/channel/UCuC44ynuN075dUfz3TTLbvw">Don Burnham</a><br>
 <a href="https://music.youtube.com/search?q=Marty+Robbins">Marty Robbins</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/pop.svg" width="24" align="absmiddle" alt=""> Pop</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=ADELA">ADELA</a><br>
 <a href="https://music.youtube.com/search?q=Billie+Eilish">Billie Eilish</a><br>
 <a href="https://music.youtube.com/search?q=Caroline+Polachek">Caroline Polachek</a><br>
@@ -136,12 +135,12 @@
 <a href="https://music.youtube.com/search?q=Sabrina+Carpenter">Sabrina Carpenter</a><br>
 <a href="https://music.youtube.com/search?q=Shygirl">Shygirl</a><br>
 <a href="https://music.youtube.com/search?q=Studio+Killers">Studio Killers</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/electronic.svg" width="24" align="absmiddle" alt=""> Electronic</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=Aphex+Twin">Aphex Twin</a><br>
 <a href="https://music.youtube.com/search?q=Arca">Arca</a><br>
 <a href="https://music.youtube.com/search?q=Bj%C3%B6rk">Björk</a><br>
@@ -158,12 +157,12 @@
 <a href="https://music.youtube.com/search?q=SOPHIE">SOPHIE</a><br>
 <a href="https://music.youtube.com/search?q=Susumu+Hirasawa">Susumu Hirasawa</a><br>
 <a href="https://music.youtube.com/search?q=Vangelis+Blade+Runner">Vangelis — Blade Runner</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/rock.svg" width="24" align="absmiddle" alt=""> Rock &amp; metal</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=Alice+in+Chains+Them+Bones">Alice in Chains — Them Bones</a><br>
 <a href="https://music.youtube.com/@RomanSecetra">Devin Townsend Project</a><br>
 <a href="https://music.youtube.com/search?q=Godspeed+You%21+Black+Emperor">Godspeed You! Black Emperor</a><br>
@@ -190,12 +189,12 @@
 <a href="https://music.youtube.com/search?q=Tool">Tool</a><br>
 <a href="https://music.youtube.com/search?q=Yes">Yes</a><br>
 <a href="https://music.youtube.com/search?q=%D0%9A%D0%B8%D0%BD%D0%BE">Кино</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/opposite.svg" width="24" align="absmiddle" alt=""> Loud &amp; chaotic</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=2hollis">2hollis</a><br>
 <a href="https://music.youtube.com/search?q=bye2">bye2</a><br>
 <a href="https://music.youtube.com/search?q=Don+Toliver">Don Toliver</a><br>
@@ -214,12 +213,12 @@
 <a href="https://music.youtube.com/search?q=vertigoaway">vertigoaway</a><br>
 <a href="https://music.youtube.com/search?q=Yameii+Online">Yameii Online</a><br>
 <a href="https://music.youtube.com/search?q=Yeat">Yeat</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/scene.svg" width="24" align="absmiddle" alt=""> Eastern Europe</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=1.Kla%24">1.Kla$</a><br>
 <a href="https://music.youtube.com/search?q=BATO">BATO</a><br>
 <a href="https://music.youtube.com/search?q=Boulevard+Depo">Boulevard Depo</a><br>
@@ -249,12 +248,12 @@ Klavdia Petrivna <a href="https://www.youtube.com/watch?v=nApYUBVaJYY">①</a> <
 <a href="https://music.youtube.com/search?q=%D0%A1%D0%BA%D1%80%D1%8F%D0%B1%D0%B8%D0%BD">Скрябін</a><br>
 <a href="https://music.youtube.com/search?q=%D0%A8%D0%BE%D1%80%D1%82%D0%BF%D0%B0%D1%80%D0%B8%D1%81">Шортпарис</a><br>
 <a href="https://genius.com/albums/Shtrihcod/5331">Штрихкод</a>
-</blockquote>
+</p>
 </details>
 
 <details>
 <summary><img src="assets/icons/games.svg" width="24" align="absmiddle" alt=""> Game soundtracks</summary>
-<blockquote>
+<p>
 <a href="https://music.youtube.com/search?q=Against+the+Storm+soundtrack">Against the Storm</a><br>
 <a href="https://music.youtube.com/search?q=Baba+Is+You+soundtrack">Baba Is You</a><br>
 <a href="https://music.youtube.com/search?q=Balatro+soundtrack">Balatro</a><br>
@@ -302,7 +301,7 @@ Klavdia Petrivna <a href="https://www.youtube.com/watch?v=nApYUBVaJYY">①</a> <
 <a href="https://music.youtube.com/search?q=Toby+Fox+Undertale+Deltarune+soundtrack">Undertale & Deltarune</a><br>
 <a href="https://music.youtube.com/search?q=Vintage+Story+soundtrack">Vintage Story</a><br>
 <a href="https://music.youtube.com/search?q=Yume+Nikki+soundtrack">Yume Nikki</a>
-</blockquote>
+</p>
 </details>
 
 </blockquote>
