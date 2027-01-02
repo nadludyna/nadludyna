@@ -290,10 +290,8 @@
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-de.svg" width="24" align="absmiddle" alt=""> German · Basic
 
-<p align="center">
-  <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
-  <a href="https://steamcommunity.com/id/nadludyna/"><img src="assets/icons/c-steam.svg" width="40" alt="Steam" title="Steam" /></a>&nbsp;
-  <a href="https://monkeytype.com/profile/nadludyna"><img src="assets/icons/c-monkeytype.svg" width="40" alt="Monkeytype" title="Monkeytype" /></a>
-</p>
+### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>// Links
+
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/link-x.svg" width="24" align="absmiddle" alt=""> **[X](https://x.com/nadludyna)** · <img src="assets/icons/link-steam.svg" width="24" align="absmiddle" alt=""> **[Steam](https://steamcommunity.com/id/nadludyna/)** · <img src="assets/icons/link-monkeytype.svg" width="24" align="absmiddle" alt=""> **[Monkeytype](https://monkeytype.com/profile/nadludyna)**
 
 <h3 align="center">See you, Space Cowboy <img src="assets/icons/hey.svg" width="30" align="absmiddle" alt=""></h3>
