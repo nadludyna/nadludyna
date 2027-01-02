@@ -2,7 +2,7 @@
 
 <h3 align="center">Hey there, Space Cowboy <img src="assets/icons/hey.svg" width="30" align="absmiddle" alt=""></h3>
 
-### // Things I’ve built
+### // Projects
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · [Try it in your browser](https://nadludyna.github.io/typetrain/)<br>
 Touch typing trainer that drills your weak spots.
@@ -14,13 +14,13 @@ Downloads video and music from YouTube, with tags and cover art.
 A 15-minute game that tests whether you check your first answer.
 
 <img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · [Reviews](https://nadludyna.github.io/top10gier/) · In&nbsp;Polish<br>
-My ten favorite games in three tiers, with reviews.
+Ten favorite games in three tiers, with reviews.
 
-### // How I work
+### // Approach
 
-Define the problem, look for an existing solution, build my own only if nothing fits.
+Define the problem, look for an existing solution, build only if nothing fits.
 
-AI writes most of my code. I set the direction and check the result.
+AI writes most of the code. A human sets the direction and checks the result.
 
 ### // Around the keyboard
 
@@ -30,7 +30,11 @@ AI writes most of my code. I set the direction and check the result.
 
 <img src="assets/icons/typing.svg" width="24" align="absmiddle" alt=""> **Keyboard** · MonsGeek FUN60 Ultra TMR, Astrolink switches
 
-### // What’s in my headphones
+### // Music
+
+<details>
+<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> Ambient, electronic, rock, classical, pop, game soundtracks</summary>
+<br>
 
 <details>
 <summary><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> <b>Atmosphere</b> · The Caretaker, Boards of Canada, C418</summary>
@@ -108,7 +112,11 @@ AI writes most of my code. I set the direction and check the result.
 
 </details>
 
-**Languages** · Ukrainian and Russian (native) · English (native-level) · Polish (conversational) · German (basic)
+</details>
+
+### // Languages
+
+Ukrainian and Russian (native) · English (native-level) · Polish (conversational) · German (basic)
 
 <p align="center">
   <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
