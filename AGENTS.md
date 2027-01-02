@@ -9,7 +9,7 @@ or preview picture.
 
 | | |
 |---|---|
-| `README.md` | the profile page; "### // Name" headings, no `---` dividers and no level 2 headings (GitHub draws a line under them), badges flat-square on `#101510` |
+| `README.md` | the profile page; "### // Name" headings, no `---` dividers and no level 2 headings (GitHub draws a line under them), no badges: plain text in the page's own font |
 | `templates/project-readme.md` | the README layout for a project; copy it, fill the CAPS, drop what doesn't apply |
 | `templates/project-agents.md` | the AGENTS.md template; its Step 0 questions are asked first and answered by the maintainer |
 | `templates/release.yml` | a project's `.github/release.yml` once it has releases: sections for generated notes |
