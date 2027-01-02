@@ -6,17 +6,29 @@
 
 ### // Projects
 
+<table align="center">
+<tr>
+<td align="left" width="320">
+
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Type without looking
 
 <img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · YouTube video and music
 
-<img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · Measures your biases
+<img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · Measures biases
 
 <img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games
 
+</td>
+</tr>
+</table>
+
 ### // AI
 
-<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs the setup
+<table align="center">
+<tr>
+<td align="left" width="320">
+
+<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs setup
 
 <img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> GPT · Codex · Antigravity
 
@@ -24,19 +36,32 @@
 
 <img src="assets/icons/models.svg" width="24" align="absmiddle" alt=""> DeepSeek · GLM · Qwen · Kimi
 
+</td>
+</tr>
+</table>
+
 ### // System
-
-<img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **CachyOS** · KDE Plasma
-
-### // Music
-
-<details>
-<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Artists</b></summary>
-<br>
 
 <table align="center">
 <tr>
 <td align="left" width="320">
+
+<img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **CachyOS** · KDE Plasma
+
+</td>
+</tr>
+</table>
+
+### // Music
+
+<table align="center">
+<tr>
+<td align="left" width="320">
+
+<details>
+<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Artists</b></summary>
+<br>
+<blockquote>
 
 <details>
 <summary><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> Atmosphere</summary>
@@ -280,17 +305,32 @@ Klavdia Petrivna <a href="https://www.youtube.com/watch?v=nApYUBVaJYY">①</a> <
 </blockquote>
 </details>
 
+</blockquote>
+</details>
+
 </td>
 </tr>
 </table>
 
-</details>
-
 ### // Languages
 
-<img src="assets/icons/flag-ua.svg" width="24" align="absmiddle" alt="Ukrainian" title="Ukrainian: native"> Native · <img src="assets/icons/flag-ru.svg" width="24" align="absmiddle" alt="Russian" title="Russian: native"> Native · <img src="assets/icons/flag-gb.svg" width="24" align="absmiddle" alt="English" title="English: native-level"> Fluent
+<table align="center">
+<tr>
+<td align="left" width="320">
 
-<img src="assets/icons/flag-pl.svg" width="24" align="absmiddle" alt="Polish" title="Polish: full understanding, conversational"> Good · <img src="assets/icons/flag-de.svg" width="24" align="absmiddle" alt="German" title="German: basic"> Basic
+<img src="assets/icons/flag-ua.svg" width="24" align="absmiddle" alt=""> Ukrainian · Native
+
+<img src="assets/icons/flag-ru.svg" width="24" align="absmiddle" alt=""> Russian · Native
+
+<img src="assets/icons/flag-gb.svg" width="24" align="absmiddle" alt=""> English · Fluent
+
+<img src="assets/icons/flag-pl.svg" width="24" align="absmiddle" alt=""> Polish · Good
+
+<img src="assets/icons/flag-de.svg" width="24" align="absmiddle" alt=""> German · Basic
+
+</td>
+</tr>
+</table>
 
 </div>
 
