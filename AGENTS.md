@@ -19,6 +19,7 @@ or preview picture.
 | `tools/social-preview/` | the 1280×640 preview pictures from one template; a project adds its entry to `PROJECTS` in `build.py` |
 | `assets/header.svg` | the profile's animated header |
 | `assets/icons/` | the profile's SVG icons |
+| `assets/gap/` | the transparent gaps that indent the profile's rows, one per screen size; `fold` is 20 px narrower because GitHub pads a floated image by 20 px |
 
 ## A new project
 
@@ -38,7 +39,7 @@ A project the maintainer only keeps as it is gets the first steps it needs and n
 
 - **English is the base** of everything on GitHub: READMEs, docs, AGENTS.md, descriptions, release notes, issues, pull requests, commits, comments in code. Polish and Russian come in as inserts: a name (ТЯГА), a motto, a quote, a term from the domain, the product's own interface.
 - **Ask about forks, not steps.** A clear task is done and shown, not announced. Ask only where there is a real choice (what to build, a design direction, a name for something new: a project, a feature, a mode) or before anything hard to undo (deleting, publishing, a release): once, with a recommendation. Rewording a label that is already there, so that it fits, is not a fork: do it and say so in the summary.
-- The profile README is a minimal panel, readable at a glance by a recruiter and by a passer-by: rows of icon, name and a few words, no first person, no stories. Each section's rows sit left-aligned in one single-cell table, `width="320"` like the header picture, so the icons line up down the page. Every row fits on one line on a phone. A project's words are its description from `repos.txt`, cut down to fit. Change what was asked, keep the rest of the wording as it is.
+- The profile README is a minimal panel, readable at a glance by a recruiter and by a passer-by: rows of icon, name and a few words, no first person, no stories. Headings are centered. Rows start with a transparent gap from `assets/gap/`, whose width follows the screen, so the icons line up under the header picture: copy it from a neighboring row. No tables: GitHub's mobile app pins them to the left. Every row fits on one line on a phone. A project's words are its description from `repos.txt`, cut down to fit. Change what was asked, keep the rest of the wording as it is.
 - A change to a template or a tool also changes what every project gets: say which projects it touches.
 - **"Ask about forks" and "The agent merges its own work"** stand word for word in each project's AGENTS.md too, in a section "Shared with every nadludyna project" (from `templates/project-agents.md`): a cloud session sees only the project's repo, not this one. Change them here, in the template and in every project together; the weekly Repo settings run lists a project whose section differs in the drift issue.
 - **The agent merges its own work.** Work goes through a pull request; once its checks are green and the diff, read again, does what was asked, the agent squash-merges it. Green CI shows nothing broke, not that the right thing was done: that re-read is the agent's job. Talk about the change in plain words, not by PR number.

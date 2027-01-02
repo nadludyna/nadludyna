@@ -2,336 +2,293 @@
 
 <p align="center"><img src="assets/header.svg" width="320" alt="A point of light sweeps across scattered dashes and lines them up."></p>
 
-<div align="center">
+<h3 align="center">// Projects</h3>
 
-### // Projects
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Type without looking
 
-<table align="center">
-<tr>
-<td align="left" width="320">
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · YouTube video and music
 
-<img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Type without looking
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · Measures biases
 
-<img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · YouTube video and music
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games
 
-<img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · Measures biases
+<h3 align="center">// AI</h3>
 
-<img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs setup
 
-</td>
-</tr>
-</table>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> GPT · Codex · Antigravity
 
-### // AI
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/opensource.svg" width="24" align="absmiddle" alt=""> OpenCode · OpenRouter
 
-<table align="center">
-<tr>
-<td align="left" width="320">
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/models.svg" width="24" align="absmiddle" alt=""> DeepSeek · GLM · Qwen · Kimi
 
-<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs setup
+<h3 align="center">// System</h3>
 
-<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> GPT · Codex · Antigravity
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **CachyOS** · KDE Plasma
 
-<img src="assets/icons/opensource.svg" width="24" align="absmiddle" alt=""> OpenCode · OpenRouter
-
-<img src="assets/icons/models.svg" width="24" align="absmiddle" alt=""> DeepSeek · GLM · Qwen · Kimi
-
-</td>
-</tr>
-</table>
-
-### // System
-
-<table align="center">
-<tr>
-<td align="left" width="320">
-
-<img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **CachyOS** · KDE Plasma
-
-</td>
-</tr>
-</table>
-
-### // Music
-
-<table align="center">
-<tr>
-<td align="left" width="320">
+<h3 align="center">// Music</h3>
 
 <details>
-<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Artists</b></summary>
-<blockquote>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/fold-tablet.svg"><img src="assets/gap/fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Artists</b></summary>
+<br>
 
 <details>
-<summary><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> Atmosphere</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> Atmosphere</summary>
 <p>
-<a href="https://music.youtube.com/search?q=Alphaxone">Alphaxone</a><br>
-<a href="https://music.youtube.com/search?q=Atrium+Carceri">Atrium Carceri</a><br>
-<a href="https://music.youtube.com/playlist?list=OLAK5uy_mutZ0A5Ekpmw-PcwIwOKs0kldJ6Y2myVw">Boards of Canada</a><br>
-<a href="https://music.youtube.com/search?q=C418">C418</a><br>
-<a href="https://music.youtube.com/search?q=The+Caretaker">The Caretaker</a><br>
-<a href="https://music.youtube.com/search?q=Eternal+Depths">Eternal Depths</a><br>
-<a href="https://music.youtube.com/search?q=haircuts+for+men">haircuts for men</a><br>
-<a href="https://music.youtube.com/search?q=Kane+Parsons">Kane Parsons</a><br>
-<a href="https://music.youtube.com/search?q=Mabisyo">Mabisyo</a><br>
-<a href="https://music.youtube.com/search?q=Jerry+Martin+The+Sims+build+mode">The Sims (Build Mode)</a><br>
-<a href="https://music.youtube.com/search?q=Warmth">Warmth</a><br>
-<a href="https://music.youtube.com/search?q=William+Basinski+The+Disintegration+Loops">William Basinski — The Disintegration Loops</a><br>
-<a href="https://music.youtube.com/search?q=Windows96">Windows96</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Alphaxone">Alphaxone</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Atrium+Carceri">Atrium Carceri</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/playlist?list=OLAK5uy_mutZ0A5Ekpmw-PcwIwOKs0kldJ6Y2myVw">Boards of Canada</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=C418">C418</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=The+Caretaker">The Caretaker</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Eternal+Depths">Eternal Depths</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=haircuts+for+men">haircuts for men</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Kane+Parsons">Kane Parsons</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Mabisyo">Mabisyo</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Jerry+Martin+The+Sims+build+mode">The Sims (Build Mode)</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Warmth">Warmth</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=William+Basinski+The+Disintegration+Loops">William Basinski —</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=William+Basinski+The+Disintegration+Loops">The Disintegration Loops</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Windows96">Windows96</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/ghost.svg" width="24" align="absmiddle" alt=""> The Caretaker fan projects</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/ghost.svg" width="24" align="absmiddle" alt=""> The Caretaker fan projects</summary>
 <p>
-<a href="https://music.youtube.com/search?q=Light+and+Darkness+Context+Switch">Light and Darkness</a><br>
-<a href="https://music.youtube.com/search?q=Milwaukee+Protocol+Caretaker">Milwaukee Protocol</a><br>
-<a href="https://music.youtube.com/search?q=The+Caretakers+Nowhere+at+the+Millennium+of+Space+Redux">Nowhere at the Millennium of Space: Redux</a><br>
-<a href="https://music.youtube.com/search?q=Tome+of+Patina+and+Self-recursion">Tome of Patina and Self-recursion</a><br>
-<a href="https://music.youtube.com/search?q=The+Patients+vCJD">vCJD</a><br>
-<a href="https://music.youtube.com/search?q=We+Are+Eternal">We Are Eternal</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Light+and+Darkness+Context+Switch">Light and Darkness</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Milwaukee+Protocol+Caretaker">Milwaukee Protocol</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=The+Caretakers+Nowhere+at+the+Millennium+of+Space+Redux">Nowhere at the Millennium</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=The+Caretakers+Nowhere+at+the+Millennium+of+Space+Redux">of Space: Redux</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Tome+of+Patina+and+Self-recursion">Tome of Patina and Self-recursion</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=The+Patients+vCJD">vCJD</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=We+Are+Eternal">We Are Eternal</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/classical.svg" width="24" align="absmiddle" alt=""> Classical</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/classical.svg" width="24" align="absmiddle" alt=""> Classical</summary>
 <p>
-<a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Bach">Bach</a><br>
-<a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Chopin">Chopin</a><br>
-<a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Liszt">Liszt</a><br>
-<a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Rachmaninoff">Rachmaninoff</a><br>
-<a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Shostakovich">Shostakovich</a><br>
-<a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Tchaikovsky">Tchaikovsky</a><br>
-<a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Wagner">Wagner</a><br>
-<a href="https://www.youtube.com/@EssentialClassics">more on Essential Classics</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Bach">Bach</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Chopin">Chopin</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Liszt">Liszt</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Rachmaninoff">Rachmaninoff</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Shostakovich">Shostakovich</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Tchaikovsky">Tchaikovsky</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@HALIDONMUSIC/search?query=Wagner">Wagner</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/@EssentialClassics">more on Essential Classics</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/oldies.svg" width="24" align="absmiddle" alt=""> Golden oldies</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/oldies.svg" width="24" align="absmiddle" alt=""> Golden oldies</summary>
 <p>
-<a href="https://music.youtube.com/search?q=Elvis+Presley">Elvis Presley</a><br>
-<a href="https://music.youtube.com/search?q=Frank+Sinatra">Frank Sinatra</a><br>
-<a href="https://music.youtube.com/channel/UC_X19d3yM9Nq1_4QSFP3EVQ">Jerry Burnham</a> &amp; <a href="https://music.youtube.com/channel/UCuC44ynuN075dUfz3TTLbvw">Don Burnham</a><br>
-<a href="https://music.youtube.com/search?q=Marty+Robbins">Marty Robbins</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Elvis+Presley">Elvis Presley</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Frank+Sinatra">Frank Sinatra</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/channel/UC_X19d3yM9Nq1_4QSFP3EVQ">Jerry Burnham</a> &amp; <a href="https://music.youtube.com/channel/UCuC44ynuN075dUfz3TTLbvw">Don Burnham</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Marty+Robbins">Marty Robbins</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/pop.svg" width="24" align="absmiddle" alt=""> Pop</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/pop.svg" width="24" align="absmiddle" alt=""> Pop</summary>
 <p>
-<a href="https://music.youtube.com/search?q=ADELA">ADELA</a><br>
-<a href="https://music.youtube.com/search?q=Billie+Eilish">Billie Eilish</a><br>
-<a href="https://music.youtube.com/search?q=Caroline+Polachek">Caroline Polachek</a><br>
-<a href="https://music.youtube.com/search?q=Charli+XCX">Charli XCX</a><br>
-<a href="https://music.youtube.com/search?q=Dev+Lemons">Dev Lemons</a><br>
-<a href="https://music.youtube.com/search?q=Doja+Cat">Doja Cat</a><br>
-<a href="https://music.youtube.com/search?q=Dua+Lipa">Dua Lipa</a><br>
-<a href="https://music.youtube.com/search?q=Ice+Spice">Ice Spice</a><br>
-<a href="https://music.youtube.com/search?q=Magdalena+Bay">Magdalena Bay</a><br>
-<a href="https://music.youtube.com/search?q=Michael+Jackson">Michael Jackson</a><br>
-<a href="https://music.youtube.com/search?q=Modern+Talking">Modern Talking</a><br>
-<a href="https://music.youtube.com/search?q=PinkPantheress">PinkPantheress</a><br>
-<a href="https://music.youtube.com/search?q=Sabrina+Carpenter">Sabrina Carpenter</a><br>
-<a href="https://music.youtube.com/search?q=Shygirl">Shygirl</a><br>
-<a href="https://music.youtube.com/search?q=Studio+Killers">Studio Killers</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=ADELA">ADELA</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Billie+Eilish">Billie Eilish</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Caroline+Polachek">Caroline Polachek</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Charli+XCX">Charli XCX</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Dev+Lemons">Dev Lemons</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Doja+Cat">Doja Cat</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Dua+Lipa">Dua Lipa</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Ice+Spice">Ice Spice</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Magdalena+Bay">Magdalena Bay</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Michael+Jackson">Michael Jackson</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Modern+Talking">Modern Talking</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=PinkPantheress">PinkPantheress</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Sabrina+Carpenter">Sabrina Carpenter</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Shygirl">Shygirl</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Studio+Killers">Studio Killers</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/electronic.svg" width="24" align="absmiddle" alt=""> Electronic</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/electronic.svg" width="24" align="absmiddle" alt=""> Electronic</summary>
 <p>
-<a href="https://music.youtube.com/search?q=Aphex+Twin">Aphex Twin</a><br>
-<a href="https://music.youtube.com/search?q=Arca">Arca</a><br>
-<a href="https://music.youtube.com/search?q=Bj%C3%B6rk">Björk</a><br>
-<a href="https://music.youtube.com/search?q=Cynthoni">Cynthoni</a><br>
-<a href="https://music.youtube.com/search?q=Disasterpeace">Disasterpeace</a><br>
-<a href="https://music.youtube.com/search?q=Graham+Kartna">Graham Kartna</a><br>
-<a href="https://music.youtube.com/search?q=Kraftwerk">Kraftwerk</a><br>
-<a href="https://music.youtube.com/search?q=Lazerhawk">Lazerhawk</a><br>
-<a href="https://music.youtube.com/search?q=Lorn">Lorn</a><br>
-<a href="https://music.youtube.com/search?q=metaroom">metaroom</a><br>
-<a href="https://music.youtube.com/search?q=Orbital">Orbital</a><br>
-<a href="https://music.youtube.com/search?q=Perturbator">Perturbator</a><br>
-<a href="https://music.youtube.com/search?q=Scattle">Scattle</a><br>
-<a href="https://music.youtube.com/search?q=SOPHIE">SOPHIE</a><br>
-<a href="https://music.youtube.com/search?q=Susumu+Hirasawa">Susumu Hirasawa</a><br>
-<a href="https://music.youtube.com/search?q=Vangelis+Blade+Runner">Vangelis — Blade Runner</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Aphex+Twin">Aphex Twin</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Arca">Arca</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Bj%C3%B6rk">Björk</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Cynthoni">Cynthoni</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Disasterpeace">Disasterpeace</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Graham+Kartna">Graham Kartna</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Kraftwerk">Kraftwerk</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Lazerhawk">Lazerhawk</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Lorn">Lorn</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=metaroom">metaroom</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Orbital">Orbital</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Perturbator">Perturbator</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Scattle">Scattle</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=SOPHIE">SOPHIE</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Susumu+Hirasawa">Susumu Hirasawa</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Vangelis+Blade+Runner">Vangelis — Blade Runner</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/rock.svg" width="24" align="absmiddle" alt=""> Rock &amp; metal</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/rock.svg" width="24" align="absmiddle" alt=""> Rock &amp; metal</summary>
 <p>
-<a href="https://music.youtube.com/search?q=Alice+in+Chains+Them+Bones">Alice in Chains — Them Bones</a><br>
-<a href="https://music.youtube.com/@RomanSecetra">Devin Townsend Project</a><br>
-<a href="https://music.youtube.com/search?q=Godspeed+You%21+Black+Emperor">Godspeed You! Black Emperor</a><br>
-<a href="https://music.youtube.com/search?q=Gorillaz">Gorillaz</a><br>
-<a href="https://music.youtube.com/search?q=Kayo+Dot">Kayo Dot</a><br>
-<a href="https://music.youtube.com/search?q=King+Crimson">King Crimson</a><br>
-<a href="https://www.youtube.com/watch?v=HpQbVqGmGSA">Klaus Johann Grobe</a><br>
-<a href="https://music.youtube.com/search?q=The+Mars+Volta">The Mars Volta</a><br>
-<a href="https://music.youtube.com/search?q=maudlin+of+the+Well">maudlin of the Well</a><br>
-<a href="https://music.youtube.com/search?q=Metallica+Enter+Sandman">Metallica — Enter Sandman</a><br>
-<a href="https://music.youtube.com/search?q=Molchat+Doma">Molchat Doma</a><br>
-<a href="https://music.youtube.com/search?q=Monobody">Monobody</a><br>
-<a href="https://music.youtube.com/search?q=Muse">Muse</a><br>
-<a href="https://music.youtube.com/search?q=Nine+Inch+Nails">Nine Inch Nails</a><br>
-<a href="https://music.youtube.com/search?q=pilotredsun">pilotredsun</a><br>
-<a href="https://music.youtube.com/search?q=Pink+Floyd">Pink Floyd</a><br>
-<a href="https://music.youtube.com/search?q=Porcupine+Tree">Porcupine Tree</a><br>
-<a href="https://music.youtube.com/search?q=Queen">Queen</a><br>
-<a href="https://music.youtube.com/search?q=Radiohead">Radiohead</a><br>
-<a href="https://music.youtube.com/search?q=Red+Vox">Red Vox</a><br>
-<a href="https://music.youtube.com/search?q=Slowdive">Slowdive</a><br>
-<a href="https://music.youtube.com/search?q=Talk+Talk">Talk Talk</a><br>
-<a href="https://music.youtube.com/search?q=Tame+Impala">Tame Impala</a><br>
-<a href="https://music.youtube.com/search?q=Tool">Tool</a><br>
-<a href="https://music.youtube.com/search?q=Yes">Yes</a><br>
-<a href="https://music.youtube.com/search?q=%D0%9A%D0%B8%D0%BD%D0%BE">Кино</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Alice+in+Chains+Them+Bones">Alice in Chains — Them Bones</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/@RomanSecetra">Devin Townsend Project</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Godspeed+You%21+Black+Emperor">Godspeed You! Black Emperor</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Gorillaz">Gorillaz</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Kayo+Dot">Kayo Dot</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=King+Crimson">King Crimson</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/watch?v=HpQbVqGmGSA">Klaus Johann Grobe</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=The+Mars+Volta">The Mars Volta</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=maudlin+of+the+Well">maudlin of the Well</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Metallica+Enter+Sandman">Metallica — Enter Sandman</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Molchat+Doma">Molchat Doma</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Monobody">Monobody</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Muse">Muse</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Nine+Inch+Nails">Nine Inch Nails</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=pilotredsun">pilotredsun</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Pink+Floyd">Pink Floyd</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Porcupine+Tree">Porcupine Tree</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Queen">Queen</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Radiohead">Radiohead</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Red+Vox">Red Vox</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Slowdive">Slowdive</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Talk+Talk">Talk Talk</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Tame+Impala">Tame Impala</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Tool">Tool</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Yes">Yes</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%9A%D0%B8%D0%BD%D0%BE">Кино</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/opposite.svg" width="24" align="absmiddle" alt=""> Loud &amp; chaotic</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/opposite.svg" width="24" align="absmiddle" alt=""> Loud &amp; chaotic</summary>
 <p>
-<a href="https://music.youtube.com/search?q=2hollis">2hollis</a><br>
-<a href="https://music.youtube.com/search?q=bye2">bye2</a><br>
-<a href="https://music.youtube.com/search?q=Don+Toliver">Don Toliver</a><br>
-<a href="https://music.youtube.com/search?q=DrainWh0re">DrainWh0re</a><br>
-<a href="https://music.youtube.com/search?q=Ghostemane">Ghostemane</a><br>
-<a href="https://music.youtube.com/search?q=Goreshit">Goreshit</a><br>
-<a href="https://music.youtube.com/search?q=Ken+Carson">Ken Carson</a><br>
-<a href="https://music.youtube.com/search?q=Machine+Girl">Machine Girl</a><br>
-<a href="https://music.youtube.com/search?q=Odetari">Odetari</a><br>
-<a href="https://music.youtube.com/search?q=Playboi+Carti">Playboi Carti</a><br>
-<a href="https://music.youtube.com/search?q=Scarlxrd">Scarlxrd</a><br>
-<a href="https://music.youtube.com/search?q=Sewerslut">Sewerslut</a><br>
-<a href="https://music.youtube.com/search?q=strxwberrymilk">strxwberrymilk</a><br>
-<a href="https://music.youtube.com/search?q=Travis+Scott">Travis Scott</a><br>
-<a href="https://music.youtube.com/search?q=Tyler%2C+The+Creator">Tyler, The Creator</a><br>
-<a href="https://music.youtube.com/search?q=vertigoaway">vertigoaway</a><br>
-<a href="https://music.youtube.com/search?q=Yameii+Online">Yameii Online</a><br>
-<a href="https://music.youtube.com/search?q=Yeat">Yeat</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=2hollis">2hollis</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=bye2">bye2</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Don+Toliver">Don Toliver</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=DrainWh0re">DrainWh0re</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Ghostemane">Ghostemane</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Goreshit">Goreshit</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Ken+Carson">Ken Carson</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Machine+Girl">Machine Girl</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Odetari">Odetari</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Playboi+Carti">Playboi Carti</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Scarlxrd">Scarlxrd</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Sewerslut">Sewerslut</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=strxwberrymilk">strxwberrymilk</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Travis+Scott">Travis Scott</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Tyler%2C+The+Creator">Tyler, The Creator</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=vertigoaway">vertigoaway</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Yameii+Online">Yameii Online</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Yeat">Yeat</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/scene.svg" width="24" align="absmiddle" alt=""> Eastern Europe</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/scene.svg" width="24" align="absmiddle" alt=""> Eastern Europe</summary>
 <p>
-<a href="https://music.youtube.com/search?q=1.Kla%24">1.Kla$</a><br>
-<a href="https://music.youtube.com/search?q=BATO">BATO</a><br>
-<a href="https://music.youtube.com/search?q=Boulevard+Depo">Boulevard Depo</a><br>
-<a href="https://music.youtube.com/search?q=Bumble+Beezy">Bumble Beezy</a><br>
-<a href="https://music.youtube.com/search?q=Dekma">Dekma</a><br>
-<a href="https://music.youtube.com/search?q=DMT+Boy">DMT Boy</a><br>
-<a href="https://music.youtube.com/search?q=Fendiglock">Fendiglock</a><br>
-<a href="https://music.youtube.com/search?q=Gavrilina">Gavrilina</a><br>
-<a href="https://music.youtube.com/search?q=IC3PEAK">IC3PEAK</a><br>
-<a href="https://music.youtube.com/search?q=Jeembo">Jeembo</a><br>
-<a href="https://music.youtube.com/search?q=Kai+Angel">Kai Angel</a><br>
-Klavdia Petrivna <a href="https://www.youtube.com/watch?v=nApYUBVaJYY">①</a> <a href="https://www.youtube.com/watch?v=sY-zOE6q83c">②</a><br>
-<a href="https://music.youtube.com/search?q=Lil+Krystalll">Lil Krystalll</a><br>
-<a href="https://music.youtube.com/search?q=Lovv66">Lovv66</a><br>
-<a href="https://music.youtube.com/search?q=OBLADAET">OBLADAET</a><br>
-<a href="https://music.youtube.com/search?q=PLOHOYPAREN">PLOHOYPAREN</a><br>
-<a href="https://music.youtube.com/search?q=pyrokinesis">pyrokinesis</a><br>
-<a href="https://music.youtube.com/search?q=Soda+Luv">Soda Luv</a><br>
-<a href="https://music.youtube.com/search?q=Tveth">Tveth</a><br>
-<a href="https://music.youtube.com/search?q=Zavet">Zavet</a><br>
-<a href="https://music.youtube.com/search?q=%D0%98%D0%BD%D1%81%D1%82%D0%B0%D1%81%D0%B0%D0%BC%D0%BA%D0%B0">Инстасамка</a><br>
-<a href="https://music.youtube.com/search?q=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9+%D0%AF%D1%80%D1%87%D0%B5">Маленький Ярче</a><br>
-<a href="https://music.youtube.com/search?q=%D0%9C%D0%B5%D0%B9%D0%B1%D0%B8+%D0%91%D0%B5%D0%B9%D0%B1%D0%B8">Мейби Бейби</a><br>
-<a href="https://music.youtube.com/search?q=%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB+%D0%9A%D1%80%D1%83%D0%B3">Михаил Круг</a><br>
-<a href="https://music.youtube.com/search?q=%D0%A1%D0%B8%D0%B4%D0%BE%D0%B4%D0%B6%D0%B8+%D0%94%D1%83%D0%B1%D0%BEshit">Сидоджи Дубоshit</a><br>
-<a href="https://music.youtube.com/playlist?list=OLAK5uy_l0C49wP3UfzzhA8C2qPDPdS1w9VLpXHXo">Скриптонит</a><br>
-<a href="https://music.youtube.com/search?q=%D0%A1%D0%BA%D1%80%D1%8F%D0%B1%D0%B8%D0%BD">Скрябін</a><br>
-<a href="https://music.youtube.com/search?q=%D0%A8%D0%BE%D1%80%D1%82%D0%BF%D0%B0%D1%80%D0%B8%D1%81">Шортпарис</a><br>
-<a href="https://genius.com/albums/Shtrihcod/5331">Штрихкод</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=1.Kla%24">1.Kla$</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=BATO">BATO</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Boulevard+Depo">Boulevard Depo</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Bumble+Beezy">Bumble Beezy</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Dekma">Dekma</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=DMT+Boy">DMT Boy</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Fendiglock">Fendiglock</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Gavrilina">Gavrilina</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=IC3PEAK">IC3PEAK</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Jeembo">Jeembo</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Kai+Angel">Kai Angel</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture>Klavdia Petrivna <a href="https://www.youtube.com/watch?v=nApYUBVaJYY">①</a> <a href="https://www.youtube.com/watch?v=sY-zOE6q83c">②</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Lil+Krystalll">Lil Krystalll</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Lovv66">Lovv66</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=OBLADAET">OBLADAET</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=PLOHOYPAREN">PLOHOYPAREN</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=pyrokinesis">pyrokinesis</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Soda+Luv">Soda Luv</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Tveth">Tveth</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Zavet">Zavet</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%98%D0%BD%D1%81%D1%82%D0%B0%D1%81%D0%B0%D0%BC%D0%BA%D0%B0">Инстасамка</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%9C%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9+%D0%AF%D1%80%D1%87%D0%B5">Маленький Ярче</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%9C%D0%B5%D0%B9%D0%B1%D0%B8+%D0%91%D0%B5%D0%B9%D0%B1%D0%B8">Мейби Бейби</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB+%D0%9A%D1%80%D1%83%D0%B3">Михаил Круг</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%A1%D0%B8%D0%B4%D0%BE%D0%B4%D0%B6%D0%B8+%D0%94%D1%83%D0%B1%D0%BEshit">Сидоджи Дубоshit</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/playlist?list=OLAK5uy_l0C49wP3UfzzhA8C2qPDPdS1w9VLpXHXo">Скриптонит</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%A1%D0%BA%D1%80%D1%8F%D0%B1%D0%B8%D0%BD">Скрябін</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=%D0%A8%D0%BE%D1%80%D1%82%D0%BF%D0%B0%D1%80%D0%B8%D1%81">Шортпарис</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://genius.com/albums/Shtrihcod/5331">Штрихкод</a>
 </p>
 </details>
 
 <details>
-<summary><img src="assets/icons/games.svg" width="24" align="absmiddle" alt=""> Game soundtracks</summary>
+<summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-fold-tablet.svg"><img src="assets/gap/inner-fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/games.svg" width="24" align="absmiddle" alt=""> Game soundtracks</summary>
 <p>
-<a href="https://music.youtube.com/search?q=Against+the+Storm+soundtrack">Against the Storm</a><br>
-<a href="https://music.youtube.com/search?q=Baba+Is+You+soundtrack">Baba Is You</a><br>
-<a href="https://music.youtube.com/search?q=Balatro+soundtrack">Balatro</a><br>
-<a href="https://xix01.bandcamp.com/">Buckshot Roulette + XIX</a><br>
-<a href="https://music.youtube.com/search?q=Core+Keeper+soundtrack">Core Keeper</a><br>
-<a href="https://music.youtube.com/search?q=Critters+for+Sale+soundtrack">Critters for Sale</a><br>
-<a href="https://music.youtube.com/search?q=Cult+of+the+Lamb+soundtrack">Cult of the Lamb</a><br>
-<a href="https://music.youtube.com/search?q=Dark+Souls+soundtrack">Dark Souls 1 & 3</a><br>
-<a href="https://music.youtube.com/search?q=Darkwood+soundtrack">Darkwood</a><br>
-<a href="https://music.youtube.com/search?q=Deus+Ex+soundtrack">Deus Ex</a><br>
-<a href="https://music.youtube.com/search?q=Disillusion+soundtrack">Disillusion</a><br>
-<a href="https://music.youtube.com/search?q=DOOM+Mick+Gordon+soundtrack">DOOM 2016 & Eternal</a><br>
-<a href="https://music.youtube.com/playlist?list=OLAK5uy_mr278vVdfMs0V6rtNg7iwYfkQ4dTzc4bU">Easy Delivery Co.</a><br>
-<a href="https://music.youtube.com/search?q=Echo+Point+Nova+soundtrack">Echo Point Nova</a><br>
-<a href="https://music.youtube.com/search?q=ENA+Dream+BBQ+soundtrack">ENA & Dream BBQ</a><br>
-<a href="https://music.youtube.com/search?q=FEAR+soundtrack">F.E.A.R.</a><br>
-<a href="https://music.youtube.com/search?q=Fallout+soundtrack+Mark+Morgan">Fallout 1, 2 & New Vegas</a><br>
-<a href="https://music.youtube.com/search?q=Five+Nights+at+Freddy%27s+soundtrack">FNAF ambiences & jingles</a><br>
-<a href="https://music.youtube.com/search?q=GTA+radio">GTA radio</a><br>
-<a href="https://music.youtube.com/search?q=Hades+soundtrack+Darren+Korb">Hades</a><br>
-<a href="https://music.youtube.com/search?q=Half-Life+soundtrack">Half-Life 1 & 2</a><br>
-<a href="https://music.youtube.com/search?q=Hotline+Miami+soundtrack">Hotline Miami 1 & 2</a><br>
-<a href="https://music.youtube.com/search?q=Hyper+Light+Drifter+soundtrack+Disasterpeace">Hyper Light Drifter</a><br>
-<a href="https://music.youtube.com/search?q=Hypnagogia+soundtrack">Hypnagogia 1 & 2</a><br>
-<a href="https://music.youtube.com/search?q=Katana+Zero+soundtrack">Katana Zero</a><br>
-<a href="https://music.youtube.com/search?q=Limbo+soundtrack">Limbo</a><br>
-<a href="https://music.youtube.com/search?q=Amanita+Design+Machinarium+Samorost+soundtrack">Machinarium & Samorost</a><br>
-<a href="https://music.youtube.com/search?q=My+Summer+Car+techno">My Summer Car techno</a><br>
-<a href="https://music.youtube.com/search?q=Neon+White+soundtrack+Machine+Girl">Neon White</a><br>
-<a href="https://music.youtube.com/search?q=NieR+Automata+soundtrack">NieR: Automata</a><br>
-<a href="https://music.youtube.com/search?q=Noita+soundtrack">Noita</a><br>
-<a href="https://music.youtube.com/search?q=OneShot+soundtrack">OneShot</a><br>
-<a href="https://music.youtube.com/search?q=Ori+soundtrack+Gareth+Coker">Ori 1 & 2</a><br>
-<a href="https://music.youtube.com/search?q=Plants+vs+Zombies+soundtrack">Plants vs. Zombies</a><br>
-<a href="https://music.youtube.com/search?q=Postal+soundtrack">Postal</a><br>
-<a href="https://music.youtube.com/search?q=Psychopomp+game+soundtrack">Psychopomp</a><br>
-<a href="https://music.youtube.com/search?q=Quake+soundtrack">Quake</a><br>
-<a href="https://music.youtube.com/search?q=STALKER+soundtrack">S.T.A.L.K.E.R.</a><br>
-<a href="https://music.youtube.com/search?q=Signalis+soundtrack">Signalis</a><br>
-<a href="https://www.youtube.com/playlist?list=PLn4oIa4_kWRqaLK6eTHdKqYqcpA9_-thv">Silent Hill 1–4</a><br>
-<a href="https://music.youtube.com/search?q=Supercell+soundtrack+Clash+of+Clans+Brawl+Stars">Supercell games</a><br>
-<a href="https://music.youtube.com/search?q=System+Shock+2+soundtrack">System Shock 2</a><br>
-<a href="https://music.youtube.com/search?q=Terraria+soundtrack">Terraria</a><br>
-<a href="https://music.youtube.com/search?q=ULTRAKILL+soundtrack">ULTRAKILL</a><br>
-<a href="https://music.youtube.com/search?q=Toby+Fox+Undertale+Deltarune+soundtrack">Undertale & Deltarune</a><br>
-<a href="https://music.youtube.com/search?q=Vintage+Story+soundtrack">Vintage Story</a><br>
-<a href="https://music.youtube.com/search?q=Yume+Nikki+soundtrack">Yume Nikki</a>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Against+the+Storm+soundtrack">Against the Storm</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Baba+Is+You+soundtrack">Baba Is You</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Balatro+soundtrack">Balatro</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://xix01.bandcamp.com/">Buckshot Roulette + XIX</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Core+Keeper+soundtrack">Core Keeper</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Critters+for+Sale+soundtrack">Critters for Sale</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Cult+of+the+Lamb+soundtrack">Cult of the Lamb</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Dark+Souls+soundtrack">Dark Souls 1 & 3</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Darkwood+soundtrack">Darkwood</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Deus+Ex+soundtrack">Deus Ex</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Disillusion+soundtrack">Disillusion</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=DOOM+Mick+Gordon+soundtrack">DOOM 2016 & Eternal</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/playlist?list=OLAK5uy_mr278vVdfMs0V6rtNg7iwYfkQ4dTzc4bU">Easy Delivery Co.</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Echo+Point+Nova+soundtrack">Echo Point Nova</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=ENA+Dream+BBQ+soundtrack">ENA & Dream BBQ</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=FEAR+soundtrack">F.E.A.R.</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Fallout+soundtrack+Mark+Morgan">Fallout 1, 2 & New Vegas</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Five+Nights+at+Freddy%27s+soundtrack">FNAF ambiences & jingles</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=GTA+radio">GTA radio</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Hades+soundtrack+Darren+Korb">Hades</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Half-Life+soundtrack">Half-Life 1 & 2</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Hotline+Miami+soundtrack">Hotline Miami 1 & 2</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Hyper+Light+Drifter+soundtrack+Disasterpeace">Hyper Light Drifter</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Hypnagogia+soundtrack">Hypnagogia 1 & 2</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Katana+Zero+soundtrack">Katana Zero</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Limbo+soundtrack">Limbo</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Amanita+Design+Machinarium+Samorost+soundtrack">Machinarium & Samorost</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=My+Summer+Car+techno">My Summer Car techno</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Neon+White+soundtrack+Machine+Girl">Neon White</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=NieR+Automata+soundtrack">NieR: Automata</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Noita+soundtrack">Noita</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=OneShot+soundtrack">OneShot</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Ori+soundtrack+Gareth+Coker">Ori 1 & 2</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Plants+vs+Zombies+soundtrack">Plants vs. Zombies</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Postal+soundtrack">Postal</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Psychopomp+game+soundtrack">Psychopomp</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Quake+soundtrack">Quake</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=STALKER+soundtrack">S.T.A.L.K.E.R.</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Signalis+soundtrack">Signalis</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://www.youtube.com/playlist?list=PLn4oIa4_kWRqaLK6eTHdKqYqcpA9_-thv">Silent Hill 1–4</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Supercell+soundtrack+Clash+of+Clans+Brawl+Stars">Supercell games</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=System+Shock+2+soundtrack">System Shock 2</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Terraria+soundtrack">Terraria</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=ULTRAKILL+soundtrack">ULTRAKILL</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Toby+Fox+Undertale+Deltarune+soundtrack">Undertale & Deltarune</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Vintage+Story+soundtrack">Vintage Story</a><br>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/inner-row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/inner-row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/inner-row-tablet.svg"><img src="assets/gap/inner-row-phone.svg" alt=""></picture><a href="https://music.youtube.com/search?q=Yume+Nikki+soundtrack">Yume Nikki</a>
 </p>
 </details>
 
-</blockquote>
 </details>
 
-</td>
-</tr>
-</table>
+<h3 align="center">// Languages</h3>
 
-### // Languages
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-ua.svg" width="24" align="absmiddle" alt=""> Ukrainian · Native
 
-<table align="center">
-<tr>
-<td align="left" width="320">
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-ru.svg" width="24" align="absmiddle" alt=""> Russian · Native
 
-<img src="assets/icons/flag-ua.svg" width="24" align="absmiddle" alt=""> Ukrainian · Native
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-gb.svg" width="24" align="absmiddle" alt=""> English · Fluent
 
-<img src="assets/icons/flag-ru.svg" width="24" align="absmiddle" alt=""> Russian · Native
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-pl.svg" width="24" align="absmiddle" alt=""> Polish · Good
 
-<img src="assets/icons/flag-gb.svg" width="24" align="absmiddle" alt=""> English · Fluent
-
-<img src="assets/icons/flag-pl.svg" width="24" align="absmiddle" alt=""> Polish · Good
-
-<img src="assets/icons/flag-de.svg" width="24" align="absmiddle" alt=""> German · Basic
-
-</td>
-</tr>
-</table>
-
-</div>
+<picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-de.svg" width="24" align="absmiddle" alt=""> German · Basic
 
 <p align="center">
   <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
