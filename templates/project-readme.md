@@ -1,8 +1,8 @@
 <!--
-  The README layout for nadludyna's projects (typetrain, tyaga, heurystyka and top10gier follow it).
+  The README layout for nadludyna's projects (tyaga, heurystyka and top10gier follow it).
   Copy it, fill the CAPS, drop what doesn't apply. Everything in English.
   Sections marked (optional) are left out when the project has nothing for them.
-  Headings follow the profile README: "### // Name", sections split by ---.
+  Headings are level 3 with the profile's # icon, loaded from the profile repo, and sections are split by ---.
 -->
 
 <p align="center">
@@ -34,7 +34,7 @@ Two or three sentences: what it is, who it's for, why it exists. No feature list
 
 ---
 
-### // Get started
+### <img src="https://raw.githubusercontent.com/nadludyna/nadludyna/main/assets/icons/heading.svg" width="26" align="absmiddle" alt=""> Get started
 
 <!-- for a person who just wants to use it; three steps at most -->
 1. Where to get it or open it.
@@ -43,21 +43,21 @@ Two or three sentences: what it is, who it's for, why it exists. No feature list
 
 ---
 
-### // What it does
+### <img src="https://raw.githubusercontent.com/nadludyna/nadludyna/main/assets/icons/heading.svg" width="26" align="absmiddle" alt=""> What it does
 
 <!-- five to nine points; each starts with a bold idea, then one or two plain sentences; merge before cutting -->
 - **The idea.** What it means for the person, not how it's built.
 
 ---
 
-### // Good to know (optional)
+### <img src="https://raw.githubusercontent.com/nadludyna/nadludyna/main/assets/icons/heading.svg" width="26" align="absmiddle" alt=""> Good to know (optional)
 
 <!-- what people trip over: where files or progress go, what it talks to on the network, how to remove it -->
 - **Thing.** One or two sentences.
 
 ---
 
-### // Run from source
+### <img src="https://raw.githubusercontent.com/nadludyna/nadludyna/main/assets/icons/heading.svg" width="26" align="absmiddle" alt=""> Run from source
 
 Needs [TOOL](URL) VERSION+.
 
@@ -73,7 +73,7 @@ Where it opens, what to change to see a change. The rules and checks for changin
 
 ---
 
-### // How it was made
+### <img src="https://raw.githubusercontent.com/nadludyna/nadludyna/main/assets/icons/heading.svg" width="26" align="absmiddle" alt=""> How it was made
 
 <!-- honest and short: how it came to be and who did what, the AI part included; then third-party things with their licenses -->
 One to three sentences.
@@ -82,7 +82,7 @@ One to three sentences.
 
 ---
 
-### // The name
+### <img src="https://raw.githubusercontent.com/nadludyna/nadludyna/main/assets/icons/heading.svg" width="26" align="absmiddle" alt=""> The name
 
 Where the name comes from and what it means, two or three sentences.
 

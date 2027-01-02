@@ -18,7 +18,7 @@ or preview picture.
 | [nadludyna/.github](https://github.com/nadludyna/.github) | the issue forms and pull request template every repo gets by default, with nothing copied into it. A cloud session can't attach a repo whose name starts with a dot: edits there go through a local session or the maintainer |
 | `tools/social-preview/` | the 1280×640 preview pictures from one template; a project adds its entry to `PROJECTS` in `build.py` |
 | `assets/header.svg` | the profile's animated header |
-| `assets/icons/` | the profile's SVG icons |
+| `assets/icons/` | the profile's SVG icons; the projects' READMEs load `heading.svg` from here, so don't move or rename it |
 | `assets/gap/` | the transparent gaps that indent the profile's rows, one per screen size; `fold` is 20 px narrower because GitHub pads a floated image by 20 px |
 
 ## A new project
