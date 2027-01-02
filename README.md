@@ -2,21 +2,27 @@
 
 <img src="assets/header.svg" width="100%" alt="A point of light sweeps across scattered dashes and lines them up.">
 
+<div align="center">
+
 ### // Projects
 
-<img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Trains all ten fingers to type without looking · [Try it](https://nadludyna.github.io/typetrain/)
+<img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Type without looking
 
-<img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · Yanks video and music out of YouTube by the lip · [Download](https://github.com/nadludyna/tyaga/releases/latest)
+<img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · YouTube video and music
 
-<img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · A road game that measures your biases · [Download](https://github.com/nadludyna/heurystyka/releases/latest) · In&nbsp;Polish
+<img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · Measures your biases
 
-<img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games, sorted into tiers · [Reviews](https://nadludyna.github.io/top10gier/) · In&nbsp;Polish
+<img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games
 
 ### // AI
 
-<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, terminal, runs the whole setup
+<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs the setup
 
-<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> **Also** · GPT · Codex · Antigravity · OpenCode · OpenRouter · DeepSeek · GLM · Qwen · Kimi
+<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> GPT · Codex · Antigravity
+
+<img src="assets/icons/opensource.svg" width="24" align="absmiddle" alt=""> OpenCode · OpenRouter
+
+<img src="assets/icons/models.svg" width="24" align="absmiddle" alt=""> DeepSeek · GLM · Qwen · Kimi
 
 ### // System
 
@@ -62,7 +68,9 @@
 
 ### // Languages
 
-<img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNTdCNyIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNGRkQ3MDAiLz48L2c%2BPC9zdmc%2B" alt="Ukrainian: native" title="Ukrainian" /> <img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjMDAzOUE2Ii8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0Q1MkIxRSIvPjwvZz48L3N2Zz4%3D" alt="Russian: native" title="Russian" /> <img src="https://img.shields.io/badge/NATIVE--LEVEL-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAxMjE2OSIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMS42Ii8%2BPHBhdGggZD0iTTE1IDBWMjBNMCAxMEgzMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiLz48cGF0aCBkPSJNMTUgMFYyME0wIDEwSDMwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMy40Ii8%2BPC9nPjwvc3ZnPg%3D%3D" alt="English: native-level" title="English" /> <img src="https://img.shields.io/badge/FULL_UNDERSTANDING_%C2%B7_CONVERSATIONAL-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNEQzE0M0MiLz48L2c%2BPC9zdmc%2B" alt="Polish: fluent understanding · conversational" title="Polish" /> <img src="https://img.shields.io/badge/BASIC-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjMDAwIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjREQwMDAwIi8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0ZGQ0UwMCIvPjwvZz48L3N2Zz4%3D" alt="German: basic" title="German" />
+<img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iIzAwNTdCNyIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNGRkQ3MDAiLz48L2c%2BPC9zdmc%2B" height="17" alt="Ukrainian: native" title="Ukrainian: native" /> <img src="https://img.shields.io/badge/NATIVE-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjZmZmIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjMDAzOUE2Ii8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0Q1MkIxRSIvPjwvZz48L3N2Zz4%3D" height="17" alt="Russian: native" title="Russian: native" /> <img src="https://img.shields.io/badge/FLUENT-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIyMCIgZmlsbD0iIzAxMjE2OSIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iNCIvPjxwYXRoIGQ9Ik0wIDBMMzAgMjBNMzAgMEwwIDIwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMS42Ii8%2BPHBhdGggZD0iTTE1IDBWMjBNMCAxMEgzMCIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjYiLz48cGF0aCBkPSJNMTUgMFYyME0wIDEwSDMwIiBzdHJva2U9IiNDODEwMkUiIHN0cm9rZS13aWR0aD0iMy40Ii8%2BPC9nPjwvc3ZnPg%3D%3D" height="17" alt="English: native-level" title="English: native-level" /> <img src="https://img.shields.io/badge/GOOD-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSIxMCIgZmlsbD0iI2ZmZiIvPjxyZWN0IHk9IjEwIiB3aWR0aD0iMzAiIGhlaWdodD0iMTAiIGZpbGw9IiNEQzE0M0MiLz48L2c%2BPC9zdmc%2B" height="17" alt="Polish: full understanding, conversational" title="Polish: full understanding, conversational" /> <img src="https://img.shields.io/badge/BASIC-101510?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMCAyMCI%2BPGNsaXBQYXRoIGlkPSJjIj48cmVjdCB3aWR0aD0iMzAiIGhlaWdodD0iMjAiIHJ4PSIzIi8%2BPC9jbGlwUGF0aD48ZyBjbGlwLXBhdGg9InVybCgjYykiPjxyZWN0IHdpZHRoPSIzMCIgaGVpZ2h0PSI3IiBmaWxsPSIjMDAwIi8%2BPHJlY3QgeT0iNi42IiB3aWR0aD0iMzAiIGhlaWdodD0iNi44IiBmaWxsPSIjREQwMDAwIi8%2BPHJlY3QgeT0iMTMuMyIgd2lkdGg9IjMwIiBoZWlnaHQ9IjYuNyIgZmlsbD0iI0ZGQ0UwMCIvPjwvZz48L3N2Zz4%3D" height="17" alt="German: basic" title="German: basic" />
+
+</div>
 
 <p align="center">
   <a href="https://x.com/nadludyna"><img src="assets/icons/c-x.svg" width="40" alt="X" title="X" /></a>&nbsp;
@@ -70,4 +78,4 @@
   <a href="https://monkeytype.com/profile/nadludyna"><img src="assets/icons/c-monkeytype.svg" width="40" alt="Monkeytype" title="Monkeytype" /></a>
 </p>
 
-<p align="center"><sub>SEE YOU SPACE COWBOY...</sub></p>
+<h3 align="center">See you, Space Cowboy <img src="assets/icons/hey.svg" width="30" align="absmiddle" alt=""></h3>
