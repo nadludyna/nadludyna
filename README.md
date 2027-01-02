@@ -14,13 +14,13 @@ Downloads video and music from YouTube, with tags and cover art.
 A 15-minute game that tests whether you check your first answer.
 
 <img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · [Reviews](https://nadludyna.github.io/top10gier/) · In&nbsp;Polish<br>
-My ten favorite games in three tiers, with reviews.
+Ten favorite games in three tiers, with reviews.
 
-### // How I work
+### // Approach
 
-Define the problem, look for an existing solution, build my own only if nothing fits.
+Define the problem, look for an existing solution, build only if nothing fits.
 
-AI writes most of my code. I set the direction and check the result.
+AI writes most of the code. A human sets the direction and checks the result.
 
 ### // Around the keyboard
 
@@ -30,10 +30,10 @@ AI writes most of my code. I set the direction and check the result.
 
 <img src="assets/icons/typing.svg" width="24" align="absmiddle" alt=""> **Keyboard** · MonsGeek FUN60 Ultra TMR, Astrolink switches
 
-### // What’s in my headphones
+### // Music
 
 <details>
-<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Music</b> · ambient, electronic, rock, classical, pop, game soundtracks</summary>
+<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> Ambient, electronic, rock, classical, pop, game soundtracks</summary>
 <br>
 
 <details>
