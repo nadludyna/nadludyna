@@ -2,6 +2,16 @@
 
 <img src="assets/header.svg" width="100%" alt="A point of light sweeps across scattered dashes and lines them up.">
 
+### // System
+
+<img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **CachyOS** · KDE Plasma
+
+### // AI
+
+<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, terminal, runs the whole setup
+
+<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> **Also** · GPT · Codex · Antigravity · OpenCode · OpenRouter · Chinese models
+
 ### // Projects
 
 <img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt="">&nbsp;**[typetrain](https://github.com/nadludyna/typetrain)** ·
@@ -9,18 +19,11 @@
 <img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt="">&nbsp;**[Heurystyka](https://github.com/nadludyna/heurystyka)** ·
 <img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt="">&nbsp;**[Top 10 Gier](https://github.com/nadludyna/top10gier)**
 
-### // System
-
-<img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **CachyOS** · KDE Plasma
-
-### // AI
-
-**Claude Code** · main, terminal, runs the whole setup
-
-GPT · Codex · Antigravity · OpenCode · OpenRouter · Chinese models
+### // Music
 
 <details>
-<summary><h3>// Music</h3></summary>
+<summary><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Artists</b></summary>
+<br>
 
 <p><img src="assets/icons/atmosphere.svg" width="24" align="absmiddle" alt=""> <b>Atmosphere</b><br>
 <a href="https://music.youtube.com/search?q=Eternal+Depths">Eternal Depths</a> · <a href="https://music.youtube.com/search?q=Warmth">Warmth</a> · <a href="https://music.youtube.com/search?q=Alphaxone">Alphaxone</a> · <a href="https://music.youtube.com/search?q=Atrium+Carceri">Atrium Carceri</a> · <a href="https://music.youtube.com/search?q=The+Caretaker">The Caretaker</a> · <a href="https://music.youtube.com/search?q=William+Basinski+The+Disintegration+Loops">William Basinski — The Disintegration Loops</a> · <a href="https://music.youtube.com/search?q=Windows96">Windows96</a> · <a href="https://music.youtube.com/search?q=Mabisyo">Mabisyo</a> · <a href="https://music.youtube.com/search?q=haircuts+for+men">haircuts for men</a> · <a href="https://music.youtube.com/search?q=C418">C418</a> · <a href="https://music.youtube.com/search?q=Kane+Parsons">Kane Parsons</a> · <a href="https://music.youtube.com/playlist?list=OLAK5uy_mutZ0A5Ekpmw-PcwIwOKs0kldJ6Y2myVw">Boards of Canada</a> · <a href="https://music.youtube.com/search?q=Jerry+Martin+The+Sims+build+mode">The Sims (Build Mode)</a></p>
