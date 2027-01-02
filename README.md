@@ -6,19 +6,23 @@
 
 ### // Projects
 
-<img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Trains all ten fingers to type without looking · [Try it](https://nadludyna.github.io/typetrain/)
+<img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Type without looking
 
-<img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · Yanks video and music out of YouTube by the lip · [Download](https://github.com/nadludyna/tyaga/releases/latest)
+<img src="https://raw.githubusercontent.com/nadludyna/tyaga/main/winres/icon-small.svg" width="24" align="absmiddle" alt=""> **[ТЯГА](https://github.com/nadludyna/tyaga)** · Video and music out of YouTube
 
-<img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · A road game that measures your biases · [Download](https://github.com/nadludyna/heurystyka/releases/latest) · In&nbsp;Polish
+<img src="https://raw.githubusercontent.com/nadludyna/heurystyka/main/web/icon.svg" width="24" align="absmiddle" alt=""> **[Heurystyka](https://github.com/nadludyna/heurystyka)** · Measures your biases
 
-<img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games, sorted into tiers · [Reviews](https://nadludyna.github.io/top10gier/) · In&nbsp;Polish
+<img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games
 
 ### // AI
 
-<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, terminal, runs the whole setup
+<img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs the whole setup
 
-<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> **Also** · GPT · Codex · Antigravity · OpenCode · OpenRouter · DeepSeek · GLM · Qwen · Kimi
+<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> GPT · Codex · Antigravity
+
+<img src="assets/icons/opensource.svg" width="24" align="absmiddle" alt=""> OpenCode · OpenRouter
+
+<img src="assets/icons/models.svg" width="24" align="absmiddle" alt=""> DeepSeek · GLM · Qwen · Kimi
 
 ### // System
 
