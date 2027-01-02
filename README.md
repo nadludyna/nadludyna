@@ -16,7 +16,7 @@
 
 <img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, terminal, runs the whole setup
 
-<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> **Also** · GPT · Codex · Antigravity · OpenCode · OpenRouter · Chinese models
+<img src="assets/icons/tinker.svg" width="24" align="absmiddle" alt=""> **Also** · GPT · Codex · Antigravity · OpenCode · OpenRouter · DeepSeek · GLM · Qwen · Kimi
 
 ### // System
 
