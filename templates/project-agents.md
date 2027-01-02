@@ -19,8 +19,8 @@
 
   Then: keep "Base" always, keep a part marked (if …) only when the answers say so, name the
   project's real files instead of the generic ones, and show the result before committing.
-  CLAUDE.md is one line, `@AGENTS.md`, unless the project already has its own CLAUDE.md: then that
-  file ends with `@AGENTS.md`.
+  No CLAUDE.md: Claude Code reads AGENTS.md itself, and skips it when a CLAUDE.md is there. If the
+  project has a CLAUDE.md, move its rules into AGENTS.md and delete it.
 -->
 
 ## Engineering Workflow & Agent Execution Protocol
