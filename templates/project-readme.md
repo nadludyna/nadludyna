@@ -65,7 +65,7 @@ Needs [TOOL](URL) VERSION+.
 the fewest commands that get it running
 ```
 
-Where it opens, what to change to see a change. The rules and checks for changing the code are in `AGENTS.md` / `CLAUDE.md` (only if the file exists).
+Where it opens, what to change to see a change. The rules and checks for changing the code are in `AGENTS.md` (only if the file exists).
 
 | | |
 |---|---|

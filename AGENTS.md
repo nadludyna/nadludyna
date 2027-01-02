@@ -29,7 +29,7 @@ The maintainer creates the repo and says what it is for; the agent takes it from
 3. **Settings**: merging that line applies it: the Repo settings workflow runs `apply.sh`. Its log says which home page boxes to tick; ticking them is the maintainer's click, there is no API.
 4. **`.github/`**: nothing to copy, the issue forms and pull request template come from [nadludyna/.github](https://github.com/nadludyna/.github) as long as the project has none of its own. `release.yml` from `templates/` once there are releases.
 5. **README** from `templates/project-readme.md`, in English.
-6. **AGENTS.md** from `templates/project-agents.md`: Step 0 questions first, the result shown before it is committed. `CLAUDE.md` is one line, `@AGENTS.md`.
+6. **AGENTS.md** from `templates/project-agents.md`: Step 0 questions first, the result shown before it is committed. No `CLAUDE.md`: Claude Code reads `AGENTS.md` itself, and skips it when a `CLAUDE.md` is there.
 7. **Preview**: add it to `PROJECTS` in `tools/social-preview/build.py`, render, upload in Settings → Social preview, keep a copy in the project's `docs/social-preview.png`.
 
 A project the maintainer only keeps as it is gets the first steps it needs and nothing more. An existing project being tidied takes the same steps.
