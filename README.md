@@ -2,7 +2,7 @@
 
 <p align="center"><img src="assets/header.svg" width="320" alt="A point of light sweeps across scattered dashes and lines them up."></p>
 
-### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;// Projects
+### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/heading-light.svg"><img src="assets/icons/heading.svg" width="20" align="absmiddle" alt=""></picture> Projects
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="https://raw.githubusercontent.com/nadludyna/typetrain/main/web/public/favicon.svg" width="24" align="absmiddle" alt=""> **[typetrain](https://github.com/nadludyna/typetrain)** · Type without looking
 
@@ -12,7 +12,7 @@
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="https://raw.githubusercontent.com/nadludyna/top10gier/main/grafika/ikona/favicon-32.png" width="24" align="absmiddle" alt=""> **[Top 10 Gier](https://github.com/nadludyna/top10gier)** · Ten favorite games
 
-### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;// AI
+### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/heading-light.svg"><img src="assets/icons/heading.svg" width="20" align="absmiddle" alt=""></picture> AI
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/terminal.svg" width="24" align="absmiddle" alt=""> **Claude Code** · main, runs setup
 
@@ -22,11 +22,11 @@
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/models.svg" width="24" align="absmiddle" alt=""> DeepSeek · GLM · Qwen · Kimi
 
-### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;// System
+### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/heading-light.svg"><img src="assets/icons/heading.svg" width="20" align="absmiddle" alt=""></picture> System
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/linux.svg" width="24" align="absmiddle" alt=""> **CachyOS** · KDE Plasma
 
-### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;// Music
+### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/heading-light.svg"><img src="assets/icons/heading.svg" width="20" align="absmiddle" alt=""></picture> Music
 
 <details>
 <summary><picture><source media="(min-width: 1280px)" srcset="assets/gap/fold-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/fold-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/fold-tablet.svg"><img src="assets/gap/fold-phone.svg" align="left" alt=""></picture><img src="assets/icons/music.svg" width="24" align="absmiddle" alt=""> <b>Artists</b></summary>
@@ -278,7 +278,7 @@
 
 </details>
 
-### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;// Languages
+### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/heading-light.svg"><img src="assets/icons/heading.svg" width="20" align="absmiddle" alt=""></picture> Languages
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-ua.svg" width="24" align="absmiddle" alt=""> Ukrainian · Native
 
@@ -290,7 +290,7 @@
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/flag-de.svg" width="24" align="absmiddle" alt=""> German · Basic
 
-### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;// Links
+### <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: light)" srcset="assets/icons/heading-light.svg"><img src="assets/icons/heading.svg" width="20" align="absmiddle" alt=""></picture> Links
 
 <picture><source media="(min-width: 1280px)" srcset="assets/gap/row-desktop.svg"><source media="(min-width: 1012px)" srcset="assets/gap/row-laptop.svg"><source media="(min-width: 768px)" srcset="assets/gap/row-tablet.svg"><img src="assets/gap/row-phone.svg" alt=""></picture><img src="assets/icons/link-x.svg" width="24" align="absmiddle" alt=""> **[X](https://x.com/nadludyna)** · <img src="assets/icons/link-steam.svg" width="24" align="absmiddle" alt=""> **[Steam](https://steamcommunity.com/id/nadludyna/)** · <img src="assets/icons/link-monkeytype.svg" width="24" align="absmiddle" alt=""> **[Monkeytype](https://monkeytype.com/profile/nadludyna)**
 
